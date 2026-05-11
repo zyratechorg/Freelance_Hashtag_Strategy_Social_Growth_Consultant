@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login | ViralGrow</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#8B5CF6',
+                        secondary: '#D946EF',
+                        accent: '#3B82F6',
+                        dark: '#0f172a',
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        display: ['Outfit', 'sans-serif'],
+                    },
+                }
+            }
+        }
+    </script>
+    <link rel="icon" type="image/png" href="favicon.png">
+    <link rel="stylesheet" href="style.css">
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body class="bg-slate-50 dark:bg-slate-950 text-slate-900 dark:text-slate-100 transition-colors duration-300">
+
+    <div class="min-h-screen flex items-center justify-center relative overflow-hidden px-6 py-12">
+        <!-- Background Elements -->
+        <div class="absolute inset-0 z-0">
+            <div class="absolute top-0 -left-1/4 w-1/2 h-1/2 bg-primary/20 blur-[120px] rounded-full"></div>
+            <div class="absolute bottom-0 -right-1/4 w-1/2 h-1/2 bg-secondary/20 blur-[120px] rounded-full"></div>
+        </div>
+
+        <!-- Utility Toggles -->
+        <div class="absolute top-6 right-6 z-50 flex items-center space-x-2">
+            <button id="theme-toggle" class="w-10 h-10 flex items-center justify-center rounded-lg hover:bg-slate-200 dark:hover:bg-slate-800 transition-colors">
+                <i data-lucide="sun" class="dark:hidden w-5 h-5"></i>
+                <i data-lucide="moon" class="hidden dark:block w-5 h-5"></i>
+            </button>
+            <button id="rtl-toggle" class="w-10 h-10 flex items-center justify-center rounded-lg hover:bg-slate-200 dark:hover:bg-slate-800 transition-colors">
+                <span class="text-[10px] font-bold">RTL</span>
+            </button>
+        </div>
+
+        <div class="relative z-10 w-full max-w-lg">
+            <div class="glass-card p-8 md:p-12 border border-white/10 shadow-2xl backdrop-blur-2xl">
+                <div class="text-center mb-10">
+                    <a href="index.html" class="inline-flex items-center space-x-3 mb-6">
+                        <div class="w-10 h-10 bg-gradient-to-br from-primary to-secondary rounded-xl flex items-center justify-center text-white shadow-lg shadow-primary/20">
+                            <i data-lucide="trending-up" class="w-6 h-6"></i>
+                        </div>
+                        <span class="text-2xl font-black font-display gradient-text">ViralGrow</span>
+                    </a>
+                    <h1 class="text-2xl font-bold">Welcome Back</h1>
+                    <p class="text-slate-500 mt-2">Access your growth dashboard</p>
+                </div>
+
+                <form class="space-y-6">
+                    <div>
+                        <label class="block text-xs font-bold uppercase text-slate-500 mb-2">Email Address</label>
+                        <div class="relative">
+                            <i data-lucide="mail" class="absolute left-4 top-1/2 -translate-y-1/2 text-slate-400 w-5 h-5"></i>
+                            <input type="email" placeholder="name@company.com" class="w-full bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-xl pl-12 pr-4 py-3 focus:outline-none focus:border-primary transition-all">
+                        </div>
+                    </div>
+                    <div>
+                        <div class="flex justify-between mb-2">
+                            <label class="block text-xs font-bold uppercase text-slate-500">Password</label>
+                            <a href="#" class="text-xs text-primary font-bold hover:underline">Forgot?</a>
+                        </div>
+                        <div class="relative password-container">
+                            <i data-lucide="lock" class="absolute left-4 top-1/2 -translate-y-1/2 text-slate-400 w-5 h-5"></i>
+                            <input type="password" placeholder="••••••••" class="w-full bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-xl pl-12 pr-12 py-3 focus:outline-none focus:border-primary transition-all password-input">
+                            <button type="button" class="absolute right-4 top-1/2 -translate-y-1/2 text-slate-400 hover:text-primary transition-colors toggle-password">
+                                <i data-lucide="eye" class="w-5 h-5 eye-icon"></i>
+                                <i data-lucide="eye-off" class="w-5 h-5 eye-off-icon hidden"></i>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="flex items-center">
+                        <input type="checkbox" id="remember" class="w-4 h-4 rounded border-slate-300 text-primary focus:ring-primary bg-transparent">
+                        <label for="remember" class="ml-2 text-sm text-slate-500">Keep me logged in</label>
+                    </div>
+                    <button class="w-full py-4 bg-primary text-white rounded-xl font-bold hover:bg-violet-600 transition-all shadow-lg shadow-primary/20 transform hover:-translate-y-1">Sign In</button>
+                </form>
+
+                <div class="mt-8 pt-8 border-t border-slate-100 dark:border-slate-800 text-center">
+                    <p class="text-sm text-slate-500">New to ViralGrow? <a href="signup.html" class="text-primary font-bold hover:underline">Create an account</a></p>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <script src="main.js"></script>
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+</html>

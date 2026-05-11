@@ -1,0 +1,452 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ViralGrow | Hashtag Strategy & Social Growth Consultant</title>
+    <meta name="description" content="Elevate your social media presence with data-driven hashtag strategies and creator growth consulting.">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#8B5CF6',
+                        secondary: '#D946EF',
+                        accent: '#3B82F6',
+                        dark: '#0f172a',
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        display: ['Outfit', 'sans-serif'],
+                    },
+                }
+            }
+        }
+    </script>
+    <link rel="icon" type="image/png" href="favicon.png">
+    <link rel="stylesheet" href="style.css">
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body class="bg-slate-50 dark:bg-slate-950 text-slate-900 dark:text-slate-100 transition-colors duration-300">
+
+    <!-- Header / Navbar -->
+    <header class="fixed top-0 left-0 w-full z-50 glass">
+        <nav class="container mx-auto px-6 py-4 flex items-center justify-between">
+            <a href="index.html" class="flex items-center space-x-2">
+                <div class="w-10 h-10 bg-gradient-to-br from-primary to-secondary rounded-xl flex items-center justify-center text-white">
+                    <i data-lucide="trending-up"></i>
+                </div>
+                <span class="text-2xl font-bold font-display gradient-text">ViralGrow</span>
+            </a>
+
+            <!-- Desktop Menu -->
+            <div class="hidden lg:flex items-center space-x-8">
+                <div class="flex space-x-6">
+                    <a href="index.html" class="nav-link text-primary font-semibold">Home 1</a>
+                    <a href="home2.html" class="nav-link">Home 2</a>
+                    <a href="about.html" class="nav-link">About</a>
+                    <a href="services.html" class="nav-link">Services</a>
+                    <a href="case-studies.html" class="nav-link">Cases</a>
+                    <a href="blog.html" class="nav-link">Blog</a>
+                    <a href="dashboard.html" class="nav-link">Dashboard</a>
+                    <a href="contact.html" class="nav-link">Contact</a>
+                </div>
+                <div class="flex items-center space-x-4 border-l border-slate-200 dark:border-slate-800 pl-6">
+                    <button id="theme-toggle" class="w-10 h-10 flex items-center justify-center rounded-lg hover:bg-slate-200 dark:hover:bg-slate-800 transition-colors" title="Toggle Theme">
+                        <i data-lucide="sun" class="dark:hidden w-5 h-5"></i>
+                        <i data-lucide="moon" class="hidden dark:block w-5 h-5"></i>
+                    </button>
+                    <button id="rtl-toggle" class="w-10 h-10 flex items-center justify-center rounded-lg hover:bg-slate-200 dark:hover:bg-slate-800 transition-colors">
+                        <span class="text-[10px] font-bold">RTL</span>
+                    </button>
+                    <a href="signup.html" class="px-6 py-2 bg-primary text-white rounded-full font-medium hover:bg-violet-600 transition-all shadow-lg shadow-violet-500/20">Sign Up</a>
+                </div>
+            </div>
+
+            <!-- Mobile Menu Btn -->
+            <button id="mobile-menu-btn" class="lg:hidden p-2">
+                <i data-lucide="menu"></i>
+            </button>
+        </nav>
+
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden lg:hidden flex-col bg-slate-50 dark:bg-slate-900 border-t border-slate-200 dark:border-slate-800 p-6 space-y-4">
+            <a href="index.html" class="text-lg font-medium text-primary">Home 1</a>
+            <a href="home2.html" class="text-lg font-medium">Home 2</a>
+            <a href="about.html" class="text-lg font-medium">About</a>
+            <a href="services.html" class="text-lg font-medium">Services</a>
+            <a href="case-studies.html" class="text-lg font-medium">Cases</a>
+            <a href="blog.html" class="text-lg font-medium">Blog</a>
+            <a href="dashboard.html" class="text-lg font-medium">Dashboard</a>
+            <a href="contact.html" class="text-lg font-medium">Contact</a>
+            <hr class="border-slate-200 dark:border-slate-800">
+                <a href="signup.html" class="px-6 py-2 bg-primary text-white rounded-full font-medium">Sign Up</a>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="pt-32 pb-20 overflow-hidden">
+        <div class="container mx-auto px-6 grid lg:grid-cols-2 gap-12 items-center">
+            <div class="reveal">
+                <span class="px-4 py-2 rounded-full bg-primary/10 text-primary text-sm font-semibold mb-6 inline-block">🚀 Master the Algorithm</span>
+                <h1 class="text-5xl lg:text-7xl font-extrabold font-display leading-tight mb-6">
+                    Data-Driven <span class="gradient-text">Hashtag Strategies</span> for Explosive Growth
+                </h1>
+                <p class="text-lg text-slate-600 dark:text-slate-400 mb-8 max-w-lg">
+                    Stop guessing your tags. Leverage advanced analytics and trend analysis to skyrocket your reach, engagement, and authority on social media.
+                </p>
+                <div class="flex flex-col sm:flex-row space-y-4 sm:space-y-0 sm:space-x-4">
+                    <a href="contact.html" class="px-8 py-4 bg-primary text-white rounded-2xl font-bold hover:bg-violet-600 transition-all shadow-xl shadow-violet-500/30 text-center">Start Growing Now</a>
+                    <a href="case-studies.html" class="px-8 py-4 glass text-slate-800 dark:text-white rounded-2xl font-bold hover:bg-white/20 transition-all border border-slate-200 dark:border-slate-700 text-center flex items-center justify-center">
+                        <i data-lucide="play-circle" class="mr-2"></i> View Case Studies
+                    </a>
+                </div>
+                <div class="mt-12 flex items-center space-x-6">
+                    <div class="flex -space-x-3">
+                        <img src="https://i.pravatar.cc/150?u=1" class="w-10 h-10 rounded-full border-2 border-white dark:border-slate-900" alt="user">
+                        <img src="https://i.pravatar.cc/150?u=2" class="w-10 h-10 rounded-full border-2 border-white dark:border-slate-900" alt="user">
+                        <img src="https://i.pravatar.cc/150?u=3" class="w-10 h-10 rounded-full border-2 border-white dark:border-slate-900" alt="user">
+                    </div>
+                    <p class="text-sm font-medium text-slate-500">Trusted by <span class="text-primary font-bold">500+</span> creators worldwide</p>
+                </div>
+            </div>
+            <div class="relative reveal">
+                <div class="absolute -top-20 -right-20 w-80 h-80 bg-primary/20 rounded-full blur-3xl"></div>
+                <div class="absolute -bottom-20 -left-20 w-80 h-80 bg-secondary/20 rounded-full blur-3xl"></div>
+                <img src="hero_home1.png" alt="Growth Analytics" class="relative rounded-3xl shadow-2xl animate-float border border-white/10">
+                <!-- Floating Mini UI -->
+                <div class="absolute top-10 -left-10 glass p-4 rounded-2xl shadow-xl border border-white/20 animate-bounce" style="animation-duration: 3s;">
+                    <div class="flex items-center space-x-3">
+                        <div class="bg-green-500/20 p-2 rounded-lg"><i data-lucide="trending-up" class="text-green-500 w-5 h-5"></i></div>
+                        <div>
+                            <p class="text-xs text-slate-400">Reach Increase</p>
+                            <p class="text-lg font-bold text-green-500">+145%</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Trending Hashtag Insights Section -->
+    <section class="py-20 bg-slate-100/50 dark:bg-slate-900/50">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16 reveal">
+                <h2 class="text-4xl font-bold font-display mb-4">Trending Hashtag Insights</h2>
+                <p class="text-slate-500 max-w-2xl mx-auto">Real-time performance metrics across the most viral categories in your niche.</p>
+            </div>
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- Card 1 -->
+                <div class="glass-card p-6 reveal">
+                    <div class="flex justify-between items-start mb-6">
+                        <div class="p-3 bg-violet-500/10 rounded-xl text-violet-500">
+                            <i data-lucide="camera"></i>
+                        </div>
+                        <span class="text-xs font-bold text-green-500 bg-green-500/10 px-2 py-1 rounded">High Viral Potential</span>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">Lifestyle & Vlogs</h3>
+                    <p class="text-sm text-slate-500 mb-4">#morningroutine, #aestheticvlog, #lifestyle</p>
+                    <div class="flex items-center justify-between pt-4 border-t border-slate-200 dark:border-slate-800">
+                        <span class="text-xs text-slate-400">Engagement</span>
+                        <span class="text-sm font-bold">8.4%</span>
+                    </div>
+                </div>
+                <!-- Card 2 -->
+                <div class="glass-card p-6 reveal" style="transition-delay: 100ms;">
+                    <div class="flex justify-between items-start mb-6">
+                        <div class="p-3 bg-blue-500/10 rounded-xl text-blue-500">
+                            <i data-lucide="code"></i>
+                        </div>
+                        <span class="text-xs font-bold text-blue-500 bg-blue-500/10 px-2 py-1 rounded">Steady Growth</span>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">Tech & AI</h3>
+                    <p class="text-sm text-slate-500 mb-4">#aiart, #webdev, #productivity</p>
+                    <div class="flex items-center justify-between pt-4 border-t border-slate-200 dark:border-slate-800">
+                        <span class="text-xs text-slate-400">Engagement</span>
+                        <span class="text-sm font-bold">6.2%</span>
+                    </div>
+                </div>
+                <!-- Card 3 -->
+                <div class="glass-card p-6 reveal" style="transition-delay: 200ms;">
+                    <div class="flex justify-between items-start mb-6">
+                        <div class="p-3 bg-fuchsia-500/10 rounded-xl text-fuchsia-500">
+                            <i data-lucide="shopping-bag"></i>
+                        </div>
+                        <span class="text-xs font-bold text-amber-500 bg-amber-500/10 px-2 py-1 rounded">Commercial</span>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">Fashion & Retail</h3>
+                    <p class="text-sm text-slate-500 mb-4">#outfitinspo, #sustainablefashion</p>
+                    <div class="flex items-center justify-between pt-4 border-t border-slate-200 dark:border-slate-800">
+                        <span class="text-xs text-slate-400">Engagement</span>
+                        <span class="text-sm font-bold">5.8%</span>
+                    </div>
+                </div>
+                <!-- Card 4 -->
+                <div class="glass-card p-6 reveal" style="transition-delay: 300ms;">
+                    <div class="flex justify-between items-start mb-6">
+                        <div class="p-3 bg-emerald-500/10 rounded-xl text-emerald-500">
+                            <i data-lucide="utensils"></i>
+                        </div>
+                        <span class="text-xs font-bold text-red-500 bg-red-500/10 px-2 py-1 rounded">Very Competitive</span>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">Food & Recipes</h3>
+                    <p class="text-sm text-slate-500 mb-4">#quickrecipes, #foodporn, #vegan</p>
+                    <div class="flex items-center justify-between pt-4 border-t border-slate-200 dark:border-slate-800">
+                        <span class="text-xs text-slate-400">Engagement</span>
+                        <span class="text-sm font-bold">12.1%</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Creator Growth Metrics Section -->
+    <section class="py-24">
+        <div class="container mx-auto px-6">
+            <div class="grid lg:grid-cols-2 gap-16 items-center">
+                <div class="reveal">
+                    <h2 class="text-4xl font-bold font-display mb-6">Metrics that Drive <span class="gradient-text">Real Results</span></h2>
+                    <p class="text-slate-500 mb-8">We don't just look at followers. We focus on the KPIs that matter for monetization and brand authority.</p>
+                    
+                    <div class="grid grid-cols-2 gap-8">
+                        <div class="p-6 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800">
+                            <p class="text-4xl font-bold font-display text-primary mb-1"><span class="counter" data-target="98">0</span>%</p>
+                            <p class="text-sm text-slate-500">Avg. Reach Improvement</p>
+                        </div>
+                        <div class="p-6 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800">
+                            <p class="text-4xl font-bold font-display text-secondary mb-1"><span class="counter" data-target="12">0</span>M+</p>
+                            <p class="text-sm text-slate-500">Impressions Delivered</p>
+                        </div>
+                        <div class="p-6 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800">
+                            <p class="text-4xl font-bold font-display text-accent mb-1"><span class="counter" data-target="500">0</span>+</p>
+                            <p class="text-sm text-slate-500">Successful Campaigns</p>
+                        </div>
+                        <div class="p-6 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800">
+                            <p class="text-4xl font-bold font-display text-green-500 mb-1"><span class="counter" data-target="25">0</span>k</p>
+                            <p class="text-sm text-slate-500">Optimized Hashtags</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="relative reveal order-first lg:order-last">
+                    <div class="bg-gradient-to-br from-primary to-secondary p-[1px] rounded-3xl">
+                        <div class="bg-slate-50 dark:bg-slate-950 p-8 rounded-[calc(1.5rem-1px)]">
+                            <!-- Visual Chart Mockup -->
+                            <div class="h-64 flex items-end justify-between space-x-2">
+                                <div class="w-full bg-slate-200 dark:bg-slate-800 rounded-t-lg h-1/4 transition-all hover:h-1/2 cursor-pointer"></div>
+                                <div class="w-full bg-primary/40 rounded-t-lg h-2/4 transition-all hover:h-3/4"></div>
+                                <div class="w-full bg-primary/60 rounded-t-lg h-1/3 transition-all hover:h-2/3"></div>
+                                <div class="w-full bg-primary rounded-t-lg h-3/4 transition-all hover:h-full"></div>
+                                <div class="w-full bg-secondary/40 rounded-t-lg h-1/2 transition-all hover:h-3/4"></div>
+                                <div class="w-full bg-secondary rounded-t-lg h-5/6 transition-all hover:h-full"></div>
+                                <div class="w-full bg-accent rounded-t-lg h-2/3 transition-all hover:h-full"></div>
+                            </div>
+                            <div class="flex justify-between mt-4 text-xs text-slate-400 font-medium">
+                                <span>Mon</span><span>Tue</span><span>Wed</span><span>Thu</span><span>Fri</span><span>Sat</span><span>Sun</span>
+                            </div>
+                            <div class="mt-8 flex items-center justify-between">
+                                <div>
+                                    <p class="text-2xl font-bold">2.4M</p>
+                                    <p class="text-xs text-slate-400 uppercase tracking-widest">Weekly Impressions</p>
+                                </div>
+                                <div class="text-right">
+                                    <p class="text-green-500 font-bold">+24%</p>
+                                    <p class="text-xs text-slate-400 uppercase tracking-widest">vs last week</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Strategy Process Section -->
+    <section class="py-20 bg-slate-100/50 dark:bg-slate-900/50">
+        <div class="container mx-auto px-6 text-center reveal">
+            <h2 class="text-4xl font-bold font-display mb-16">The Growth Engine</h2>
+            <div class="grid md:grid-cols-4 gap-8 relative">
+                <!-- Connector Line -->
+                <div class="hidden md:block absolute top-1/2 left-0 w-full h-[2px] bg-gradient-to-r from-primary/20 via-primary to-primary/20 -translate-y-1/2 z-0"></div>
+                
+                <!-- Step 1 -->
+                <div class="relative z-10">
+                    <div class="w-16 h-16 bg-white dark:bg-slate-900 rounded-2xl border-4 border-primary flex items-center justify-center mx-auto mb-6 shadow-xl">
+                        <span class="text-2xl font-bold text-primary">01</span>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">Discovery</h3>
+                    <p class="text-sm text-slate-500">We analyze your niche, target audience, and current performance.</p>
+                </div>
+                <!-- Step 2 -->
+                <div class="relative z-10">
+                    <div class="w-16 h-16 bg-white dark:bg-slate-900 rounded-2xl border-4 border-primary flex items-center justify-center mx-auto mb-6 shadow-xl">
+                        <span class="text-2xl font-bold text-primary">02</span>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">Research</h3>
+                    <p class="text-sm text-slate-500">Deep dive into trending tags and competitor strategies.</p>
+                </div>
+                <!-- Step 3 -->
+                <div class="relative z-10">
+                    <div class="w-16 h-16 bg-white dark:bg-slate-900 rounded-2xl border-4 border-primary flex items-center justify-center mx-auto mb-6 shadow-xl">
+                        <span class="text-2xl font-bold text-primary">03</span>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">Optimization</h3>
+                    <p class="text-sm text-slate-500">Implementing custom tag sets and content timing strategies.</p>
+                </div>
+                <!-- Step 4 -->
+                <div class="relative z-10">
+                    <div class="w-16 h-16 bg-white dark:bg-slate-900 rounded-2xl border-4 border-primary flex items-center justify-center mx-auto mb-6 shadow-xl">
+                        <span class="text-2xl font-bold text-primary">04</span>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">Growth</h3>
+                    <p class="text-sm text-slate-500">Scaling results through continuous monitoring and adjustment.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Client Success Showcase Section -->
+    <section class="py-24">
+        <div class="container mx-auto px-6">
+            <div class="flex flex-col md:flex-row justify-between items-end mb-16 reveal">
+                <div>
+                    <h2 class="text-4xl font-bold font-display mb-4">Creator Success Stories</h2>
+                    <p class="text-slate-500">See how our hashtag strategies transformed these accounts.</p>
+                </div>
+                <a href="case-studies.html" class="mt-4 md:mt-0 text-primary font-bold flex items-center hover:underline">
+                    View all cases <i data-lucide="arrow-right" class="ml-2 w-4 h-4"></i>
+                </a>
+            </div>
+            <div class="grid md:grid-cols-2 gap-12">
+                <!-- Success Card 1 -->
+                <div class="glass-card overflow-hidden group reveal">
+                    <div class="relative h-64 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1611162617474-5b21e879e113?q=80&w=1000&auto=format&fit=crop" alt="Instagram Growth" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110">
+                        <div class="absolute inset-0 bg-gradient-to-t from-slate-950 to-transparent"></div>
+                        <div class="absolute bottom-6 left-6">
+                            <span class="px-3 py-1 bg-violet-500 text-xs font-bold rounded-full text-white">Instagram</span>
+                        </div>
+                    </div>
+                    <div class="p-8">
+                        <h3 class="text-2xl font-bold mb-4">Tech Reviewer Reach Explosion</h3>
+                        <div class="grid grid-cols-2 gap-4 mb-6">
+                            <div class="p-4 bg-slate-50 dark:bg-slate-900 rounded-xl">
+                                <p class="text-xs text-slate-500 uppercase">Before</p>
+                                <p class="text-xl font-bold text-red-500">12k / mo</p>
+                            </div>
+                            <div class="p-4 bg-slate-50 dark:bg-slate-900 rounded-xl">
+                                <p class="text-xs text-slate-500 uppercase">After</p>
+                                <p class="text-xl font-bold text-green-500">240k / mo</p>
+                            </div>
+                        </div>
+                        <p class="text-slate-500 italic">"The niche-specific hashtags were a game changer. I hit the explore page within 3 days of implementation!"</p>
+                        <div class="mt-6 flex items-center">
+                            <img src="https://i.pravatar.cc/150?u=tech" class="w-10 h-10 rounded-full mr-3" alt="Client">
+                            <div>
+                                <p class="text-sm font-bold">Alex Rivera</p>
+                                <p class="text-xs text-slate-400">@techworld_alex</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Success Card 2 -->
+                <div class="glass-card overflow-hidden group reveal" style="transition-delay: 100ms;">
+                    <div class="relative h-64 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1611162616305-c69b3fa7fbe0?q=80&w=1000&auto=format&fit=crop" alt="TikTok Growth" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110">
+                        <div class="absolute inset-0 bg-gradient-to-t from-slate-950 to-transparent"></div>
+                        <div class="absolute bottom-6 left-6">
+                            <span class="px-3 py-1 bg-black text-xs font-bold rounded-full text-white border border-white/20">TikTok</span>
+                        </div>
+                    </div>
+                    <div class="p-8">
+                        <h3 class="text-2xl font-bold mb-4">Fashion Brand Virality</h3>
+                        <div class="grid grid-cols-2 gap-4 mb-6">
+                            <div class="p-4 bg-slate-50 dark:bg-slate-900 rounded-xl">
+                                <p class="text-xs text-slate-500 uppercase">Followers</p>
+                                <p class="text-xl font-bold text-slate-400">2.5k</p>
+                            </div>
+                            <div class="p-4 bg-slate-50 dark:bg-slate-900 rounded-xl">
+                                <p class="text-xs text-slate-500 uppercase">Now</p>
+                                <p class="text-xl font-bold text-green-500">85k+</p>
+                            </div>
+                        </div>
+                        <p class="text-slate-500 italic">"Our conversion rate from TikTok went up by 400%. The strategy is scientific and it works."</p>
+                        <div class="mt-6 flex items-center">
+                            <img src="https://i.pravatar.cc/150?u=fashion" class="w-10 h-10 rounded-full mr-3" alt="Client">
+                            <div>
+                                <p class="text-sm font-bold">Sarah Chen</p>
+                                <p class="text-xs text-slate-400">Founder, Luminous Style</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-slate-950 text-slate-400 py-20 border-t border-slate-800">
+        <div class="container mx-auto px-6">
+            <div class="grid md:grid-cols-4 gap-12 mb-16">
+                <div class="col-span-1 md:col-span-1">
+                    <a href="index.html" class="flex items-center space-x-2 mb-6">
+                        <div class="w-8 h-8 bg-gradient-to-br from-primary to-secondary rounded-lg flex items-center justify-center text-white">
+                            <i data-lucide="trending-up" class="w-5 h-5"></i>
+                        </div>
+                        <span class="text-xl font-bold font-display text-white">ViralGrow</span>
+                    </a>
+                    <p class="text-sm leading-relaxed">
+                        Empowering creators with data-driven social media growth strategies. Scale your influence scientifically.
+                    </p>
+                    <div class="flex space-x-4 mt-6">
+                        <a href="#" class="hover:text-primary transition-colors"><i data-lucide="instagram"></i></a>
+                        <a href="#" class="hover:text-primary transition-colors"><i data-lucide="twitter"></i></a>
+                        <a href="#" class="hover:text-primary transition-colors"><i data-lucide="linkedin"></i></a>
+                        <a href="#" class="hover:text-primary transition-colors"><i data-lucide="youtube"></i></a>
+                    </div>
+                </div>
+                <div>
+                    <h4 class="text-white font-bold mb-6">Quick Links</h4>
+                    <ul class="space-y-4 text-sm">
+                        <li><a href="index.html" class="hover:text-white transition-colors">Home 1</a></li>
+                        <li><a href="home2.html" class="hover:text-white transition-colors">Home 2</a></li>
+                        <li><a href="about.html" class="hover:text-white transition-colors">About Me</a></li>
+                        <li><a href="services.html" class="hover:text-white transition-colors">Services</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-white font-bold mb-6">Resources</h4>
+                    <ul class="space-y-4 text-sm">
+                        <li><a href="case-studies.html" class="hover:text-white transition-colors">Case Studies</a></li>
+                        <li><a href="blog.html" class="hover:text-white transition-colors">Growth Blog</a></li>
+                        <li><a href="dashboard.html" class="hover:text-white transition-colors">Creator Dashboard</a></li>
+                        <li><a href="contact.html" class="hover:text-white transition-colors">Book a Call</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-white font-bold mb-6">Newsletter</h4>
+                    <p class="text-sm mb-4">Get the latest growth hacks directly in your inbox.</p>
+                    <form class="flex flex-col space-y-2">
+                        <input type="email" placeholder="Email address" class="bg-slate-900 border border-slate-800 rounded-lg px-4 py-2 text-white focus:outline-none focus:border-primary">
+                        <button class="bg-primary text-white rounded-lg px-4 py-2 font-bold hover:bg-violet-600 transition-colors">Subscribe</button>
+                    </form>
+                </div>
+            </div>
+            <div class="pt-8 border-t border-slate-800 flex flex-col md:flex-row justify-between items-center space-y-4 md:space-y-0">
+                <p class="text-xs">&copy; 2024 ViralGrow Growth Consulting. All rights reserved.</p>
+                <div class="flex space-x-6 text-xs">
+                    <a href="#" class="hover:text-white">Privacy Policy</a>
+                    <a href="#" class="hover:text-white">Terms of Service</a>
+                    <a href="#" class="hover:text-white">Cookie Policy</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+</html>
