@@ -17,10 +17,19 @@ document.addEventListener('DOMContentLoaded', () => {
 
     // RTL Toggle
     const rtlToggle = document.getElementById('rtl-toggle');
+    
+    // Check for saved direction
+    if (localStorage.getItem('rtl') === 'true') {
+        htmlElement.setAttribute('dir', 'rtl');
+        const span = rtlToggle?.querySelector('span');
+        if (span) span.innerText = 'LTR';
+    }
+
     rtlToggle?.addEventListener('click', () => {
         const currentDir = htmlElement.getAttribute('dir');
         const newDir = currentDir === 'rtl' ? 'ltr' : 'rtl';
         htmlElement.setAttribute('dir', newDir);
+        localStorage.setItem('rtl', newDir === 'rtl' ? 'true' : 'false');
         const span = rtlToggle.querySelector('span');
         if (span) {
             span.innerText = newDir === 'rtl' ? 'LTR' : 'RTL';

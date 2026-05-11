@@ -76,7 +76,7 @@ h1, h2, h3, h4, h5, h6 {
 
 /* Navbar utilities */
 .nav-link {
-    @apply relative px-3 py-2 text-sm font-medium transition-colors hover:text-violet-500;
+    @apply relative px-3 py-2 text-sm font-medium transition-colors text-slate-600 dark:text-slate-400 hover:text-violet-500 dark:hover:text-white;
 }
 
 .nav-link::after {

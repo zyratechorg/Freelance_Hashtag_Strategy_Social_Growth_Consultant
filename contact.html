@@ -54,8 +54,8 @@
                         <i data-lucide="sun" class="dark:hidden"></i>
                         <i data-lucide="moon" class="hidden dark:block"></i>
                     </button>
-                    <button id="rtl-toggle" class="p-2 rounded-lg hover:bg-slate-200 dark:hover:bg-slate-800 transition-colors">
-                        <i data-lucide="languages"></i>
+                    <button id="rtl-toggle" class="w-10 h-10 flex items-center justify-center rounded-lg hover:bg-slate-200 dark:hover:bg-slate-800 transition-colors">
+                        <span class="text-[10px] font-bold">RTL</span>
                     </button>
                     <a href="signup.html" class="px-6 py-2 bg-primary text-white rounded-full font-medium hover:bg-violet-600 transition-all shadow-lg shadow-violet-500/20">Sign Up</a>
                 </div>
@@ -102,20 +102,20 @@
                     <form class="space-y-6">
                         <div class="grid md:grid-cols-2 gap-6">
                             <div>
-                                <label class="block text-xs font-bold uppercase text-slate-500 mb-2">Full Name</label>
+                                <label class="block text-xs font-bold uppercase text-slate-600 mb-2">Full Name</label>
                                 <input type="text" placeholder="John Doe" class="w-full bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-xl px-4 py-3 focus:outline-none focus:border-primary">
                             </div>
                             <div>
-                                <label class="block text-xs font-bold uppercase text-slate-500 mb-2">Email Address</label>
+                                <label class="block text-xs font-bold uppercase text-slate-600 mb-2">Email Address</label>
                                 <input type="email" placeholder="john@example.com" class="w-full bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-xl px-4 py-3 focus:outline-none focus:border-primary">
                             </div>
                         </div>
                         <div>
-                            <label class="block text-xs font-bold uppercase text-slate-500 mb-2">Social Handle (@)</label>
+                            <label class="block text-xs font-bold uppercase text-slate-600 mb-2">Social Handle (@)</label>
                             <input type="text" placeholder="@yourbrand" class="w-full bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-xl px-4 py-3 focus:outline-none focus:border-primary">
                         </div>
                         <div>
-                            <label class="block text-xs font-bold uppercase text-slate-500 mb-2">Primary Goal</label>
+                            <label class="block text-xs font-bold uppercase text-slate-600 mb-2">Primary Goal</label>
                             <select class="w-full bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-xl px-4 py-3 focus:outline-none focus:border-primary">
                                 <option>Increase Reach</option>
                                 <option>Improve Engagement</option>
@@ -124,7 +124,7 @@
                             </select>
                         </div>
                         <div>
-                            <label class="block text-xs font-bold uppercase text-slate-500 mb-2">Message</label>
+                            <label class="block text-xs font-bold uppercase text-slate-600 mb-2">Message</label>
                             <textarea rows="5" placeholder="Tell me about your brand and what you hope to achieve..." class="w-full bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-xl px-4 py-3 focus:outline-none focus:border-primary"></textarea>
                         </div>
                         <button class="w-full py-4 bg-primary text-white rounded-xl font-bold hover:bg-violet-600 transition-all shadow-lg shadow-primary/20">Send Inquiry</button>
@@ -142,42 +142,66 @@
                                 <div>
                                     <h4 class="text-xl font-bold mb-2">Free 15-Min Discovery Call</h4>
                                     <p class="text-slate-400 text-sm mb-4">Let's see if we're a good fit for each other. No pressure, just data.</p>
-                                    <a href="#" class="inline-flex items-center px-6 py-3 bg-white text-slate-900 rounded-xl font-bold hover:bg-primary hover:text-white transition-all">Book Now <i data-lucide="calendar" class="ml-2 w-4 h-4"></i></a>
+                                    <a href="#" class="inline-flex items-center px-6 py-3 bg-white text-slate-900 rounded-xl font-bold hover:bg-primary hover:text-primary transition-colors transition-all">Book Now <i data-lucide="calendar" class="ml-2 w-4 h-4"></i></a>
                                 </div>
                             </div>
                         </div>
                     </div>
 
                     <div class="reveal" style="transition-delay: 100ms;">
-                        <h2 class="text-2xl font-bold mb-6">Contact Info</h2>
-                        <div class="space-y-6">
-                            <div class="flex items-center space-x-4">
-                                <div class="w-12 h-12 bg-primary/10 rounded-xl flex items-center justify-center text-primary">
-                                    <i data-lucide="mail"></i>
-                                </div>
-                                <div>
-                                    <p class="text-xs text-slate-500 uppercase font-bold">Email</p>
-                                    <p class="font-bold">hello@viralgrow.com</p>
-                                </div>
-                            </div>
-                            <div class="flex items-center space-x-4">
-                                <div class="w-12 h-12 bg-secondary/10 rounded-xl flex items-center justify-center text-secondary">
-                                    <i data-lucide="map-pin"></i>
-                                </div>
-                                <div>
-                                    <p class="text-xs text-slate-500 uppercase font-bold">Base</p>
-                                    <p class="font-bold">Digital Nomad | Austin, TX</p>
-                                </div>
-                            </div>
-                            <div class="flex items-center space-x-4">
-                                <div class="w-12 h-12 bg-accent/10 rounded-xl flex items-center justify-center text-accent">
-                                    <i data-lucide="instagram"></i>
-                                </div>
-                                <div>
-                                    <p class="text-xs text-slate-500 uppercase font-bold">Social</p>
-                                    <p class="font-bold">@viralgrow_elara</p>
+                        <h2 class="text-2xl font-bold mb-8">Connect with Elara</h2>
+                        
+                        <!-- Map Integration -->
+                        <div class="w-full h-80 bg-slate-200 dark:bg-slate-800 rounded-[2.5rem] mb-8 overflow-hidden relative shadow-2xl border border-white/20">
+                            <iframe 
+                                class="w-full h-full grayscale hover:grayscale-0 transition-all duration-700 opacity-80"
+                                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d110204.74637223472!2d-97.83178285515206!3d30.307760904323267!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8644b599a02032d9%3A0x63c8a39297c4a175!2sAustin%2C%20TX!5e0!3m2!1sen!2sus!4v1715420000000!5m2!1sen!2sus" 
+                                style="border:0;" 
+                                allowfullscreen="" 
+                                loading="lazy">
+                            </iframe>
+                            <div class="absolute bottom-6 left-6 z-10">
+                                <div class="glass p-4 rounded-2xl shadow-xl flex items-center space-x-3 border border-white/20">
+                                    <div class="w-10 h-10 bg-primary rounded-xl flex items-center justify-center text-white shadow-lg shadow-primary/20">
+                                        <i data-lucide="map-pin"></i>
+                                    </div>
+                                    <div>
+                                        <p class="text-[10px] font-black uppercase text-slate-500 tracking-wider">Base Operations</p>
+                                        <p class="text-sm font-bold">Austin, Texas</p>
+                                    </div>
                                 </div>
                             </div>
+                        </div>
+
+                        <div class="grid grid-cols-2 gap-4">
+                            <a href="#" class="glass-card p-6 flex flex-col items-center text-center group hover:border-primary transition-all">
+                                <div class="w-16 h-16 rounded-2xl overflow-hidden mb-4 shadow-lg group-hover:scale-110 transition-transform">
+                                    <img src="instagram_icon.png" class="w-full h-full object-cover" alt="Instagram">
+                                </div>
+                                <p class="text-xs font-bold uppercase text-slate-600 mb-1">Instagram</p>
+                                <p class="text-sm font-bold">@viralgrow</p>
+                            </a>
+                            <a href="#" class="glass-card p-6 flex flex-col items-center text-center group hover:border-red-500 transition-all">
+                                <div class="w-16 h-16 rounded-2xl overflow-hidden mb-4 shadow-lg group-hover:scale-110 transition-transform">
+                                    <img src="youtube_icon.png" class="w-full h-full object-cover" alt="YouTube">
+                                </div>
+                                <p class="text-xs font-bold uppercase text-slate-600 mb-1">YouTube</p>
+                                <p class="text-sm font-bold">ViralGrow TV</p>
+                            </a>
+                            <a href="#" class="glass-card p-6 flex flex-col items-center text-center group hover:border-black dark:hover:border-white transition-all">
+                                <div class="w-16 h-16 rounded-2xl overflow-hidden mb-4 shadow-lg group-hover:scale-110 transition-transform">
+                                    <img src="tiktok_icon.png" class="w-full h-full object-cover" alt="TikTok">
+                                </div>
+                                <p class="text-xs font-bold uppercase text-slate-600 mb-1">TikTok</p>
+                                <p class="text-sm font-bold">@viral_growth</p>
+                            </a>
+                            <a href="#" class="glass-card p-6 flex flex-col items-center text-center group hover:border-blue-700 transition-all">
+                                <div class="w-16 h-16 rounded-2xl overflow-hidden mb-4 shadow-lg group-hover:scale-110 transition-transform">
+                                    <img src="linkedin_icon.png" class="w-full h-full object-cover" alt="LinkedIn">
+                                </div>
+                                <p class="text-xs font-bold uppercase text-slate-600 mb-1">LinkedIn</p>
+                                <p class="text-sm font-bold">Elara Vance</p>
+                            </a>
                         </div>
                     </div>
                 </div>
@@ -186,7 +210,7 @@
     </section>
 
     <!-- Footer -->
-    <footer class="bg-slate-950 text-slate-400 py-20 border-t border-slate-800">
+    <footer class="bg-slate-50 dark:bg-slate-950 text-slate-600 dark:text-slate-400 py-20 border-t border-slate-200 dark:border-slate-800 transition-colors">
         <div class="container mx-auto px-6">
             <div class="grid md:grid-cols-4 gap-12 mb-16">
                 <div class="col-span-1 md:col-span-1">
@@ -194,7 +218,7 @@
                         <div class="w-8 h-8 bg-gradient-to-br from-primary to-secondary rounded-lg flex items-center justify-center text-white">
                             <i data-lucide="trending-up" class="w-5 h-5"></i>
                         </div>
-                        <span class="text-xl font-bold font-display text-white">ViralGrow</span>
+                        <span class="text-xl font-bold font-display text-slate-900 dark:text-slate-900 dark:text-white">ViralGrow</span>
                     </a>
                     <p class="text-sm leading-relaxed">
                         Empowering creators with data-driven social media growth strategies. Scale your influence scientifically.
@@ -207,38 +231,38 @@
                     </div>
                 </div>
                 <div>
-                    <h4 class="text-white font-bold mb-6">Quick Links</h4>
+                    <h4 class="text-slate-900 dark:text-slate-900 dark:text-white font-bold mb-6">Quick Links</h4>
                     <ul class="space-y-4 text-sm">
-                        <li><a href="index.html" class="hover:text-white transition-colors">Home 1</a></li>
-                        <li><a href="home2.html" class="hover:text-white transition-colors">Home 2</a></li>
-                        <li><a href="about.html" class="hover:text-white transition-colors">About Me</a></li>
-                        <li><a href="services.html" class="hover:text-white transition-colors">Services</a></li>
+                        <li><a href="index.html" class="hover:text-primary transition-colors">Home 1</a></li>
+                        <li><a href="home2.html" class="hover:text-primary transition-colors">Home 2</a></li>
+                        <li><a href="about.html" class="hover:text-primary transition-colors">About Me</a></li>
+                        <li><a href="services.html" class="hover:text-primary transition-colors">Services</a></li>
                     </ul>
                 </div>
                 <div>
-                    <h4 class="text-white font-bold mb-6">Resources</h4>
+                    <h4 class="text-slate-900 dark:text-slate-900 dark:text-white font-bold mb-6">Resources</h4>
                     <ul class="space-y-4 text-sm">
-                        <li><a href="case-studies.html" class="hover:text-white transition-colors">Case Studies</a></li>
-                        <li><a href="blog.html" class="hover:text-white transition-colors">Growth Blog</a></li>
-                        <li><a href="dashboard.html" class="hover:text-white transition-colors">Creator Dashboard</a></li>
-                        <li><a href="contact.html" class="hover:text-white transition-colors">Book a Call</a></li>
+                        <li><a href="case-studies.html" class="hover:text-primary transition-colors">Case Studies</a></li>
+                        <li><a href="blog.html" class="hover:text-primary transition-colors">Growth Blog</a></li>
+                        <li><a href="dashboard.html" class="hover:text-primary transition-colors">Creator Dashboard</a></li>
+                        <li><a href="contact.html" class="hover:text-primary transition-colors">Book a Call</a></li>
                     </ul>
                 </div>
                 <div>
-                    <h4 class="text-white font-bold mb-6">Newsletter</h4>
+                    <h4 class="text-slate-900 dark:text-slate-900 dark:text-white font-bold mb-6">Newsletter</h4>
                     <p class="text-sm mb-4">Get the latest growth hacks directly in your inbox.</p>
                     <form class="flex flex-col space-y-2">
-                        <input type="email" placeholder="Email address" class="bg-slate-900 border border-slate-800 rounded-lg px-4 py-2 text-white focus:outline-none focus:border-primary">
+                        <input type="email" placeholder="Email address" class="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-lg px-4 py-2 text-slate-900 dark:text-white focus:outline-none focus:border-primary">
                         <button class="bg-primary text-white rounded-lg px-4 py-2 font-bold hover:bg-violet-600 transition-colors">Subscribe</button>
                     </form>
                 </div>
             </div>
-            <div class="pt-8 border-t border-slate-800 flex flex-col md:flex-row justify-between items-center space-y-4 md:space-y-0">
+            <div class="pt-8 border-t border-slate-200 dark:border-slate-800 flex flex-col md:flex-row justify-between items-center space-y-4 md:space-y-0">
                 <p class="text-xs">&copy; 2024 ViralGrow Growth Consulting. All rights reserved.</p>
                 <div class="flex space-x-6 text-xs">
-                    <a href="#" class="hover:text-white">Privacy Policy</a>
-                    <a href="#" class="hover:text-white">Terms of Service</a>
-                    <a href="#" class="hover:text-white">Cookie Policy</a>
+                    <a href="#" class="hover:text-primary transition-colors">Privacy Policy</a>
+                    <a href="#" class="hover:text-primary transition-colors">Terms of Service</a>
+                    <a href="#" class="hover:text-primary transition-colors">Cookie Policy</a>
                 </div>
             </div>
         </div>
