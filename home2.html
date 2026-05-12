@@ -49,23 +49,32 @@
                     <a href="services.html" class="nav-link">Services</a>
                     <a href="case-studies.html" class="nav-link">Cases</a>
                     <a href="blog.html" class="nav-link">Blog</a>
-                    <a href="dashboard.html" class="nav-link">Dashboard</a>
                     <a href="contact.html" class="nav-link">Contact</a>
+                    <a href="dashboard.html" class="nav-link">Dashboard</a>
+                    
                 </div>
                 <div class="flex items-center space-x-4 border-l border-slate-200 dark:border-slate-800 pl-6">
-                    <button id="theme-toggle"
-                        class="p-2 rounded-lg hover:bg-slate-200 dark:hover:bg-slate-800 transition-colors">
+                    <button id="theme-toggle" class="theme-toggle p-2 rounded-lg hover:bg-slate-200 dark:hover:bg-slate-800 transition-colors">
                         <i data-lucide="sun" class="dark:hidden"></i>
                         <i data-lucide="moon" class="hidden dark:block"></i>
                     </button>
-                    <button id="rtl-toggle"
-                        class="p-2 rounded-lg hover:bg-slate-200 dark:hover:bg-slate-800 transition-colors">
+                    <button id="rtl-toggle" class="rtl-toggle p-2 rounded-lg hover:bg-slate-200 dark:hover:bg-slate-800 transition-colors">
                         <i data-lucide="languages"></i>
                     </button>
                     <a href="signup.html"
                         class="px-6 py-2 bg-primary text-white rounded-full font-medium hover:bg-violet-600 transition-all shadow-lg shadow-violet-500/20">Sign
                         Up</a>
                 </div>
+            </div>
+            
+            <div class="flex lg:hidden items-center space-x-2 mr-2">
+                <button class="theme-toggle p-2 rounded-lg hover:bg-slate-200 dark:hover:bg-slate-800 transition-colors">
+                    <i data-lucide="sun" class="dark:hidden w-5 h-5"></i>
+                    <i data-lucide="moon" class="hidden dark:block w-5 h-5"></i>
+                </button>
+                <button class="rtl-toggle p-2 rounded-lg hover:bg-slate-200 dark:hover:bg-slate-800 transition-colors">
+                    <i data-lucide="languages" class="w-5 h-5"></i>
+                </button>
             </div>
             <button id="mobile-menu-btn" class="lg:hidden p-2">
                 <i data-lucide="menu"></i>
@@ -79,8 +88,8 @@
             <a href="services.html" class="text-lg font-medium">Services</a>
             <a href="case-studies.html" class="text-lg font-medium">Cases</a>
             <a href="blog.html" class="text-lg font-medium">Blog</a>
-            <a href="dashboard.html" class="text-lg font-medium">Dashboard</a>
             <a href="contact.html" class="text-lg font-medium">Contact</a>
+            <a href="dashboard.html" class="text-lg font-medium">Dashboard</a>
             <hr class="border-slate-200 dark:border-slate-800">
             <div class="flex items-center justify-center">
                 <a href="signup.html"
@@ -135,10 +144,10 @@
                     style="animation-duration: 3s;">
                     <div class="flex items-center space-x-3">
                         <div class="bg-green-500/20 p-2 rounded-lg"><i data-lucide="trending-up"
-                                class="text-green-500 w-5 h-5"></i></div>
+                                class="text-green-600 dark:text-green-400 w-5 h-5"></i></div>
                         <div>
-                            <p class="text-xs text-slate-400">Reach Increase</p>
-                            <p class="text-lg font-bold text-green-500">+145%</p>
+                            <p class="text-xs text-slate-500 dark:text-slate-400 font-medium">Reach Increase</p>
+                            <p class="text-lg font-bold text-green-600 dark:text-green-400">+145%</p>
                         </div>
                     </div>
                 </div>
@@ -476,11 +485,10 @@
             <div class="grid md:grid-cols-4 gap-12 mb-16">
                 <div class="col-span-1 md:col-span-1">
                     <a href="index.html" class="flex items-center space-x-2 mb-6">
-                        <div
-                            class="w-8 h-8 bg-gradient-to-br from-primary to-secondary rounded-lg flex items-center justify-center text-white">
-                            <i data-lucide="trending-up" class="w-5 h-5"></i>
+                        <div class="w-10 h-10 bg-gradient-to-br from-primary to-secondary rounded-xl flex items-center justify-center text-white">
+                            <i data-lucide="trending-up"></i>
                         </div>
-                        <span class="text-xl font-bold font-display text-white">ViralGrow</span>
+                        <span class="text-2xl font-bold font-display gradient-text">ViralGrow</span>
                     </a>
                     <p class="text-sm leading-relaxed">
                         Empowering creators with data-driven social media growth strategies. Scale your influence

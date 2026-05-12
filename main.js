@@ -1,6 +1,6 @@
 document.addEventListener('DOMContentLoaded', () => {
     // Theme Toggle
-    const themeToggle = document.getElementById('theme-toggle');
+    const themeToggles = document.querySelectorAll('.theme-toggle');
     const htmlElement = document.documentElement;
     
     // Check for saved theme or system preference
@@ -10,30 +10,35 @@ document.addEventListener('DOMContentLoaded', () => {
         htmlElement.classList.add('dark');
     }
 
-    themeToggle?.addEventListener('click', () => {
-        htmlElement.classList.toggle('dark');
-        localStorage.setItem('theme', htmlElement.classList.contains('dark') ? 'dark' : 'light');
+    themeToggles.forEach(toggle => {
+        toggle.addEventListener('click', () => {
+            htmlElement.classList.toggle('dark');
+            localStorage.setItem('theme', htmlElement.classList.contains('dark') ? 'dark' : 'light');
+        });
     });
 
     // RTL Toggle
-    const rtlToggle = document.getElementById('rtl-toggle');
+    const rtlToggles = document.querySelectorAll('.rtl-toggle');
     
-    // Check for saved direction
+    const updateRTLUI = (isRTL) => {
+        htmlElement.setAttribute('dir', isRTL ? 'rtl' : 'ltr');
+        localStorage.setItem('rtl', isRTL ? 'true' : 'false');
+        rtlToggles.forEach(toggle => {
+            const span = toggle.querySelector('span');
+            if (span) span.innerText = isRTL ? 'LTR' : 'RTL';
+        });
+    };
+
+    // Initial check
     if (localStorage.getItem('rtl') === 'true') {
-        htmlElement.setAttribute('dir', 'rtl');
-        const span = rtlToggle?.querySelector('span');
-        if (span) span.innerText = 'LTR';
+        updateRTLUI(true);
     }
 
-    rtlToggle?.addEventListener('click', () => {
-        const currentDir = htmlElement.getAttribute('dir');
-        const newDir = currentDir === 'rtl' ? 'ltr' : 'rtl';
-        htmlElement.setAttribute('dir', newDir);
-        localStorage.setItem('rtl', newDir === 'rtl' ? 'true' : 'false');
-        const span = rtlToggle.querySelector('span');
-        if (span) {
-            span.innerText = newDir === 'rtl' ? 'LTR' : 'RTL';
-        }
+    rtlToggles.forEach(toggle => {
+        toggle.addEventListener('click', () => {
+            const isRTL = htmlElement.getAttribute('dir') !== 'rtl';
+            updateRTLUI(isRTL);
+        });
     });
 
     // Mobile Menu Toggle

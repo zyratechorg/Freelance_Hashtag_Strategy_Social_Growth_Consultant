@@ -50,15 +50,16 @@
                     <a href="services.html" class="nav-link">Services</a>
                     <a href="case-studies.html" class="nav-link">Cases</a>
                     <a href="blog.html" class="nav-link">Blog</a>
-                    <a href="dashboard.html" class="nav-link">Dashboard</a>
                     <a href="contact.html" class="nav-link">Contact</a>
+                    <a href="dashboard.html" class="nav-link">Dashboard</a>
+                    
                 </div>
                 <div class="flex items-center space-x-4 border-l border-slate-200 dark:border-slate-800 pl-6">
-                    <button id="theme-toggle" class="w-10 h-10 flex items-center justify-center rounded-lg hover:bg-slate-200 dark:hover:bg-slate-800 transition-colors" title="Toggle Theme">
+                    <button id="theme-toggle" class="theme-toggle w-10 h-10 flex items-center justify-center rounded-lg hover:bg-slate-200 dark:hover:bg-slate-800 transition-colors" title="Toggle Theme">
                         <i data-lucide="sun" class="dark:hidden w-5 h-5"></i>
                         <i data-lucide="moon" class="hidden dark:block w-5 h-5"></i>
                     </button>
-                    <button id="rtl-toggle" class="w-10 h-10 flex items-center justify-center rounded-lg hover:bg-slate-200 dark:hover:bg-slate-800 transition-colors">
+                    <button id="rtl-toggle" class="rtl-toggle w-10 h-10 flex items-center justify-center rounded-lg hover:bg-slate-200 dark:hover:bg-slate-800 transition-colors">
                         <span class="text-[10px] font-bold">RTL</span>
                     </button>
                     <a href="signup.html" class="px-6 py-2 bg-primary text-white rounded-full font-medium hover:bg-violet-600 transition-all shadow-lg shadow-violet-500/20">Sign Up</a>
@@ -66,6 +67,16 @@
             </div>
 
             <!-- Mobile Menu Btn -->
+            
+            <div class="flex lg:hidden items-center space-x-2 mr-2">
+                <button class="theme-toggle p-2 rounded-lg hover:bg-slate-200 dark:hover:bg-slate-800 transition-colors">
+                    <i data-lucide="sun" class="dark:hidden w-5 h-5"></i>
+                    <i data-lucide="moon" class="hidden dark:block w-5 h-5"></i>
+                </button>
+                <button class="rtl-toggle p-2 rounded-lg hover:bg-slate-200 dark:hover:bg-slate-800 transition-colors">
+                    <i data-lucide="languages" class="w-5 h-5"></i>
+                </button>
+            </div>
             <button id="mobile-menu-btn" class="lg:hidden p-2">
                 <i data-lucide="menu"></i>
             </button>
@@ -79,8 +90,8 @@
             <a href="services.html" class="text-lg font-medium">Services</a>
             <a href="case-studies.html" class="text-lg font-medium">Cases</a>
             <a href="blog.html" class="text-lg font-medium">Blog</a>
-            <a href="dashboard.html" class="text-lg font-medium">Dashboard</a>
             <a href="contact.html" class="text-lg font-medium">Contact</a>
+            <a href="dashboard.html" class="text-lg font-medium">Dashboard</a>
             <hr class="border-slate-200 dark:border-slate-800">
                 <a href="signup.html" class="px-6 py-2 bg-primary text-white rounded-full font-medium">Sign Up</a>
         </div>
@@ -119,10 +130,10 @@
                 <!-- Floating Mini UI -->
                 <div class="absolute top-10 -left-10 glass p-4 rounded-2xl shadow-xl border border-white/20 animate-bounce" style="animation-duration: 3s;">
                     <div class="flex items-center space-x-3">
-                        <div class="bg-green-500/20 p-2 rounded-lg"><i data-lucide="trending-up" class="text-green-500 w-5 h-5"></i></div>
+                        <div class="bg-green-500/20 p-2 rounded-lg"><i data-lucide="trending-up" class="text-green-600 dark:text-green-400 w-5 h-5"></i></div>
                         <div>
-                            <p class="text-xs text-slate-400">Reach Increase</p>
-                            <p class="text-lg font-bold text-green-500">+145%</p>
+                            <p class="text-xs text-slate-500 dark:text-slate-400 font-medium">Reach Increase</p>
+                            <p class="text-lg font-bold text-green-600 dark:text-green-400">+145%</p>
                         </div>
                     </div>
                 </div>
@@ -154,11 +165,11 @@
         <div class="container mx-auto px-6">
             <div class="text-center mb-16 reveal">
                 <h2 class="text-4xl font-bold font-display mb-4">Trending Hashtag Insights</h2>
-                <p class="text-slate-600 max-w-2xl mx-auto">Real-time performance metrics across the most viral categories in your niche.</p>
+                <p class="text-slate-600 dark:text-slate-400 max-w-2xl mx-auto">Real-time performance metrics across the most viral categories in your niche.</p>
             </div>
             <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
                 <!-- Card 1 -->
-                <div class="glass-card p-6 reveal">
+                <div class="glass-card p-6 reveal border-violet-500/20 dark:border-violet-500/10">
                     <div class="flex justify-between items-start mb-6">
                         <div class="p-3 bg-violet-500/10 rounded-xl text-violet-500">
                             <i data-lucide="camera"></i>
@@ -166,14 +177,14 @@
                         <span class="text-xs font-bold text-green-500 bg-green-500/10 px-2 py-1 rounded">High Viral Potential</span>
                     </div>
                     <h3 class="text-xl font-bold mb-2">Lifestyle & Vlogs</h3>
-                    <p class="text-sm text-slate-600 mb-4">#morningroutine, #aestheticvlog, #lifestyle</p>
+                    <p class="text-sm text-slate-600 dark:text-slate-400 mb-4">#morningroutine, #aestheticvlog, #lifestyle</p>
                     <div class="flex items-center justify-between pt-4 border-t border-slate-200 dark:border-slate-800">
-                        <span class="text-xs text-slate-400">Engagement</span>
+                        <span class="text-xs text-slate-400 dark:text-slate-500 uppercase font-bold tracking-wider">Engagement</span>
                         <span class="text-sm font-bold">8.4%</span>
                     </div>
                 </div>
                 <!-- Card 2 -->
-                <div class="glass-card p-6 reveal" style="transition-delay: 100ms;">
+                <div class="glass-card p-6 reveal border-blue-500/20 dark:border-blue-500/10" style="transition-delay: 100ms;">
                     <div class="flex justify-between items-start mb-6">
                         <div class="p-3 bg-blue-500/10 rounded-xl text-blue-500">
                             <i data-lucide="code"></i>
@@ -181,14 +192,14 @@
                         <span class="text-xs font-bold text-blue-500 bg-blue-500/10 px-2 py-1 rounded">Steady Growth</span>
                     </div>
                     <h3 class="text-xl font-bold mb-2">Tech & AI</h3>
-                    <p class="text-sm text-slate-600 mb-4">#aiart, #webdev, #productivity</p>
+                    <p class="text-sm text-slate-600 dark:text-slate-400 mb-4">#aiart, #webdev, #productivity</p>
                     <div class="flex items-center justify-between pt-4 border-t border-slate-200 dark:border-slate-800">
-                        <span class="text-xs text-slate-400">Engagement</span>
+                        <span class="text-xs text-slate-400 dark:text-slate-500 uppercase font-bold tracking-wider">Engagement</span>
                         <span class="text-sm font-bold">6.2%</span>
                     </div>
                 </div>
                 <!-- Card 3 -->
-                <div class="glass-card p-6 reveal" style="transition-delay: 200ms;">
+                <div class="glass-card p-6 reveal border-fuchsia-500/20 dark:border-fuchsia-500/10" style="transition-delay: 200ms;">
                     <div class="flex justify-between items-start mb-6">
                         <div class="p-3 bg-fuchsia-500/10 rounded-xl text-fuchsia-500">
                             <i data-lucide="shopping-bag"></i>
@@ -196,14 +207,14 @@
                         <span class="text-xs font-bold text-amber-500 bg-amber-500/10 px-2 py-1 rounded">Commercial</span>
                     </div>
                     <h3 class="text-xl font-bold mb-2">Fashion & Retail</h3>
-                    <p class="text-sm text-slate-600 mb-4">#outfitinspo, #sustainablefashion</p>
+                    <p class="text-sm text-slate-600 dark:text-slate-400 mb-4">#outfitinspo, #sustainablefashion</p>
                     <div class="flex items-center justify-between pt-4 border-t border-slate-200 dark:border-slate-800">
-                        <span class="text-xs text-slate-400">Engagement</span>
+                        <span class="text-xs text-slate-400 dark:text-slate-500 uppercase font-bold tracking-wider">Engagement</span>
                         <span class="text-sm font-bold">5.8%</span>
                     </div>
                 </div>
                 <!-- Card 4 -->
-                <div class="glass-card p-6 reveal" style="transition-delay: 300ms;">
+                <div class="glass-card p-6 reveal border-emerald-500/20 dark:border-emerald-500/10" style="transition-delay: 300ms;">
                     <div class="flex justify-between items-start mb-6">
                         <div class="p-3 bg-emerald-500/10 rounded-xl text-emerald-500">
                             <i data-lucide="utensils"></i>
@@ -211,9 +222,9 @@
                         <span class="text-xs font-bold text-red-500 bg-red-500/10 px-2 py-1 rounded">Very Competitive</span>
                     </div>
                     <h3 class="text-xl font-bold mb-2">Food & Recipes</h3>
-                    <p class="text-sm text-slate-600 mb-4">#quickrecipes, #foodporn, #vegan</p>
+                    <p class="text-sm text-slate-600 dark:text-slate-400 mb-4">#quickrecipes, #foodporn, #vegan</p>
                     <div class="flex items-center justify-between pt-4 border-t border-slate-200 dark:border-slate-800">
-                        <span class="text-xs text-slate-400">Engagement</span>
+                        <span class="text-xs text-slate-400 dark:text-slate-500 uppercase font-bold tracking-wider">Engagement</span>
                         <span class="text-sm font-bold">12.1%</span>
                     </div>
                 </div>
@@ -224,30 +235,12 @@
     <!-- Creator Growth Metrics Section -->
     <section class="py-24">
         <div class="container mx-auto px-6">
+            <div class="text-center mb-16 reveal">
+                <h2 class="text-4xl font-bold font-display mb-6">Metrics that Drive <span class="gradient-text">Real Results</span></h2>
+                <p class="text-slate-600 dark:text-slate-400 max-w-2xl mx-auto">We don't just look at followers. We focus on the KPIs that matter for monetization and brand authority.</p>
+            </div>
+            
             <div class="grid lg:grid-cols-2 gap-16 items-center">
-                <div class="reveal">
-                    <h2 class="text-4xl font-bold font-display mb-6">Metrics that Drive <span class="gradient-text">Real Results</span></h2>
-                    <p class="text-slate-600 mb-8">We don't just look at followers. We focus on the KPIs that matter for monetization and brand authority.</p>
-                    
-                    <div class="grid grid-cols-2 gap-8">
-                        <div class="p-6 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800">
-                            <p class="text-4xl font-bold font-display text-primary mb-1"><span class="counter" data-target="98">0</span>%</p>
-                            <p class="text-sm text-slate-600">Avg. Reach Improvement</p>
-                        </div>
-                        <div class="p-6 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800">
-                            <p class="text-4xl font-bold font-display text-secondary mb-1"><span class="counter" data-target="12">0</span>M+</p>
-                            <p class="text-sm text-slate-600">Impressions Delivered</p>
-                        </div>
-                        <div class="p-6 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800">
-                            <p class="text-4xl font-bold font-display text-accent mb-1"><span class="counter" data-target="500">0</span>+</p>
-                            <p class="text-sm text-slate-600">Successful Campaigns</p>
-                        </div>
-                        <div class="p-6 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800">
-                            <p class="text-4xl font-bold font-display text-green-500 mb-1"><span class="counter" data-target="25">0</span>k</p>
-                            <p class="text-sm text-slate-600">Optimized Hashtags</p>
-                        </div>
-                    </div>
-                </div>
                 <div class="relative reveal order-first lg:order-last">
                     <div class="bg-gradient-to-br from-primary to-secondary p-[1px] rounded-3xl">
                         <div class="bg-slate-50 dark:bg-slate-950 p-8 rounded-[calc(1.5rem-1px)]">
@@ -261,19 +254,40 @@
                                 <div class="w-full bg-secondary rounded-t-lg h-5/6 transition-all hover:h-full"></div>
                                 <div class="w-full bg-accent rounded-t-lg h-2/3 transition-all hover:h-full"></div>
                             </div>
-                            <div class="flex justify-between mt-4 text-xs text-slate-400 font-medium">
+                            <div class="flex justify-between mt-4 text-xs text-slate-400 dark:text-slate-500 font-medium">
                                 <span>Mon</span><span>Tue</span><span>Wed</span><span>Thu</span><span>Fri</span><span>Sat</span><span>Sun</span>
                             </div>
                             <div class="mt-8 flex items-center justify-between">
                                 <div>
                                     <p class="text-2xl font-bold">2.4M</p>
-                                    <p class="text-xs text-slate-400 uppercase tracking-widest">Weekly Impressions</p>
+                                    <p class="text-xs text-slate-400 dark:text-slate-500 uppercase tracking-widest">Weekly Impressions</p>
                                 </div>
                                 <div class="text-right">
                                     <p class="text-green-500 font-bold">+24%</p>
-                                    <p class="text-xs text-slate-400 uppercase tracking-widest">vs last week</p>
+                                    <p class="text-xs text-slate-400 dark:text-slate-500 uppercase tracking-widest">vs last week</p>
                                 </div>
                             </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="reveal">
+                    <div class="grid grid-cols-2 gap-8">
+                        <div class="p-6 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800">
+                            <p class="text-4xl font-bold font-display text-primary mb-1"><span class="counter" data-target="98">0</span>%</p>
+                            <p class="text-sm text-slate-600 dark:text-slate-400">Avg. Reach Improvement</p>
+                        </div>
+                        <div class="p-6 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800">
+                            <p class="text-4xl font-bold font-display text-secondary mb-1"><span class="counter" data-target="12">0</span>M+</p>
+                            <p class="text-sm text-slate-600 dark:text-slate-400">Impressions Delivered</p>
+                        </div>
+                        <div class="p-6 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800">
+                            <p class="text-4xl font-bold font-display text-accent mb-1"><span class="counter" data-target="500">0</span>+</p>
+                            <p class="text-sm text-slate-600 dark:text-slate-400">Successful Campaigns</p>
+                        </div>
+                        <div class="p-6 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800">
+                            <p class="text-4xl font-bold font-display text-green-500 mb-1"><span class="counter" data-target="25">0</span>k</p>
+                            <p class="text-sm text-slate-600 dark:text-slate-400">Optimized Hashtags</p>
                         </div>
                     </div>
                 </div>
@@ -410,10 +424,10 @@
             <div class="grid md:grid-cols-4 gap-12 mb-16">
                 <div class="col-span-1 md:col-span-1">
                     <a href="index.html" class="flex items-center space-x-2 mb-6">
-                        <div class="w-8 h-8 bg-gradient-to-br from-primary to-secondary rounded-lg flex items-center justify-center text-white">
-                            <i data-lucide="trending-up" class="w-5 h-5"></i>
+                        <div class="w-10 h-10 bg-gradient-to-br from-primary to-secondary rounded-xl flex items-center justify-center text-white">
+                            <i data-lucide="trending-up"></i>
                         </div>
-                        <span class="text-xl font-bold font-display text-slate-900 dark:text-slate-900 dark:text-slate-900 dark:text-white">ViralGrow</span>
+                        <span class="text-2xl font-bold font-display gradient-text">ViralGrow</span>
                     </a>
                     <p class="text-sm leading-relaxed">
                         Empowering creators with data-driven social media growth strategies. Scale your influence scientifically.
