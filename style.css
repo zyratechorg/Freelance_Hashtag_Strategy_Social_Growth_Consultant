@@ -129,3 +129,33 @@ h1, h2, h3, h4, h5, h6 {
 .accordion-item.active .accordion-icon {
     transform: rotate(180deg);
 }
+
+/* Multi-step Form */
+.form-step {
+    display: none;
+}
+
+.form-step.active {
+    display: block;
+    animation: slideIn 0.5s ease-out forwards;
+}
+
+@keyframes slideIn {
+    from {
+        opacity: 0;
+        transform: translateX(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+.progress-bar-container {
+    @apply w-full h-2 bg-slate-200 dark:bg-slate-800 rounded-full mb-8 overflow-hidden;
+}
+
+.progress-bar-fill {
+    @apply h-full bg-gradient-to-r from-primary to-secondary transition-all duration-500;
+    width: 0%;
+}

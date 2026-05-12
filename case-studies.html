@@ -102,18 +102,18 @@
         <div class="container mx-auto px-6">
             <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
                 <!-- Case Study 1 -->
-                <div class="glass-card overflow-hidden group reveal">
+                <div class="glass-card overflow-hidden group reveal h-full flex flex-col">
                     <div class="relative h-48">
                         <img src="https://images.unsplash.com/photo-1557804506-669a67965ba0?q=80&w=1000&auto=format&fit=crop" class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all" alt="Case 1">
                     </div>
-                    <div class="p-8">
+                    <div class="p-8 flex-1 flex flex-col">
                         <div class="flex items-center space-x-2 mb-4">
                             <span class="px-2 py-1 bg-violet-500/10 text-violet-500 text-[10px] font-bold rounded uppercase">Tech Niche</span>
                             <span class="px-2 py-1 bg-blue-500/10 text-blue-500 text-[10px] font-bold rounded uppercase">Instagram</span>
                         </div>
                         <h3 class="text-xl font-bold mb-4">SaaS Brand Discovery Spike</h3>
                         <p class="text-sm text-slate-600 mb-6">How we helped a B2B SaaS company reach 500k+ organic views through targeted technical hashtag clusters.</p>
-                        <div class="flex justify-between items-center pt-6 border-t border-slate-100 dark:border-slate-800">
+                        <div class="flex justify-between items-center pt-6 border-t border-slate-100 dark:border-slate-800 mt-auto">
                             <div>
                                 <p class="text-lg font-bold text-green-500">+420%</p>
                                 <p class="text-[10px] text-slate-400 uppercase">Impression Growth</p>
@@ -125,18 +125,18 @@
                     </div>
                 </div>
                 <!-- Case Study 2 -->
-                <div class="glass-card overflow-hidden group reveal" style="transition-delay: 100ms;">
+                <div class="glass-card overflow-hidden group reveal h-full flex flex-col" style="transition-delay: 100ms;">
                     <div class="relative h-48">
                         <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?q=80&w=1000&auto=format&fit=crop" class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all" alt="Case 2">
                     </div>
-                    <div class="p-8">
+                    <div class="p-8 flex-1 flex flex-col">
                         <div class="flex items-center space-x-2 mb-4">
                             <span class="px-2 py-1 bg-fuchsia-500/10 text-fuchsia-500 text-[10px] font-bold rounded uppercase">Lifestyle</span>
                             <span class="px-2 py-1 bg-black text-white text-[10px] font-bold rounded uppercase">TikTok</span>
                         </div>
                         <h3 class="text-xl font-bold mb-4">The Viral Coffee Routine</h3>
                         <p class="text-sm text-slate-600 mb-6">Leveraging trending audio timing and broad-to-niche tag funneling to hit the FYP 12 times in one month.</p>
-                        <div class="flex justify-between items-center pt-6 border-t border-slate-100 dark:border-slate-800">
+                        <div class="flex justify-between items-center pt-6 border-t border-slate-100 dark:border-slate-800 mt-auto">
                             <div>
                                 <p class="text-lg font-bold text-green-500">+1.2M</p>
                                 <p class="text-[10px] text-slate-400 uppercase">New Reach</p>
@@ -148,18 +148,18 @@
                     </div>
                 </div>
                 <!-- Case Study 3 -->
-                <div class="glass-card overflow-hidden group reveal" style="transition-delay: 200ms;">
+                <div class="glass-card overflow-hidden group reveal h-full flex flex-col" style="transition-delay: 200ms;">
                     <div class="relative h-48">
                         <img src="fitness_shorts_case_1778606681673.png" class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all" alt="Fitness YouTube Shorts Growth Case">
                     </div>
-                    <div class="p-8">
+                    <div class="p-8 flex-1 flex flex-col">
                         <div class="flex items-center space-x-2 mb-4">
                             <span class="px-2 py-1 bg-emerald-500/10 text-emerald-500 text-[10px] font-bold rounded uppercase">Fitness</span>
                             <span class="px-2 py-1 bg-red-500/10 text-red-500 text-[10px] font-bold rounded uppercase">YouTube</span>
                         </div>
                         <h3 class="text-xl font-bold mb-4">Shorts SEO Dominance</h3>
                         <p class="text-sm text-slate-600 mb-6">Optimizing YouTube Shorts metadata to drive long-form channel subscriptions at a 15% conversion rate.</p>
-                        <div class="flex justify-between items-center pt-6 border-t border-slate-100 dark:border-slate-800">
+                        <div class="flex justify-between items-center pt-6 border-t border-slate-100 dark:border-slate-800 mt-auto">
                             <div>
                                 <p class="text-lg font-bold text-green-500">+25k</p>
                                 <p class="text-[10px] text-slate-400 uppercase">Subscribers</p>
@@ -354,8 +354,14 @@
         lucide.createIcons();
     </script>
     <!-- Back to Top Button -->
-    <button id="back-to-top" class="fixed bottom-8 right-8 z-50 p-3 rounded-full bg-primary text-white shadow-2xl shadow-primary/40 transform translate-y-20 opacity-0 transition-all duration-500 hover:scale-110 hover:bg-violet-600 focus:outline-none">
-        <i data-lucide="arrow-up" class="w-6 h-6"></i>
+    <button id="back-to-top" class="fixed bottom-8 right-8 z-50 w-14 h-14 rounded-full bg-slate-900/80 dark:bg-white/10 backdrop-blur-md text-primary shadow-2xl transform translate-y-20 opacity-0 transition-all duration-500 hover:scale-110 focus:outline-none flex items-center justify-center border border-slate-200 dark:border-white/10">
+        <svg class="absolute inset-0 w-full h-full -rotate-90" viewBox="0 0 100 100">
+            <circle class="text-slate-200 dark:text-white/5" stroke="currentColor" stroke-width="4" fill="transparent" r="45" cx="50" cy="50"></circle>
+            <circle id="back-to-top-progress" class="text-primary transition-all duration-100" stroke="currentColor" stroke-width="4" stroke-dasharray="283" stroke-dashoffset="283" stroke-linecap="round" fill="transparent" r="45" cx="50" cy="50"></circle>
+        </svg>
+        <svg class="w-6 h-6 relative z-10" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 10l7-7m0 0l7 7m-7-7v18"></path>
+        </svg>
     </button>
 
 </body>
