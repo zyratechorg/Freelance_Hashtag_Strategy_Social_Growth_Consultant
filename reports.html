@@ -113,7 +113,13 @@
             <header class="h-16 border-b border-slate-200 dark:border-slate-800 flex items-center justify-between px-4 md:px-8 bg-white/50 dark:bg-slate-900/50 backdrop-blur-md">
                 <div class="flex items-center space-x-2 md:space-x-4 min-w-0">
                     <button id="sidebar-toggle" class="lg:hidden p-2 text-slate-600 dark:text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-800 rounded-lg transition-colors flex-shrink-0"><i data-lucide="menu"></i></button>
-                    <div class="relative flex-1 max-w-[160px] md:max-w-xs min-w-0">
+                    <a href="index.html" class="lg:hidden flex items-center space-x-2 mr-2 flex-shrink-0">
+                        <div class="w-8 h-8 bg-gradient-to-br from-primary to-secondary rounded-lg flex items-center justify-center text-white">
+                            <i data-lucide="trending-up" class="w-4 h-4"></i>
+                        </div>
+                        <span class="text-base font-bold font-display gradient-text">ViralGrow</span>
+                    </a>
+                    <div class="relative flex-1 max-w-[120px] md:max-w-xs min-w-0">
                         <i data-lucide="search" class="absolute left-3 top-1/2 -translate-y-1/2 text-slate-400 w-4 h-4"></i>
                         <input type="text" placeholder="Search..." class="w-full pl-9 pr-3 py-1.5 bg-slate-100 dark:bg-slate-800 border-none rounded-full text-xs md:text-sm focus:ring-2 focus:ring-primary/50 outline-none">
                     </div>
@@ -197,5 +203,10 @@
         sidebarToggle?.addEventListener('click', toggleSidebar);
         sidebarOverlay?.addEventListener('click', toggleSidebar);
     </script>
+    <!-- Back to Top Button -->
+    <button id="back-to-top" class="fixed bottom-8 right-8 z-50 p-3 rounded-full bg-primary text-white shadow-2xl shadow-primary/40 transform translate-y-20 opacity-0 transition-all duration-500 hover:scale-110 hover:bg-violet-600 focus:outline-none">
+        <i data-lucide="arrow-up" class="w-6 h-6"></i>
+    </button>
+
 </body>
 </html>

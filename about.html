@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en" class="dark"></html>
+<html lang="en" class="dark">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -24,6 +24,7 @@
             }
         }
     </script>
+    <link rel="icon" type="image/png" href="favicon.png">
     <link rel="stylesheet" href="style.css">
     <script src="https://unpkg.com/lucide@latest"></script>
 </head>
@@ -38,7 +39,7 @@
                     class="w-10 h-10 bg-gradient-to-br from-primary to-secondary rounded-xl flex items-center justify-center text-white">
                     <i data-lucide="trending-up"></i>
                 </div>
-                <span class="text-2xl font-bold font-display gradient-text hidden sm:block">ViralGrow</span>
+                <span class="text-2xl font-bold font-display gradient-text">ViralGrow</span>
             </a>
             <!-- Desktop Menu -->
             <div class="hidden lg:flex items-center lg:space-x-4 xl:space-x-8">
@@ -59,12 +60,8 @@
                 </div>
             </div>
 
-            <!-- Mobile Menu Btn & Utilities -->
-            <div class="flex lg:hidden items-center space-x-2">
-                <div class="flex items-center space-x-2 mr-2">
-                    <button class="theme-toggle p-2 rounded-lg hover:bg-slate-200 dark:hover:bg-slate-800 transition-colors"><i data-lucide="sun" class="dark:hidden w-5 h-5"></i><i data-lucide="moon" class="hidden dark:block w-5 h-5"></i></button>
-                    <button class="rtl-toggle p-2 rounded-lg hover:bg-slate-200 dark:hover:bg-slate-800 transition-colors text-xs font-bold">RTL</button>
-                </div>
+            <!-- Mobile Menu Btn -->
+            <div class="flex lg:hidden items-center">
                 <button id="mobile-menu-btn" class="p-2">
                     <i data-lucide="menu"></i>
                 </button>
@@ -82,10 +79,11 @@
             <a href="contact.html" class="text-lg font-medium">Contact</a>
             <a href="dashboard.html" class="text-lg font-medium">Dashboard</a>
             <hr class="border-slate-200 dark:border-slate-800">
-            <div class="flex items-center justify-center">
-                <a href="signup.html"
-                    class="px-6 py-2 bg-primary text-white rounded-full font-medium w-full text-center">Sign Up</a>
+            <div class="flex items-center space-x-2">
+                <button class="theme-toggle p-2 rounded-lg hover:bg-slate-200 dark:hover:bg-slate-800 transition-colors"><i data-lucide="sun" class="dark:hidden w-5 h-5"></i><i data-lucide="moon" class="hidden dark:block w-5 h-5"></i></button>
+                <button class="rtl-toggle p-2 rounded-lg hover:bg-slate-200 dark:hover:bg-slate-800 transition-colors text-xs font-bold">RTL</button>
             </div>
+            <a href="signup.html" class="block px-6 py-2 bg-primary text-white rounded-full font-medium text-center">Sign Up</a>
         </div>
     </header>
 
@@ -243,20 +241,14 @@
                         scientifically.
                     </p>
                     <div class="flex space-x-3 mt-6">
-                        <a href="#" class="w-10 h-10 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 flex items-center justify-center text-slate-600 dark:text-slate-400 hover:text-primary hover:border-primary hover:shadow-lg hover:shadow-primary/10 transition-all duration-300">
-                            <i data-lucide="instagram" class="w-5 h-5"></i>
+                        <a href="#" class="w-10 h-10 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 flex items-center justify-center text-slate-600 dark:text-slate-400 hover:text-primary hover:border-primary hover:shadow-lg hover:shadow-primary/10 hover:-translate-y-1 hover:scale-110 transition-all duration-300">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-5 h-5"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
                         </a>
-                        <a href="#" class="w-10 h-10 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 flex items-center justify-center text-slate-600 dark:text-slate-400 hover:text-primary hover:border-primary hover:shadow-lg hover:shadow-primary/10 transition-all duration-300">
-                            <i data-lucide="twitter" class="w-5 h-5"></i>
+                        <a href="#" class="w-10 h-10 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 flex items-center justify-center text-slate-600 dark:text-slate-400 hover:text-primary hover:border-primary hover:shadow-lg hover:shadow-primary/10 hover:-translate-y-1 hover:scale-110 transition-all duration-300">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-5 h-5"><path d="M4 4l11.733 16h4.267l-11.733 -16z"></path><path d="M4 20l6.768 -6.768m2.46 -2.46l6.772 -6.772"></path></svg>
                         </a>
-                        <a href="#" class="w-10 h-10 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 flex items-center justify-center text-slate-600 dark:text-slate-400 hover:text-primary hover:border-primary hover:shadow-lg hover:shadow-primary/10 transition-all duration-300">
-                            <i data-lucide="linkedin" class="w-5 h-5"></i>
-                        </a>
-                        <a href="#" class="w-10 h-10 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 flex items-center justify-center text-slate-600 dark:text-slate-400 hover:text-primary hover:border-primary hover:shadow-lg hover:shadow-primary/10 transition-all duration-300">
-                            <i data-lucide="youtube" class="w-5 h-5"></i>
-                        </a>
-                        <a href="#" class="w-10 h-10 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 flex items-center justify-center text-slate-600 dark:text-slate-400 hover:text-primary hover:border-primary hover:shadow-lg hover:shadow-primary/10 transition-all duration-300">
-                            <i data-lucide="facebook" class="w-5 h-5"></i>
+                        <a href="#" class="w-10 h-10 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 flex items-center justify-center text-slate-600 dark:text-slate-400 hover:text-primary hover:border-primary hover:shadow-lg hover:shadow-primary/10 hover:-translate-y-1 hover:scale-110 transition-all duration-300">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-5 h-5"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"></path><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"></polygon></svg>
                         </a>
                     </div>
                 </div>
@@ -306,6 +298,11 @@
     <script>
         lucide.createIcons();
     </script>
+    <!-- Back to Top Button -->
+    <button id="back-to-top" class="fixed bottom-8 right-8 z-50 p-3 rounded-full bg-primary text-white shadow-2xl shadow-primary/40 transform translate-y-20 opacity-0 transition-all duration-500 hover:scale-110 hover:bg-violet-600 focus:outline-none">
+        <i data-lucide="arrow-up" class="w-6 h-6"></i>
+    </button>
+
 </body>
 
 </html>
