@@ -114,7 +114,7 @@
                         <!-- Step 1: Identity -->
                         <div class="form-step active" data-step="1">
                             <h3 class="text-lg font-bold mb-6 flex items-center"><span class="w-8 h-8 rounded-full bg-primary/20 text-primary flex items-center justify-center mr-3 text-sm">1</span> Let's start with the basics</h3>
-                            <div class="grid md:grid-cols-2 gap-6">
+                            <div class="space-y-6">
                                 <div>
                                     <label class="block text-xs font-bold uppercase text-slate-600 mb-2">Full Name</label>
                                     <input type="text" id="fullname" placeholder="John Doe" class="w-full bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-xl px-4 py-3 focus:outline-none focus:border-primary">
@@ -122,6 +122,22 @@
                                 <div>
                                     <label class="block text-xs font-bold uppercase text-slate-600 mb-2">Email Address</label>
                                     <input type="email" id="email" placeholder="john@example.com" class="w-full bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-xl px-4 py-3 focus:outline-none focus:border-primary">
+                                </div>
+                                <div>
+                                    <label class="block text-xs font-bold uppercase text-slate-600 mb-2">Phone Number</label>
+                                    <input type="tel" id="phone" placeholder="+1 (555) 000-0000" class="w-full bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-xl px-4 py-3 focus:outline-none focus:border-primary">
+                                </div>
+                                <div>
+                                    <label class="block text-xs font-bold uppercase text-slate-600 mb-2">Company Name</label>
+                                    <input type="text" id="company" placeholder="ViralGrow Inc." class="w-full bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-xl px-4 py-3 focus:outline-none focus:border-primary">
+                                </div>
+                                <div>
+                                    <label class="block text-xs font-bold uppercase text-slate-600 mb-2">Location</label>
+                                    <input type="text" id="location" placeholder="Austin, TX" class="w-full bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-xl px-4 py-3 focus:outline-none focus:border-primary">
+                                </div>
+                                <div>
+                                    <label class="block text-xs font-bold uppercase text-slate-600 mb-2">Industry / Niche</label>
+                                    <input type="text" id="industry" placeholder="E-commerce / Tech" class="w-full bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-xl px-4 py-3 focus:outline-none focus:border-primary">
                                 </div>
                             </div>
                             <div class="mt-8">
@@ -215,80 +231,49 @@
                                 <div>
                                     <h4 class="text-xl font-bold mb-2">Free 15-Min Discovery Call</h4>
                                     <p class="text-slate-400 text-sm mb-4">Let's see if we're a good fit for each other. No pressure, just data.</p>
-                                    <a href="#" class="inline-flex items-center px-6 py-3 bg-white text-slate-900 rounded-xl font-bold hover:bg-primary hover:text-primary transition-colors transition-all">Book Now <i data-lucide="calendar" class="ml-2 w-4 h-4"></i></a>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="reveal" style="transition-delay: 50ms;">
-                        <h2 class="text-2xl font-bold mb-6">Direct Contact</h2>
-                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
-                            <div class="glass-card p-6 flex items-start space-x-4 border-l-4 border-l-primary">
-                                <div class="w-12 h-12 rounded-xl bg-primary/10 flex items-center justify-center text-primary shrink-0">
-                                    <i data-lucide="map-pin"></i>
-                                </div>
-                                <div>
-                                    <p class="text-[10px] font-black uppercase text-slate-500 tracking-wider mb-1">Office Location</p>
-                                    <p class="text-sm font-bold leading-relaxed">123 Creator Way, Suite 500<br>Austin, TX 78701</p>
-                                </div>
-                            </div>
-                            <div class="glass-card p-6 flex items-start space-x-4 border-l-4 border-l-secondary">
-                                <div class="w-12 h-12 rounded-xl bg-secondary/10 flex items-center justify-center text-secondary shrink-0">
-                                    <i data-lucide="mail"></i>
-                                </div>
-                                <div>
-                                    <p class="text-[10px] font-black uppercase text-slate-500 tracking-wider mb-1">Email Support</p>
-                                    <p class="text-sm font-bold">elara@viralgrow.ai</p>
-                                </div>
-                            </div>
-                            <div class="glass-card p-6 flex items-start space-x-4 border-l-4 border-l-accent">
-                                <div class="w-12 h-12 rounded-xl bg-accent/10 flex items-center justify-center text-accent shrink-0">
-                                    <i data-lucide="phone"></i>
-                                </div>
-                                <div>
-                                    <p class="text-[10px] font-black uppercase text-slate-500 tracking-wider mb-1">Direct Phone</p>
-                                    <p class="text-sm font-bold">+1 (512) 555-GROW</p>
-                                </div>
-                            </div>
-                            <div class="glass-card p-6 flex items-start space-x-4 border-l-4 border-l-violet-500">
-                                <div class="w-12 h-12 rounded-xl bg-violet-500/10 flex items-center justify-center text-violet-500 shrink-0">
-                                    <i data-lucide="clock"></i>
-                                </div>
-                                <div>
-                                    <p class="text-[10px] font-black uppercase text-slate-500 tracking-wider mb-1">Response Time</p>
-                                    <p class="text-sm font-bold">Within 24 Hours</p>
+                                    <a href="#" class="inline-flex items-center px-6 py-3 bg-white text-slate-900 rounded-xl font-bold hover:bg-primary hover:text-white transition-all">Book Now <i data-lucide="calendar" class="ml-2 w-4 h-4"></i></a>
                                 </div>
                             </div>
                         </div>
                     </div>
 
                     <div class="reveal" style="transition-delay: 100ms;">
-                        <h2 class="text-2xl font-bold mb-8">Connect with Elara</h2>
-                        
-                        <!-- Map Integration -->
-                        <div class="w-full h-80 bg-slate-200 dark:bg-slate-800 rounded-[2.5rem] mb-8 overflow-hidden relative shadow-2xl border border-white/20">
-                            <iframe 
-                                class="w-full h-full grayscale hover:grayscale-0 transition-all duration-700 opacity-80"
-                                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d110204.74637223472!2d-97.83178285515206!3d30.307760904323267!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8644b599a02032d9%3A0x63c8a39297c4a175!2sAustin%2C%20TX!5e0!3m2!1sen!2sus!4v1715420000000!5m2!1sen!2sus" 
-                                style="border:0;" 
-                                allowfullscreen="" 
-                                loading="lazy">
-                            </iframe>
-                            <div class="absolute bottom-6 left-6 z-10">
-                                <div class="glass p-4 rounded-2xl shadow-xl flex items-center space-x-3 border border-white/20">
-                                    <div class="w-10 h-10 bg-primary rounded-xl flex items-center justify-center text-white shadow-lg shadow-primary/20">
-                                        <i data-lucide="map-pin"></i>
-                                    </div>
-                                    <div>
-                                        <p class="text-[10px] font-black uppercase text-slate-500 tracking-wider">Base Operations</p>
-                                        <p class="text-sm font-bold">Austin, Texas</p>
-                                    </div>
+                        <h2 class="text-2xl font-bold mb-6">Contact Info</h2>
+                        <div class="space-y-6">
+                            <div class="flex items-center space-x-4">
+                                <div class="w-12 h-12 bg-primary/10 rounded-xl flex items-center justify-center text-primary">
+                                    <i data-lucide="mail"></i>
+                                </div>
+                                <div>
+                                    <p class="text-xs text-slate-500 uppercase font-bold">Email</p>
+                                    <p class="font-bold">hello@viralgrow.com</p>
+                                </div>
+                            </div>
+                            <div class="flex items-center space-x-4">
+                                <div class="w-12 h-12 bg-secondary/10 rounded-xl flex items-center justify-center text-secondary">
+                                    <i data-lucide="globe"></i>
+                                </div>
+                                <div>
+                                    <p class="text-xs text-slate-500 uppercase font-bold">Base</p>
+                                    <p class="font-bold">Digital Nomad | Austin, TX</p>
+                                </div>
+                            </div>
+                            <div class="flex items-center space-x-4">
+                                <div class="w-12 h-12 bg-accent/10 rounded-xl flex items-center justify-center text-accent">
+                                    <i data-lucide="map-pin"></i>
+                                </div>
+                                <div>
+                                    <p class="text-xs text-slate-500 uppercase font-bold">Office Address</p>
+                                    <p class="font-bold">123 Creator Way, Suite 500, Austin, TX 78701</p>
                                 </div>
                             </div>
                         </div>
+                    </div>
 
-                        <div class="grid grid-cols-2 gap-4">
+                    <div class="reveal" style="transition-delay: 150ms;">
+                        <h2 class="text-2xl font-bold mb-8">Connect with Elara</h2>
+                        
+                        <div class="grid grid-cols-2 gap-4 mb-8">
                             <a href="#" class="glass-card p-6 flex flex-col items-center text-center group hover:border-primary transition-all">
                                 <div class="w-16 h-16 rounded-2xl overflow-hidden mb-4 shadow-lg group-hover:scale-110 transition-transform">
                                     <img src="instagram_icon.png" class="w-full h-full object-cover" alt="Instagram">
@@ -317,6 +302,32 @@
                                 <p class="text-xs font-bold uppercase text-slate-600 mb-1">LinkedIn</p>
                                 <p class="text-sm font-bold">Elara Vance</p>
                             </a>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+
+            <!-- Centered Map -->
+            <div class="reveal mt-16 max-w-4xl mx-auto" style="transition-delay: 200ms;">
+                <!-- Map Integration -->
+                <div class="w-full h-80 bg-slate-200 dark:bg-slate-800 rounded-[2.5rem] overflow-hidden relative shadow-2xl border border-white/20">
+                    <iframe 
+                        class="w-full h-full grayscale hover:grayscale-0 transition-all duration-700 opacity-80"
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d110204.74637223472!2d-97.83178285515206!3d30.307760904323267!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8644b599a02032d9%3A0x63c8a39297c4a175!2sAustin%2C%20TX!5e0!3m2!1sen!2sus!4v1715420000000!5m2!1sen!2sus" 
+                        style="border:0;" 
+                        allowfullscreen="" 
+                        loading="lazy">
+                    </iframe>
+                    <div class="absolute bottom-6 left-6 z-10">
+                        <div class="glass p-4 rounded-2xl shadow-xl flex items-center space-x-3 border border-white/20">
+                            <div class="w-10 h-10 bg-primary rounded-xl flex items-center justify-center text-white shadow-lg shadow-primary/20">
+                                <i data-lucide="map-pin"></i>
+                            </div>
+                            <div>
+                                <p class="text-[10px] font-black uppercase text-slate-500 tracking-wider">Base Operations</p>
+                                <p class="text-sm font-bold">Austin, Texas</p>
+                            </div>
                         </div>
                     </div>
                 </div>
