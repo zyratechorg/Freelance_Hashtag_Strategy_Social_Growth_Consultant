@@ -113,9 +113,22 @@ document.addEventListener('DOMContentLoaded', () => {
 
     // Back to Top Logic
     const backToTopBtn = document.getElementById('back-to-top');
-    if (backToTopBtn) {
+    const progressCircle = document.getElementById('back-to-top-progress');
+    const radius = 45;
+    const circumference = 2 * Math.PI * radius;
+
+    if (backToTopBtn && progressCircle) {
+        progressCircle.style.strokeDasharray = `${circumference}`;
+
         window.addEventListener('scroll', () => {
-            if (window.scrollY > 500) {
+            const scrollTop = window.pageYOffset || document.documentElement.scrollTop;
+            const docHeight = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+            const scrollPercent = scrollTop / docHeight;
+            
+            const offset = circumference - (scrollPercent * circumference);
+            progressCircle.style.strokeDashoffset = offset;
+
+            if (scrollTop > 500) {
                 backToTopBtn.classList.remove('translate-y-20', 'opacity-0');
                 backToTopBtn.classList.add('translate-y-0', 'opacity-100');
             } else {
@@ -131,4 +144,25 @@ document.addEventListener('DOMContentLoaded', () => {
             });
         });
     }
+
+    // Accordion Logic
+    const accordionItems = document.querySelectorAll('.accordion-item');
+    accordionItems.forEach(item => {
+        const header = item.querySelector('.accordion-header');
+        header.addEventListener('click', () => {
+            const isOpen = item.classList.contains('active');
+            
+            // Close all other items
+            accordionItems.forEach(i => {
+                i.classList.remove('active');
+                i.querySelector('.accordion-content').style.maxHeight = null;
+            });
+
+            if (!isOpen) {
+                item.classList.add('active');
+                const content = item.querySelector('.accordion-content');
+                content.style.maxHeight = content.scrollHeight + "px";
+            }
+        });
+    });
 });

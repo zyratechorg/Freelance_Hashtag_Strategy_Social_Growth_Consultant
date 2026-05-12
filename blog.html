@@ -204,59 +204,71 @@
     </section>
 
     <!-- FAQ Section -->
-    <section class="py-24 bg-white dark:bg-slate-950 border-t border-slate-200 dark:border-slate-800">
+    <section class="py-24 bg-white dark:bg-slate-950 border-t border-slate-200 dark:border-slate-800 transition-colors">
         <div class="container mx-auto px-6">
             <div class="text-center mb-16 reveal">
-                <h2 class="text-4xl font-bold font-display mb-4">Algorithm FAQ</h2>
-                <p class="text-slate-500">Quick answers to common growth questions.</p>
+                <h2 class="text-4xl font-bold font-display mb-4">Algorithm <span class="gradient-text">Pulse FAQ</span></h2>
+                <p class="text-slate-500">Quick answers to common growth questions from our community.</p>
             </div>
-            <div class="max-w-4xl mx-auto grid md:grid-cols-2 gap-6">
-                <!-- FAQ 1 -->
-                <div class="glass-card p-6 reveal">
-                    <div class="flex items-start space-x-4">
-                        <div class="w-8 h-8 bg-primary/10 rounded-lg flex items-center justify-center text-primary shrink-0 mt-1">
-                            <i data-lucide="help-circle" class="w-4 h-4"></i>
+            
+            <div class="max-w-3xl mx-auto space-y-4">
+                <!-- FAQ Item 1 -->
+                <div class="accordion-item glass-card border-none reveal">
+                    <button class="accordion-header w-full px-8 py-6 flex items-center justify-between text-left focus:outline-none">
+                        <span class="text-lg font-bold">How often should I change my hashtag clusters?</span>
+                        <div class="accordion-icon w-8 h-8 bg-primary/10 rounded-full flex items-center justify-center text-primary shrink-0 transition-transform">
+                            <i data-lucide="chevron-down" class="w-5 h-5"></i>
                         </div>
-                        <div>
-                            <h4 class="font-bold mb-2">How often should I change my hashtags?</h4>
-                            <p class="text-sm text-slate-600 dark:text-slate-400">We recommend rotating your tag clusters every 2 weeks based on performance data to avoid reach stagnation.</p>
-                        </div>
+                    </button>
+                    <div class="accordion-content px-8 overflow-hidden">
+                        <p class="pb-6 text-slate-600 dark:text-slate-400 leading-relaxed">
+                            We recommend rotating your tag clusters every **14-21 days**. Algorithmic stagnation happens when you use the exact same tags for every post. Our dashboard helps you identify which tags are "cooling off" so you can swap them for trending alternatives.
+                        </p>
                     </div>
                 </div>
-                <!-- FAQ 2 -->
-                <div class="glass-card p-6 reveal" style="transition-delay: 100ms;">
-                    <div class="flex items-start space-x-4">
-                        <div class="w-8 h-8 bg-secondary/10 rounded-lg flex items-center justify-center text-secondary shrink-0 mt-1">
-                            <i data-lucide="help-circle" class="w-4 h-4"></i>
+
+                <!-- FAQ Item 2 -->
+                <div class="accordion-item glass-card border-none reveal" style="transition-delay: 100ms;">
+                    <button class="accordion-header w-full px-8 py-6 flex items-center justify-between text-left focus:outline-none">
+                        <span class="text-lg font-bold">Is the "Shadowban" actually real?</span>
+                        <div class="accordion-icon w-8 h-8 bg-secondary/10 rounded-full flex items-center justify-center text-secondary shrink-0 transition-transform">
+                            <i data-lucide="chevron-down" class="w-5 h-5"></i>
                         </div>
-                        <div>
-                            <h4 class="font-bold mb-2">Does the shadowban actually exist?</h4>
-                            <p class="text-sm text-slate-600 dark:text-slate-400">Most "shadowbans" are actually just algorithmic shifts or low-quality content flags. True bans are rare.</p>
-                        </div>
+                    </button>
+                    <div class="accordion-content px-8 overflow-hidden">
+                        <p class="pb-6 text-slate-600 dark:text-slate-400 leading-relaxed">
+                            While the term "Shadowban" isn't official, **reach suppression** is very real. It's usually triggered by using banned hashtags, automated bots, or engagement bait. If your organic reach drops to zero, audit your recent tags immediately.
+                        </p>
                     </div>
                 </div>
-                <!-- FAQ 3 -->
-                <div class="glass-card p-6 reveal" style="transition-delay: 200ms;">
-                    <div class="flex items-start space-x-4">
-                        <div class="w-8 h-8 bg-accent/10 rounded-lg flex items-center justify-center text-accent shrink-0 mt-1">
-                            <i data-lucide="help-circle" class="w-4 h-4"></i>
+
+                <!-- FAQ Item 3 -->
+                <div class="accordion-item glass-card border-none reveal" style="transition-delay: 200ms;">
+                    <button class="accordion-header w-full px-8 py-6 flex items-center justify-between text-left focus:outline-none">
+                        <span class="text-lg font-bold">Should tags go in the caption or the first comment?</span>
+                        <div class="accordion-icon w-8 h-8 bg-accent/10 rounded-full flex items-center justify-center text-accent shrink-0 transition-transform">
+                            <i data-lucide="chevron-down" class="w-5 h-5"></i>
                         </div>
-                        <div>
-                            <h4 class="font-bold mb-2">What is the best time to post?</h4>
-                            <p class="text-sm text-slate-600 dark:text-slate-400">There is no universal "best time." It depends entirely on when your specific audience is most active on the app.</p>
-                        </div>
+                    </button>
+                    <div class="accordion-content px-8 overflow-hidden">
+                        <p class="pb-6 text-slate-600 dark:text-slate-400 leading-relaxed">
+                            For SEO purposes, **captions are superior**. Platform search engines index the text in your caption much more effectively than comments. For the cleanest look, use 3-5 line breaks before your hashtag block.
+                        </p>
                     </div>
                 </div>
-                <!-- FAQ 4 -->
-                <div class="glass-card p-6 reveal" style="transition-delay: 300ms;">
-                    <div class="flex items-start space-x-4">
-                        <div class="w-8 h-8 bg-emerald-500/10 rounded-lg flex items-center justify-center text-emerald-500 shrink-0 mt-1">
-                            <i data-lucide="help-circle" class="w-4 h-4"></i>
+
+                <!-- FAQ Item 4 -->
+                <div class="accordion-item glass-card border-none reveal" style="transition-delay: 300ms;">
+                    <button class="accordion-header w-full px-8 py-6 flex items-center justify-between text-left focus:outline-none">
+                        <span class="text-lg font-bold">How many hashtags are "perfect" for 2026?</span>
+                        <div class="accordion-icon w-8 h-8 bg-emerald-500/10 rounded-full flex items-center justify-center text-emerald-500 shrink-0 transition-transform">
+                            <i data-lucide="chevron-down" class="w-5 h-5"></i>
                         </div>
-                        <div>
-                            <h4 class="font-bold mb-2">How many tags should I use?</h4>
-                            <p class="text-sm text-slate-600 dark:text-slate-400">Quality over quantity. While platforms allow 30, we often see the best results with 5-12 highly targeted tags.</p>
-                        </div>
+                    </button>
+                    <div class="accordion-content px-8 overflow-hidden">
+                        <p class="pb-6 text-slate-600 dark:text-slate-400 leading-relaxed">
+                            Current data suggests that **5-12 highly niche-specific tags** outperform the full limit of 30. Using too many broad tags confuses the AI and might categorize your content for the wrong audience.
+                        </p>
                     </div>
                 </div>
             </div>

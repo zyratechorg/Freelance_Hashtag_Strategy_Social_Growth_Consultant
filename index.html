@@ -464,8 +464,12 @@
     </footer>
 
     <!-- Back to Top Button -->
-    <button id="back-to-top" class="fixed bottom-8 right-8 z-50 p-3 rounded-full bg-primary text-white shadow-2xl shadow-primary/40 transform translate-y-20 opacity-0 transition-all duration-500 hover:scale-110 hover:bg-violet-600 focus:outline-none">
-        <i data-lucide="arrow-up" class="w-6 h-6"></i>
+    <button id="back-to-top" class="fixed bottom-8 right-8 z-50 w-14 h-14 rounded-full bg-slate-900/80 dark:bg-white/10 backdrop-blur-md text-primary shadow-2xl transform translate-y-20 opacity-0 transition-all duration-500 hover:scale-110 focus:outline-none flex items-center justify-center border border-slate-200 dark:border-white/10">
+        <svg class="absolute inset-0 w-full h-full -rotate-90" viewBox="0 0 100 100">
+            <circle class="text-slate-200 dark:text-white/5" stroke="currentColor" stroke-width="4" fill="transparent" r="45" cx="50" cy="50"></circle>
+            <circle id="back-to-top-progress" class="text-primary transition-all duration-100" stroke="currentColor" stroke-width="4" stroke-dasharray="283" stroke-dashoffset="283" stroke-linecap="round" fill="transparent" r="45" cx="50" cy="50"></circle>
+        </svg>
+        <i data-lucide="arrow-up" class="w-6 h-6 relative z-10"></i>
     </button>
 
     <script src="main.js"></script>
