@@ -23,10 +23,6 @@ document.addEventListener('DOMContentLoaded', () => {
     const updateRTLUI = (isRTL) => {
         htmlElement.setAttribute('dir', isRTL ? 'rtl' : 'ltr');
         localStorage.setItem('rtl', isRTL ? 'true' : 'false');
-        rtlToggles.forEach(toggle => {
-            const span = toggle.querySelector('span');
-            if (span) span.innerText = isRTL ? 'LTR' : 'RTL';
-        });
     };
 
     // Initial check

@@ -24,6 +24,7 @@
             }
         }
     </script>
+    <link rel="icon" type="image/png" href="favicon.png">
     <link rel="stylesheet" href="style.css">
     <script src="https://unpkg.com/lucide@latest"></script>
 </head>
@@ -38,8 +39,9 @@
                 </div>
                 <span class="text-2xl font-bold font-display gradient-text">ViralGrow</span>
             </a>
-            <div class="hidden lg:flex items-center space-x-8">
-                <div class="flex space-x-6">
+            <!-- Desktop Menu -->
+            <div class="hidden lg:flex items-center lg:space-x-4 xl:space-x-8">
+                <div class="flex lg:space-x-2 xl:space-x-6 lg:text-[13px] xl:text-base">
                     <a href="index.html" class="nav-link">Home 1</a>
                     <a href="home2.html" class="nav-link">Home 2</a>
                     <a href="about.html" class="nav-link">About</a>
@@ -48,34 +50,28 @@
                     <a href="blog.html" class="nav-link">Blog</a>
                     <a href="contact.html" class="nav-link text-primary font-semibold">Contact</a>
                     <a href="dashboard.html" class="nav-link">Dashboard</a>
-                    
                 </div>
-                <div class="flex items-center space-x-4 border-l border-slate-200 dark:border-slate-800 pl-6">
-                    <button id="theme-toggle" class="theme-toggle p-2 rounded-lg hover:bg-slate-200 dark:hover:bg-slate-800 transition-colors">
-                        <i data-lucide="sun" class="dark:hidden"></i>
-                        <i data-lucide="moon" class="hidden dark:block"></i>
-                    </button>
-                    <button id="rtl-toggle" class="rtl-toggle w-10 h-10 flex items-center justify-center rounded-lg hover:bg-slate-200 dark:hover:bg-slate-800 transition-colors">
-                        <span class="text-[10px] font-bold">RTL</span>
-                    </button>
-                    <a href="signup.html" class="px-6 py-2 bg-primary text-white rounded-full font-medium hover:bg-violet-600 transition-all shadow-lg shadow-violet-500/20">Sign Up</a>
+                <div class="flex items-center lg:space-x-2 xl:space-x-4 border-l border-slate-200 dark:border-slate-800 lg:pl-4 xl:pl-6">
+                    <button id="theme-toggle" class="theme-toggle p-2 rounded-lg hover:bg-slate-200 dark:hover:bg-slate-800 transition-colors"><i data-lucide="sun" class="dark:hidden w-5 h-5"></i><i data-lucide="moon" class="hidden dark:block w-5 h-5"></i></button>
+                    <button id="rtl-toggle" class="rtl-toggle p-2 rounded-lg hover:bg-slate-200 dark:hover:bg-slate-800 transition-colors text-xs font-bold">RTL</button>
+                    <a href="signup.html" class="lg:px-4 xl:px-6 py-2 bg-primary text-white rounded-full font-medium hover:bg-violet-600 transition-all shadow-lg shadow-violet-500/20 whitespace-nowrap">Sign Up</a>
                 </div>
             </div>
-            
-            <div class="flex lg:hidden items-center space-x-2 mr-2">
-                <button class="theme-toggle p-2 rounded-lg hover:bg-slate-200 dark:hover:bg-slate-800 transition-colors">
-                    <i data-lucide="sun" class="dark:hidden w-5 h-5"></i>
-                    <i data-lucide="moon" class="hidden dark:block w-5 h-5"></i>
-                </button>
-                <button class="rtl-toggle p-2 rounded-lg hover:bg-slate-200 dark:hover:bg-slate-800 transition-colors">
-                    <i data-lucide="languages" class="w-5 h-5"></i>
+
+            <!-- Mobile Menu Btn & Utilities -->
+            <div class="flex lg:hidden items-center space-x-2">
+                <div class="flex items-center space-x-2 mr-2">
+                    <button class="theme-toggle p-2 rounded-lg hover:bg-slate-200 dark:hover:bg-slate-800 transition-colors"><i data-lucide="sun" class="dark:hidden w-5 h-5"></i><i data-lucide="moon" class="hidden dark:block w-5 h-5"></i></button>
+                    <button class="rtl-toggle p-2 rounded-lg hover:bg-slate-200 dark:hover:bg-slate-800 transition-colors text-xs font-bold">RTL</button>
+                </div>
+                <button id="mobile-menu-btn" class="p-2">
+                    <i data-lucide="menu"></i>
                 </button>
             </div>
-            <button id="mobile-menu-btn" class="lg:hidden p-2">
-                <i data-lucide="menu"></i>
-            </button>
         </nav>
-        <div id="mobile-menu" class="hidden lg:hidden flex-col bg-slate-50 dark:bg-slate-900 border-t border-slate-200 dark:border-slate-800 p-6 space-y-4 text-slate-900 dark:text-slate-100">
+
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden lg:hidden flex-col bg-slate-50 dark:bg-slate-900 border-t border-slate-200 dark:border-slate-800 p-6 space-y-4"> text-slate-900 dark:text-slate-100">
             <a href="index.html" class="text-lg font-medium">Home 1</a>
             <a href="home2.html" class="text-lg font-medium">Home 2</a>
             <a href="about.html" class="text-lg font-medium">About</a>
@@ -234,11 +230,22 @@
                     <p class="text-sm leading-relaxed">
                         Empowering creators with data-driven social media growth strategies. Scale your influence scientifically.
                     </p>
-                    <div class="flex space-x-4 mt-6">
-                        <a href="#" class="hover:text-primary transition-colors"><i data-lucide="instagram"></i></a>
-                        <a href="#" class="hover:text-primary transition-colors"><i data-lucide="twitter"></i></a>
-                        <a href="#" class="hover:text-primary transition-colors"><i data-lucide="linkedin"></i></a>
-                        <a href="#" class="hover:text-primary transition-colors"><i data-lucide="youtube"></i></a>
+                    <div class="flex space-x-3 mt-6">
+                        <a href="#" class="w-10 h-10 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 flex items-center justify-center text-slate-600 dark:text-slate-400 hover:text-primary hover:border-primary hover:shadow-lg hover:shadow-primary/10 transition-all duration-300">
+                            <i data-lucide="instagram" class="w-5 h-5"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 flex items-center justify-center text-slate-600 dark:text-slate-400 hover:text-primary hover:border-primary hover:shadow-lg hover:shadow-primary/10 transition-all duration-300">
+                            <i data-lucide="twitter" class="w-5 h-5"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 flex items-center justify-center text-slate-600 dark:text-slate-400 hover:text-primary hover:border-primary hover:shadow-lg hover:shadow-primary/10 transition-all duration-300">
+                            <i data-lucide="linkedin" class="w-5 h-5"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 flex items-center justify-center text-slate-600 dark:text-slate-400 hover:text-primary hover:border-primary hover:shadow-lg hover:shadow-primary/10 transition-all duration-300">
+                            <i data-lucide="youtube" class="w-5 h-5"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 flex items-center justify-center text-slate-600 dark:text-slate-400 hover:text-primary hover:border-primary hover:shadow-lg hover:shadow-primary/10 transition-all duration-300">
+                            <i data-lucide="facebook" class="w-5 h-5"></i>
+                        </a>
                     </div>
                 </div>
                 <div>
@@ -269,7 +276,7 @@
                 </div>
             </div>
             <div class="pt-8 border-t border-slate-200 dark:border-slate-800 flex flex-col md:flex-row justify-between items-center space-y-4 md:space-y-0">
-                <p class="text-xs">&copy; 2024 ViralGrow Growth Consulting. All rights reserved.</p>
+                <p class="text-xs">&copy; 2026 ViralGrow Growth Consulting. All rights reserved.</p>
                 <div class="flex space-x-6 text-xs">
                     <a href="#" class="hover:text-primary transition-colors">Privacy Policy</a>
                     <a href="#" class="hover:text-primary transition-colors">Terms of Service</a>

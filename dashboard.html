@@ -30,9 +30,13 @@
 </head>
 <body class="bg-slate-50 dark:bg-slate-950 text-slate-900 dark:text-slate-100 transition-colors duration-300 overflow-hidden h-screen">
 
-    <div class="flex h-full w-full">
+    <div class="flex h-full w-full relative overflow-hidden">
+        <!-- Sidebar Overlay (Mobile) -->
+        <div id="sidebar-overlay" class="fixed inset-0 bg-slate-950/50 backdrop-blur-sm z-40 hidden lg:hidden"></div>
+
         <!-- Sidebar -->
-        <aside class="w-64 hidden lg:flex flex-col bg-white dark:bg-slate-900 border-r border-slate-200 dark:border-slate-800 transition-colors duration-300">
+        <aside id="sidebar" class="fixed inset-y-0 left-0 z-50 w-64 bg-white dark:bg-slate-900 border-r border-slate-200 dark:border-slate-800 transition-transform duration-300 -translate-x-full lg:translate-x-0 lg:static flex flex-col">
+
             <div class="p-6">
                 <a href="index.html" class="flex items-center space-x-3">
                     <div class="w-10 h-10 bg-gradient-to-br from-primary to-secondary rounded-xl flex items-center justify-center text-white">
@@ -42,6 +46,8 @@
                 </a>
             </div>
 
+
+
             <nav class="flex-1 px-4 py-4 space-y-2 overflow-y-auto">
                 <a href="dashboard.html" class="flex items-center space-x-3 px-4 py-3 rounded-xl bg-primary/10 text-primary font-bold transition-all">
                     <i data-lucide="layout-dashboard" class="w-5 h-5"></i>
@@ -50,35 +56,35 @@
                         <span class="text-[10px] font-normal opacity-70">Main stats & summary</span>
                     </div>
                 </a>
-                <a href="hashtags.html" class="flex items-center space-x-3 px-4 py-3 rounded-xl text-slate-600 hover:bg-slate-100 dark:hover:bg-slate-800 hover:text-slate-900 dark:hover:text-primary transition-colors transition-all">
+                <a href="hashtags.html" class="flex items-center space-x-3 px-4 py-3 rounded-xl text-slate-600 dark:text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-800 hover:text-slate-900 dark:hover:text-primary transition-colors transition-all">
                     <i data-lucide="hash" class="w-5 h-5"></i>
                     <div class="flex flex-col">
                         <span>Hashtag Lab</span>
                         <span class="text-[10px] font-normal opacity-70">Search & clusters</span>
                     </div>
                 </a>
-                <a href="analytics.html" class="flex items-center space-x-3 px-4 py-3 rounded-xl text-slate-600 hover:bg-slate-100 dark:hover:bg-slate-800 hover:text-slate-900 dark:hover:text-primary transition-colors transition-all">
+                <a href="analytics.html" class="flex items-center space-x-3 px-4 py-3 rounded-xl text-slate-600 dark:text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-800 hover:text-slate-900 dark:hover:text-primary transition-colors transition-all">
                     <i data-lucide="bar-chart-3" class="w-5 h-5"></i>
                     <div class="flex flex-col">
                         <span>Analytics</span>
                         <span class="text-[10px] font-normal opacity-70">Performance charts</span>
                     </div>
                 </a>
-                <a href="audience.html" class="flex items-center space-x-3 px-4 py-3 rounded-xl text-slate-600 hover:bg-slate-100 dark:hover:bg-slate-800 hover:text-slate-900 dark:hover:text-primary transition-colors transition-all">
+                <a href="audience.html" class="flex items-center space-x-3 px-4 py-3 rounded-xl text-slate-600 dark:text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-800 hover:text-slate-900 dark:hover:text-primary transition-colors transition-all">
                     <i data-lucide="users" class="w-5 h-5"></i>
                     <div class="flex flex-col">
                         <span>Audience</span>
                         <span class="text-[10px] font-normal opacity-70">Follower insights</span>
                     </div>
                 </a>
-                <a href="reports.html" class="flex items-center space-x-3 px-4 py-3 rounded-xl text-slate-600 hover:bg-slate-100 dark:hover:bg-slate-800 hover:text-slate-900 dark:hover:text-primary transition-colors transition-all">
+                <a href="reports.html" class="flex items-center space-x-3 px-4 py-3 rounded-xl text-slate-600 dark:text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-800 hover:text-slate-900 dark:hover:text-primary transition-colors transition-all">
                     <i data-lucide="file-text" class="w-5 h-5"></i>
                     <div class="flex flex-col">
                         <span>Reports</span>
                         <span class="text-[10px] font-normal opacity-70">Data exports</span>
                     </div>
                 </a>
-                <a href="viral.html" class="flex items-center space-x-3 px-4 py-3 rounded-xl text-slate-600 hover:bg-slate-100 dark:hover:bg-slate-800 hover:text-slate-900 dark:hover:text-primary transition-colors transition-all">
+                <a href="viral.html" class="flex items-center space-x-3 px-4 py-3 rounded-xl text-slate-600 dark:text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-800 hover:text-slate-900 dark:hover:text-primary transition-colors transition-all">
                     <i data-lucide="sparkles" class="w-5 h-5"></i>
                     <div class="flex flex-col">
                         <span>Viral Prediction</span>
@@ -88,10 +94,13 @@
             </nav>
 
             <div class="p-4 mt-auto border-t border-slate-200 dark:border-slate-800">
-                <a href="#" class="flex items-center space-x-3 px-4 py-3 rounded-xl text-slate-600 hover:bg-slate-100 dark:hover:bg-slate-800 hover:text-slate-900 dark:hover:text-primary transition-colors transition-all">
-                    <i data-lucide="settings" class="w-5 h-5"></i>
-                    <span>Settings</span>
-                </a>
+                <div class="flex items-center space-x-2 mb-2 lg:hidden">
+                    <button class="theme-toggle p-2 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors">
+                        <i data-lucide="sun" class="dark:hidden w-5 h-5 text-slate-600 dark:text-slate-400"></i>
+                        <i data-lucide="moon" class="hidden dark:block w-5 h-5 text-slate-600 dark:text-slate-400"></i>
+                    </button>
+                    <button class="rtl-toggle p-2 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors text-xs font-bold text-slate-600 dark:text-slate-400 uppercase">RTL</button>
+                </div>
                 <a href="index.html" class="flex items-center space-x-3 px-4 py-3 rounded-xl text-red-500 hover:bg-red-50 dark:hover:bg-red-950 transition-all">
                     <i data-lucide="log-out" class="w-5 h-5"></i>
                     <span>Logout</span>
@@ -102,46 +111,43 @@
         <!-- Main Content -->
         <main class="flex-1 flex flex-col h-full bg-slate-50 dark:bg-slate-950 transition-colors duration-300">
             <!-- Top Bar -->
-            <header class="h-16 border-b border-slate-200 dark:border-slate-800 flex items-center justify-between px-8 bg-white/50 dark:bg-slate-900/50 backdrop-blur-md">
-                <div class="flex items-center space-x-4">
-                    <button class="lg:hidden p-2"><i data-lucide="menu"></i></button>
-                    <div class="relative hidden md:block">
+            <header class="h-16 border-b border-slate-200 dark:border-slate-800 flex items-center justify-between px-4 md:px-8 bg-white/50 dark:bg-slate-900/50 backdrop-blur-md">
+                <div class="flex items-center space-x-2 md:space-x-4 min-w-0">
+                    <button id="sidebar-toggle" class="lg:hidden p-2 text-slate-600 dark:text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-800 rounded-lg transition-colors flex-shrink-0"><i data-lucide="menu"></i></button>
+                    <div class="relative flex-1 max-w-[160px] md:max-w-xs min-w-0">
                         <i data-lucide="search" class="absolute left-3 top-1/2 -translate-y-1/2 text-slate-400 w-4 h-4"></i>
-                        <input type="text" placeholder="Search analytics..." class="pl-10 pr-4 py-2 bg-slate-100 dark:bg-slate-800 border-none rounded-full text-sm focus:ring-2 focus:ring-primary/50 outline-none w-64">
+                        <input type="text" placeholder="Search..." class="w-full pl-9 pr-3 py-1.5 bg-slate-100 dark:bg-slate-800 border-none rounded-full text-xs md:text-sm focus:ring-2 focus:ring-primary/50 outline-none">
                     </div>
                 </div>
 
-                <div class="flex items-center space-x-4">
-                    <button id="theme-toggle" class="theme-toggle w-10 h-10 flex items-center justify-center rounded-lg hover:bg-slate-200 dark:hover:bg-slate-800 transition-colors">
-                        <i data-lucide="sun" class="dark:hidden w-5 h-5"></i>
-                        <i data-lucide="moon" class="hidden dark:block w-5 h-5"></i>
-                    </button>
-                    <button id="rtl-toggle" class="rtl-toggle w-10 h-10 flex items-center justify-center rounded-lg hover:bg-slate-200 dark:hover:bg-slate-800 transition-colors">
-                        <span class="text-[10px] font-bold">RTL</span>
-                    </button>
-                    <div class="w-px h-6 bg-slate-200 dark:border-slate-800"></div>
+                <div class="flex items-center space-x-2 md:space-x-4 flex-shrink-0">
+                    <div class="hidden lg:flex items-center space-x-2 md:space-x-4">
+                        <button id="theme-toggle" class="theme-toggle p-2 rounded-lg hover:bg-slate-200 dark:hover:bg-slate-800 transition-colors"><i data-lucide="sun" class="dark:hidden w-5 h-5"></i><i data-lucide="moon" class="hidden dark:block w-5 h-5"></i></button>
+                        <button id="rtl-toggle" class="rtl-toggle p-2 rounded-lg hover:bg-slate-200 dark:hover:bg-slate-800 transition-colors text-xs font-bold">RTL</button>
+                        <div class="w-px h-6 bg-slate-200 dark:border-slate-800"></div>
+                    </div>
                     <div class="flex items-center space-x-3">
                         <div class="text-right hidden sm:block">
                             <p class="text-sm font-bold">Alex Chen</p>
-                            <p class="text-[10px] text-slate-600">Creator Studio</p>
+                            <p class="text-[10px] text-slate-600 dark:text-slate-400">Creator Studio</p>
                         </div>
-                        <img src="https://i.pravatar.cc/150?u=alex" class="w-10 h-10 rounded-full border-2 border-primary" alt="User">
+                        <img src="https://i.pravatar.cc/150?u=alex" class="w-8 h-8 md:w-10 md:h-10 rounded-full border-2 border-primary" alt="User">
                     </div>
                 </div>
             </header>
 
             <!-- View Containers -->
-            <div id="content-container" class="flex-1 overflow-y-auto p-8 space-y-8">
+            <div id="content-container" class="flex-1 overflow-y-auto p-4 md:p-8 space-y-8">
                 
                 <!-- View: Dashboard -->
                 <div id="view-dashboard" class="dashboard-view space-y-8">
-                    <div class="flex flex-col md:flex-row justify-between items-end gap-4">
+                    <div class="flex flex-col md:flex-row justify-between items-start md:items-end gap-4">
                     <div>
-                        <h2 class="text-3xl font-black font-display">Creator Overview</h2>
-                        <p class="text-slate-600">Real-time performance across all connected platforms.</p>
+                        <h2 class="text-2xl md:text-3xl font-black font-display">Creator Overview</h2>
+                        <p class="text-slate-600 dark:text-slate-400">Real-time performance across all connected platforms.</p>
                     </div>
                     <div class="flex space-x-3">
-                        <button class="px-4 py-2 bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-xl text-sm font-bold shadow-sm hover:bg-slate-50 transition-colors">May 2024</button>
+                        <button class="px-4 py-2 bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-xl text-sm font-bold shadow-sm hover:bg-slate-50 dark:hover:text-slate-900 transition-colors">May 2024</button>
                         <button class="px-6 py-2 bg-primary text-white rounded-xl text-sm font-bold shadow-lg shadow-primary/20 hover:bg-violet-600 transition-all">New Campaign</button>
                     </div>
                 </div>
@@ -155,7 +161,7 @@
                             </div>
                             <span class="text-xs font-bold text-green-500 flex items-center"><i data-lucide="trending-up" class="w-3 h-3 mr-1"></i> +12%</span>
                         </div>
-                        <p class="text-sm text-slate-600 font-bold mb-1">Total Reach</p>
+                        <p class="text-sm text-slate-600 dark:text-slate-400 font-bold mb-1">Total Reach</p>
                         <p class="text-3xl font-black">1.2M</p>
                     </div>
                     <div class="glass-card p-6 border-l-4 border-secondary">
@@ -165,7 +171,7 @@
                             </div>
                             <span class="text-xs font-bold text-green-500 flex items-center"><i data-lucide="trending-up" class="w-3 h-3 mr-1"></i> +45%</span>
                         </div>
-                        <p class="text-sm text-slate-600 font-bold mb-1">Viral Spike</p>
+                        <p class="text-sm text-slate-600 dark:text-slate-400 font-bold mb-1">Viral Spike</p>
                         <p class="text-3xl font-black">340%</p>
                     </div>
                     <div class="glass-card p-6 border-l-4 border-accent">
@@ -175,7 +181,7 @@
                             </div>
                             <span class="text-xs font-bold text-red-500 flex items-center"><i data-lucide="trending-down" class="w-3 h-3 mr-1"></i> -2.4%</span>
                         </div>
-                        <p class="text-sm text-slate-600 font-bold mb-1">Engagement</p>
+                        <p class="text-sm text-slate-600 dark:text-slate-400 font-bold mb-1">Engagement</p>
                         <p class="text-3xl font-black">6.4%</p>
                     </div>
                     <div class="glass-card p-6 border-l-4 border-green-500">
@@ -185,7 +191,7 @@
                             </div>
                             <span class="text-xs font-bold text-green-500 flex items-center"><i data-lucide="trending-up" class="w-3 h-3 mr-1"></i> +8%</span>
                         </div>
-                        <p class="text-sm text-slate-600 font-bold mb-1">Estimated ROI</p>
+                        <p class="text-sm text-slate-600 dark:text-slate-400 font-bold mb-1">Estimated ROI</p>
                         <p class="text-3xl font-black">$4.2K</p>
                     </div>
                 </div>
@@ -229,7 +235,7 @@
                                 <span class="text-green-500 text-xs font-bold">+41%</span>
                             </div>
                         </div>
-                        <button class="w-full mt-8 py-3 border border-primary text-primary font-bold rounded-xl hover:bg-primary hover:text-primary transition-colors transition-all">Explore Lab</button>
+                        <button class="w-full mt-8 py-3 border border-primary text-primary font-bold rounded-xl hover:bg-primary hover:text-white transition-colors transition-all">Explore Lab</button>
                     </div>
                 </div>
 
@@ -240,19 +246,19 @@
                             <i data-lucide="sparkles" class="w-32 h-32"></i>
                         </div>
                         <h3 class="text-xl font-bold mb-4">Viral Prediction AI</h3>
-                        <p class="text-slate-600 mb-8 max-w-sm">Based on your recent performance, your next post is predicted to reach <span class="text-primary font-bold">85k - 120k</span> users if posted between <span class="text-primary font-bold">6PM - 8PM EST</span>.</p>
-                        <div class="flex space-x-4">
-                            <div class="p-4 bg-slate-100 dark:bg-slate-900 rounded-2xl text-center flex-1">
-                                <p class="text-[10px] text-slate-400 uppercase font-bold mb-1">Prob. Viral</p>
-                                <p class="text-xl font-black">74%</p>
+                        <p class="text-slate-600 dark:text-slate-400 mb-8 max-w-sm">Based on your recent performance, your next post is predicted to reach <span class="text-primary font-bold">85k - 120k</span> users if posted between <span class="text-primary font-bold">6PM - 8PM EST</span>.</p>
+                        <div class="grid grid-cols-3 gap-2">
+                            <div class="p-2 sm:p-4 bg-slate-100 dark:bg-slate-900 rounded-2xl text-center">
+                                <p class="text-[10px] text-slate-400 dark:text-slate-300 uppercase font-bold mb-1 tracking-tighter">Prob. Viral</p>
+                                <p class="text-lg sm:text-xl font-black">74%</p>
                             </div>
-                            <div class="p-4 bg-slate-100 dark:bg-slate-900 rounded-2xl text-center flex-1">
-                                <p class="text-[10px] text-slate-400 uppercase font-bold mb-1">Est. Share</p>
-                                <p class="text-xl font-black">2.4k</p>
+                            <div class="p-2 sm:p-4 bg-slate-100 dark:bg-slate-900 rounded-2xl text-center">
+                                <p class="text-[10px] text-slate-400 dark:text-slate-300 uppercase font-bold mb-1 tracking-tighter">Est. Share</p>
+                                <p class="text-lg sm:text-xl font-black">2.4k</p>
                             </div>
-                            <div class="p-4 bg-slate-100 dark:bg-slate-900 rounded-2xl text-center flex-1">
-                                <p class="text-[10px] text-slate-400 uppercase font-bold mb-1">Growth Hub</p>
-                                <p class="text-xl font-black">TikTok</p>
+                            <div class="p-2 sm:p-4 bg-slate-100 dark:bg-slate-900 rounded-2xl text-center">
+                                <p class="text-[10px] text-slate-400 dark:text-slate-300 uppercase font-bold mb-1 tracking-tighter">Growth Hub</p>
+                                <p class="text-lg sm:text-xl font-black">TikTok</p>
                             </div>
                         </div>
                     </div>
@@ -260,7 +266,7 @@
                     <div class="lg:col-span-2 glass-card p-8 flex flex-col justify-between">
                         <div>
                             <h3 class="text-xl font-bold mb-2">Campaign Performance</h3>
-                            <p class="text-sm text-slate-600 mb-6">Tracking your active hashtag experiments.</p>
+                            <p class="text-sm text-slate-600 dark:text-slate-400 mb-6">Tracking your active hashtag experiments.</p>
                         </div>
                         <div class="space-y-4">
                             <div>
@@ -380,8 +386,26 @@
     <script>
         lucide.createIcons();
 
+        // Mobile Sidebar Logic
+        const sidebar = document.getElementById('sidebar');
+        const sidebarToggle = document.getElementById('sidebar-toggle');
+        const sidebarOverlay = document.getElementById('sidebar-overlay');
+
+        function toggleSidebar() {
+            sidebar.classList.toggle('-translate-x-full');
+            sidebarOverlay.classList.toggle('hidden');
+        }
+
+        sidebarToggle.addEventListener('click', toggleSidebar);
+        sidebarOverlay.addEventListener('click', toggleSidebar);
+
         // View Switching Logic
         function switchView(viewId) {
+            // Close sidebar on mobile
+            if (window.innerWidth < 1024) {
+                toggleSidebar();
+            }
+
             // Hide all views
             document.querySelectorAll('.dashboard-view').forEach(view => {
                 view.classList.add('hidden');

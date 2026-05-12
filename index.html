@@ -38,12 +38,12 @@
                 <div class="w-10 h-10 bg-gradient-to-br from-primary to-secondary rounded-xl flex items-center justify-center text-white">
                     <i data-lucide="trending-up"></i>
                 </div>
-                <span class="text-2xl font-bold font-display gradient-text">ViralGrow</span>
+                <span class="text-2xl font-bold font-display gradient-text hidden sm:block">ViralGrow</span>
             </a>
 
             <!-- Desktop Menu -->
-            <div class="hidden lg:flex items-center space-x-8">
-                <div class="flex space-x-6">
+            <div class="hidden lg:flex items-center lg:space-x-4 xl:space-x-8">
+                <div class="flex lg:space-x-2 xl:space-x-6 lg:text-[13px] xl:text-base">
                     <a href="index.html" class="nav-link text-primary font-semibold">Home 1</a>
                     <a href="home2.html" class="nav-link">Home 2</a>
                     <a href="about.html" class="nav-link">About</a>
@@ -54,32 +54,23 @@
                     <a href="dashboard.html" class="nav-link">Dashboard</a>
                     
                 </div>
-                <div class="flex items-center space-x-4 border-l border-slate-200 dark:border-slate-800 pl-6">
-                    <button id="theme-toggle" class="theme-toggle w-10 h-10 flex items-center justify-center rounded-lg hover:bg-slate-200 dark:hover:bg-slate-800 transition-colors" title="Toggle Theme">
-                        <i data-lucide="sun" class="dark:hidden w-5 h-5"></i>
-                        <i data-lucide="moon" class="hidden dark:block w-5 h-5"></i>
-                    </button>
-                    <button id="rtl-toggle" class="rtl-toggle w-10 h-10 flex items-center justify-center rounded-lg hover:bg-slate-200 dark:hover:bg-slate-800 transition-colors">
-                        <span class="text-[10px] font-bold">RTL</span>
-                    </button>
-                    <a href="signup.html" class="px-6 py-2 bg-primary text-white rounded-full font-medium hover:bg-violet-600 transition-all shadow-lg shadow-violet-500/20">Sign Up</a>
+                <div class="flex items-center lg:space-x-2 xl:space-x-4 border-l border-slate-200 dark:border-slate-800 lg:pl-4 xl:pl-6">
+                    <button id="theme-toggle" class="theme-toggle p-2 rounded-lg hover:bg-slate-200 dark:hover:bg-slate-800 transition-colors"><i data-lucide="sun" class="dark:hidden w-5 h-5"></i><i data-lucide="moon" class="hidden dark:block w-5 h-5"></i></button>
+                    <button id="rtl-toggle" class="rtl-toggle p-2 rounded-lg hover:bg-slate-200 dark:hover:bg-slate-800 transition-colors text-xs font-bold">RTL</button>
+                    <a href="signup.html" class="lg:px-4 xl:px-6 py-2 bg-primary text-white rounded-full font-medium hover:bg-violet-600 transition-all shadow-lg shadow-violet-500/20 whitespace-nowrap">Sign Up</a>
                 </div>
             </div>
 
-            <!-- Mobile Menu Btn -->
-            
-            <div class="flex lg:hidden items-center space-x-2 mr-2">
-                <button class="theme-toggle p-2 rounded-lg hover:bg-slate-200 dark:hover:bg-slate-800 transition-colors">
-                    <i data-lucide="sun" class="dark:hidden w-5 h-5"></i>
-                    <i data-lucide="moon" class="hidden dark:block w-5 h-5"></i>
-                </button>
-                <button class="rtl-toggle p-2 rounded-lg hover:bg-slate-200 dark:hover:bg-slate-800 transition-colors">
-                    <i data-lucide="languages" class="w-5 h-5"></i>
+            <!-- Mobile Menu Btn & Utilities -->
+            <div class="flex lg:hidden items-center space-x-2">
+                <div class="flex items-center space-x-2 mr-2">
+                    <button class="theme-toggle p-2 rounded-lg hover:bg-slate-200 dark:hover:bg-slate-800 transition-colors"><i data-lucide="sun" class="dark:hidden w-5 h-5"></i><i data-lucide="moon" class="hidden dark:block w-5 h-5"></i></button>
+                    <button class="rtl-toggle p-2 rounded-lg hover:bg-slate-200 dark:hover:bg-slate-800 transition-colors text-xs font-bold">RTL</button>
+                </div>
+                <button id="mobile-menu-btn" class="p-2">
+                    <i data-lucide="menu"></i>
                 </button>
             </div>
-            <button id="mobile-menu-btn" class="lg:hidden p-2">
-                <i data-lucide="menu"></i>
-            </button>
         </nav>
 
         <!-- Mobile Menu -->
@@ -97,45 +88,35 @@
         </div>
     </header>
 
-    <!-- Hero Section -->
-    <section class="pt-32 pb-20 overflow-hidden">
-        <div class="container mx-auto px-6 grid lg:grid-cols-2 gap-12 items-center">
-            <div class="reveal">
+    <section class="relative min-h-screen flex items-center overflow-hidden pt-20">
+        <!-- Background Image -->
+        <div class="absolute inset-0 z-0">
+            <img src="hero_home1.png" alt="Growth Analytics" class="w-full h-full object-cover opacity-20 dark:opacity-10 scale-110">
+            <div class="absolute inset-0 bg-gradient-to-b from-slate-50 via-transparent to-slate-50 dark:from-slate-950 dark:via-transparent dark:to-slate-950"></div>
+        </div>
+
+        <div class="container mx-auto px-6 relative z-10 text-center flex flex-col items-center">
+            <div class="reveal max-w-4xl">
                 <span class="px-4 py-2 rounded-full bg-primary/10 text-primary text-sm font-semibold mb-6 inline-block">🚀 Master the Algorithm</span>
-                <h1 class="text-5xl lg:text-7xl font-extrabold font-display leading-tight mb-6">
+                <h1 class="text-6xl lg:text-8xl font-extrabold font-display leading-tight mb-8">
                     Data-Driven <span class="gradient-text">Hashtag Strategies</span> for Explosive Growth
                 </h1>
-                <p class="text-lg text-slate-600 dark:text-slate-400 mb-8 max-w-lg">
+                <p class="text-xl text-slate-600 dark:text-slate-300 mb-10 max-w-2xl mx-auto">
                     Stop guessing your tags. Leverage advanced analytics and trend analysis to skyrocket your reach, engagement, and authority on social media.
                 </p>
-                <div class="flex flex-col sm:flex-row space-y-4 sm:space-y-0 sm:space-x-4">
-                    <a href="contact.html" class="px-8 py-4 bg-primary text-white rounded-2xl font-bold hover:bg-violet-600 transition-all shadow-xl shadow-violet-500/30 text-center">Start Growing Now</a>
-                    <a href="case-studies.html" class="px-8 py-4 glass text-slate-800 dark:text-white rounded-2xl font-bold hover:bg-white/20 transition-all border border-slate-200 dark:border-slate-700 text-center flex items-center justify-center">
+                <div class="flex flex-col sm:flex-row items-center justify-center space-y-4 sm:space-y-0 sm:space-x-4">
+                    <a href="contact.html" class="px-10 py-5 bg-primary text-white rounded-2xl font-bold hover:bg-violet-600 transition-all shadow-2xl shadow-violet-500/40 text-center text-lg">Start Growing Now</a>
+                    <a href="case-studies.html" class="px-10 py-5 glass text-slate-800 dark:text-white rounded-2xl font-bold hover:bg-white/20 transition-all border border-slate-200 dark:border-slate-700 text-center flex items-center justify-center text-lg">
                         <i data-lucide="play-circle" class="mr-2"></i> View Case Studies
                     </a>
                 </div>
-                <div class="mt-12 flex items-center space-x-6">
-                    <div class="flex -space-x-3">
-                        <img src="https://i.pravatar.cc/150?u=1" class="w-10 h-10 rounded-full border-2 border-white dark:border-slate-900" alt="user">
-                        <img src="https://i.pravatar.cc/150?u=2" class="w-10 h-10 rounded-full border-2 border-white dark:border-slate-900" alt="user">
-                        <img src="https://i.pravatar.cc/150?u=3" class="w-10 h-10 rounded-full border-2 border-white dark:border-slate-900" alt="user">
+                <div class="mt-16 flex flex-col items-center">
+                    <div class="flex -space-x-3 mb-4">
+                        <img src="https://i.pravatar.cc/150?u=1" class="w-12 h-12 rounded-full border-2 border-white dark:border-slate-900 shadow-xl" alt="user">
+                        <img src="https://i.pravatar.cc/150?u=2" class="w-12 h-12 rounded-full border-2 border-white dark:border-slate-900 shadow-xl" alt="user">
+                        <img src="https://i.pravatar.cc/150?u=3" class="w-12 h-12 rounded-full border-2 border-white dark:border-slate-900 shadow-xl" alt="user">
                     </div>
-                    <p class="text-sm font-medium text-slate-600">Trusted by <span class="text-primary font-bold">500+</span> creators worldwide</p>
-                </div>
-            </div>
-            <div class="relative reveal">
-                <div class="absolute -top-20 -right-20 w-80 h-80 bg-primary/20 rounded-full blur-3xl"></div>
-                <div class="absolute -bottom-20 -left-20 w-80 h-80 bg-secondary/20 rounded-full blur-3xl"></div>
-                <img src="hero_home1.png" alt="Growth Analytics" class="relative rounded-3xl shadow-2xl animate-float border border-white/10">
-                <!-- Floating Mini UI -->
-                <div class="absolute top-10 -left-10 glass p-4 rounded-2xl shadow-xl border border-white/20 animate-bounce" style="animation-duration: 3s;">
-                    <div class="flex items-center space-x-3">
-                        <div class="bg-green-500/20 p-2 rounded-lg"><i data-lucide="trending-up" class="text-green-600 dark:text-green-400 w-5 h-5"></i></div>
-                        <div>
-                            <p class="text-xs text-slate-500 dark:text-slate-400 font-medium">Reach Increase</p>
-                            <p class="text-lg font-bold text-green-600 dark:text-green-400">+145%</p>
-                        </div>
-                    </div>
+                    <p class="text-base font-medium text-slate-600 dark:text-slate-400">Trusted by <span class="text-primary font-bold">500+</span> creators worldwide</p>
                 </div>
             </div>
         </div>
@@ -301,7 +282,7 @@
             <h2 class="text-4xl font-bold font-display mb-16">The Growth Engine</h2>
             <div class="grid md:grid-cols-4 gap-8 relative">
                 <!-- Connector Line -->
-                <div class="hidden md:block absolute top-1/2 left-0 w-full h-[2px] bg-gradient-to-r from-primary/20 via-primary to-primary/20 -translate-y-1/2 z-0"></div>
+                <div class="hidden md:block absolute top-8 left-0 w-full h-[2px] bg-gradient-to-r from-primary/20 via-primary to-primary/20 -translate-y-1/2 z-0"></div>
                 
                 <!-- Step 1 -->
                 <div class="relative z-10">
@@ -309,7 +290,7 @@
                         <span class="text-2xl font-bold text-primary">01</span>
                     </div>
                     <h3 class="text-xl font-bold mb-2">Discovery</h3>
-                    <p class="text-sm text-slate-600">We analyze your niche, target audience, and current performance.</p>
+                    <p class="text-sm text-slate-600 dark:text-slate-400">We analyze your niche, target audience, and current performance.</p>
                 </div>
                 <!-- Step 2 -->
                 <div class="relative z-10">
@@ -317,7 +298,7 @@
                         <span class="text-2xl font-bold text-primary">02</span>
                     </div>
                     <h3 class="text-xl font-bold mb-2">Research</h3>
-                    <p class="text-sm text-slate-600">Deep dive into trending tags and competitor strategies.</p>
+                    <p class="text-sm text-slate-600 dark:text-slate-400">Deep dive into trending tags and competitor strategies.</p>
                 </div>
                 <!-- Step 3 -->
                 <div class="relative z-10">
@@ -325,7 +306,7 @@
                         <span class="text-2xl font-bold text-primary">03</span>
                     </div>
                     <h3 class="text-xl font-bold mb-2">Optimization</h3>
-                    <p class="text-sm text-slate-600">Implementing custom tag sets and content timing strategies.</p>
+                    <p class="text-sm text-slate-600 dark:text-slate-400">Implementing custom tag sets and content timing strategies.</p>
                 </div>
                 <!-- Step 4 -->
                 <div class="relative z-10">
@@ -333,7 +314,7 @@
                         <span class="text-2xl font-bold text-primary">04</span>
                     </div>
                     <h3 class="text-xl font-bold mb-2">Growth</h3>
-                    <p class="text-sm text-slate-600">Scaling results through continuous monitoring and adjustment.</p>
+                    <p class="text-sm text-slate-600 dark:text-slate-400">Scaling results through continuous monitoring and adjustment.</p>
                 </div>
             </div>
         </div>
@@ -353,29 +334,29 @@
             </div>
             <div class="grid md:grid-cols-2 gap-12">
                 <!-- Success Card 1 -->
-                <div class="glass-card overflow-hidden group reveal">
-                    <div class="relative h-64 overflow-hidden">
+                <div class="glass-card overflow-hidden group reveal flex flex-col h-full">
+                    <div class="relative h-64 overflow-hidden shrink-0">
                         <img src="https://images.unsplash.com/photo-1611162617474-5b21e879e113?q=80&w=1000&auto=format&fit=crop" alt="Instagram Growth" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110">
                         <div class="absolute inset-0 bg-gradient-to-t from-slate-950 to-transparent"></div>
                         <div class="absolute bottom-6 left-6">
                             <span class="px-3 py-1 bg-violet-500 text-xs font-bold rounded-full text-white">Instagram</span>
                         </div>
                     </div>
-                    <div class="p-8">
+                    <div class="p-8 flex flex-col flex-1">
                         <h3 class="text-2xl font-bold mb-4">Tech Reviewer Reach Explosion</h3>
                         <div class="grid grid-cols-2 gap-4 mb-6">
                             <div class="p-4 bg-slate-50 dark:bg-slate-900 rounded-xl">
-                                <p class="text-xs text-slate-600 uppercase">Before</p>
+                                <p class="text-xs text-slate-600 dark:text-slate-400 uppercase font-bold tracking-wider mb-1">Before</p>
                                 <p class="text-xl font-bold text-red-500">12k / mo</p>
                             </div>
                             <div class="p-4 bg-slate-50 dark:bg-slate-900 rounded-xl">
-                                <p class="text-xs text-slate-600 uppercase">After</p>
+                                <p class="text-xs text-slate-600 dark:text-slate-400 uppercase font-bold tracking-wider mb-1">After</p>
                                 <p class="text-xl font-bold text-green-500">240k / mo</p>
                             </div>
                         </div>
-                        <p class="text-slate-600 italic">"The niche-specific hashtags were a game changer. I hit the explore page within 3 days of implementation!"</p>
-                        <div class="mt-6 flex items-center">
-                            <img src="https://i.pravatar.cc/150?u=tech" class="w-10 h-10 rounded-full mr-3" alt="Client">
+                        <p class="text-slate-600 dark:text-slate-400 italic flex-1 mb-6">"The niche-specific hashtags were a game changer. I hit the explore page within 3 days of implementation!"</p>
+                        <div class="flex items-center pt-6 border-t border-slate-100 dark:border-slate-800">
+                            <img src="https://i.pravatar.cc/150?u=tech" class="w-10 h-10 rounded-full mr-3 border border-primary/20" alt="Client">
                             <div>
                                 <p class="text-sm font-bold">Alex Rivera</p>
                                 <p class="text-xs text-slate-400">@techworld_alex</p>
@@ -384,29 +365,29 @@
                     </div>
                 </div>
                 <!-- Success Card 2 -->
-                <div class="glass-card overflow-hidden group reveal" style="transition-delay: 100ms;">
-                    <div class="relative h-64 overflow-hidden">
+                <div class="glass-card overflow-hidden group reveal flex flex-col h-full" style="transition-delay: 100ms;">
+                    <div class="relative h-64 overflow-hidden shrink-0">
                         <img src="https://images.unsplash.com/photo-1611162616305-c69b3fa7fbe0?q=80&w=1000&auto=format&fit=crop" alt="TikTok Growth" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110">
                         <div class="absolute inset-0 bg-gradient-to-t from-slate-950 to-transparent"></div>
                         <div class="absolute bottom-6 left-6">
                             <span class="px-3 py-1 bg-black text-xs font-bold rounded-full text-white border border-white/20">TikTok</span>
                         </div>
                     </div>
-                    <div class="p-8">
+                    <div class="p-8 flex flex-col flex-1">
                         <h3 class="text-2xl font-bold mb-4">Fashion Brand Virality</h3>
                         <div class="grid grid-cols-2 gap-4 mb-6">
                             <div class="p-4 bg-slate-50 dark:bg-slate-900 rounded-xl">
-                                <p class="text-xs text-slate-600 uppercase">Followers</p>
-                                <p class="text-xl font-bold text-slate-400">2.5k</p>
+                                <p class="text-xs text-slate-600 dark:text-slate-400 uppercase font-bold tracking-wider mb-1">Followers</p>
+                                <p class="text-xl font-bold text-slate-500">2.5k</p>
                             </div>
                             <div class="p-4 bg-slate-50 dark:bg-slate-900 rounded-xl">
-                                <p class="text-xs text-slate-600 uppercase">Now</p>
+                                <p class="text-xs text-slate-600 dark:text-slate-400 uppercase font-bold tracking-wider mb-1">Now</p>
                                 <p class="text-xl font-bold text-green-500">85k+</p>
                             </div>
                         </div>
-                        <p class="text-slate-600 italic">"Our conversion rate from TikTok went up by 400%. The strategy is scientific and it works."</p>
-                        <div class="mt-6 flex items-center">
-                            <img src="https://i.pravatar.cc/150?u=fashion" class="w-10 h-10 rounded-full mr-3" alt="Client">
+                        <p class="text-slate-600 dark:text-slate-400 italic flex-1 mb-6">"Our conversion rate from TikTok went up by 400%. The strategy is scientific and it works."</p>
+                        <div class="flex items-center pt-6 border-t border-slate-100 dark:border-slate-800">
+                            <img src="https://i.pravatar.cc/150?u=fashion" class="w-10 h-10 rounded-full mr-3 border border-primary/20" alt="Client">
                             <div>
                                 <p class="text-sm font-bold">Sarah Chen</p>
                                 <p class="text-xs text-slate-400">Founder, Luminous Style</p>
@@ -432,11 +413,16 @@
                     <p class="text-sm leading-relaxed">
                         Empowering creators with data-driven social media growth strategies. Scale your influence scientifically.
                     </p>
-                    <div class="flex space-x-4 mt-6">
-                        <a href="#" class="hover:text-primary transition-colors"><i data-lucide="instagram"></i></a>
-                        <a href="#" class="hover:text-primary transition-colors"><i data-lucide="twitter"></i></a>
-                        <a href="#" class="hover:text-primary transition-colors"><i data-lucide="linkedin"></i></a>
-                        <a href="#" class="hover:text-primary transition-colors"><i data-lucide="youtube"></i></a>
+                    <div class="flex space-x-3 mt-6">
+                        <a href="#" class="w-10 h-10 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 flex items-center justify-center text-slate-600 dark:text-slate-400 hover:text-primary hover:border-primary hover:shadow-lg hover:shadow-primary/10 transition-all duration-300">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-5 h-5"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+                        </a>
+                        <a href="#" class="w-10 h-10 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 flex items-center justify-center text-slate-600 dark:text-slate-400 hover:text-primary hover:border-primary hover:shadow-lg hover:shadow-primary/10 transition-all duration-300">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-5 h-5"><path d="M4 4l11.733 16h4.267l-11.733 -16z"></path><path d="M4 20l6.768 -6.768m2.46 -2.46l6.772 -6.772"></path></svg>
+                        </a>
+                        <a href="#" class="w-10 h-10 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 flex items-center justify-center text-slate-600 dark:text-slate-400 hover:text-primary hover:border-primary hover:shadow-lg hover:shadow-primary/10 transition-all duration-300">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-5 h-5"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"></path><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"></polygon></svg>
+                        </a>
                     </div>
                 </div>
                 <div>
@@ -467,7 +453,7 @@
                 </div>
             </div>
             <div class="pt-8 border-t border-slate-200 dark:border-slate-800 flex flex-col md:flex-row justify-between items-center space-y-4 md:space-y-0">
-                <p class="text-xs">&copy; 2024 ViralGrow Growth Consulting. All rights reserved.</p>
+                <p class="text-xs">&copy; 2026 ViralGrow Growth Consulting. All rights reserved.</p>
                 <div class="flex space-x-6 text-xs">
                     <a href="#" class="hover:text-primary transition-colors">Privacy Policy</a>
                     <a href="#" class="hover:text-primary transition-colors">Terms of Service</a>

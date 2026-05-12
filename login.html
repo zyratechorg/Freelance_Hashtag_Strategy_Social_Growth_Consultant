@@ -38,14 +38,9 @@
         </div>
 
         <!-- Utility Toggles -->
-        <div class="absolute top-6 right-6 z-50 flex items-center space-x-2">
-            <button id="theme-toggle" class="theme-toggle w-10 h-10 flex items-center justify-center rounded-lg hover:bg-slate-200 dark:hover:bg-slate-800 transition-colors">
-                <i data-lucide="sun" class="dark:hidden w-5 h-5"></i>
-                <i data-lucide="moon" class="hidden dark:block w-5 h-5"></i>
-            </button>
-            <button id="rtl-toggle" class="rtl-toggle w-10 h-10 flex items-center justify-center rounded-lg hover:bg-slate-200 dark:hover:bg-slate-800 transition-colors">
-                <span class="text-[10px] font-bold">RTL</span>
-            </button>
+        <div class="fixed top-4 right-4 z-50 flex items-center space-x-2 bg-white/10 dark:bg-slate-900/10 backdrop-blur-lg rounded-xl p-1 border border-white/10">
+            <button id="theme-toggle" class="theme-toggle p-2 rounded-lg hover:bg-slate-200 dark:hover:bg-slate-800 transition-colors"><i data-lucide="sun" class="dark:hidden w-5 h-5"></i><i data-lucide="moon" class="hidden dark:block w-5 h-5"></i></button>
+            <button id="rtl-toggle" class="rtl-toggle p-2 rounded-lg hover:bg-slate-200 dark:hover:bg-slate-800 transition-colors text-xs font-bold">RTL</button>
         </div>
 
         <div class="relative z-10 w-full max-w-lg">
@@ -58,7 +53,7 @@
                         <span class="text-2xl font-bold font-display gradient-text">ViralGrow</span>
                     </a>
                     <h1 class="text-2xl font-bold">Welcome Back</h1>
-                    <p class="text-slate-600 mt-2">Access your growth dashboard</p>
+                    <p class="text-slate-600 dark:text-slate-400 mt-2">Access your growth dashboard</p>
                 </div>
 
                 <form class="space-y-6">
@@ -71,8 +66,7 @@
                     </div>
                     <div>
                         <div class="flex justify-between mb-2">
-                            <label class="block text-xs font-bold uppercase text-slate-600">Password</label>
-                            <a href="#" class="text-xs text-primary font-bold hover:underline">Forgot?</a>
+                            <label class="block text-xs font-bold uppercase text-slate-600 dark:text-slate-400">Password</label>
                         </div>
                         <div class="relative password-container">
                             <i data-lucide="lock" class="absolute left-4 top-1/2 -translate-y-1/2 text-slate-400 w-5 h-5"></i>
@@ -83,11 +77,31 @@
                             </button>
                         </div>
                     </div>
-                    <div class="flex items-center">
-                        <input type="checkbox" id="remember" class="w-4 h-4 rounded border-slate-300 text-primary focus:ring-primary bg-transparent">
-                        <label for="remember" class="ml-2 text-sm text-slate-600">Keep me logged in</label>
+                    <div class="flex items-center justify-between">
+                        <div class="flex items-center">
+                            <input type="checkbox" id="remember" class="w-4 h-4 rounded border-slate-300 text-primary focus:ring-primary bg-transparent">
+                            <label for="remember" class="ml-2 text-sm text-slate-600 dark:text-slate-400">Keep me logged in</label>
+                        </div>
+                        <a href="#" class="text-xs text-primary font-bold hover:underline">Forgot Password?</a>
                     </div>
                     <button class="w-full py-4 bg-primary text-white rounded-xl font-bold hover:bg-violet-600 transition-all shadow-lg shadow-primary/20 transform hover:-translate-y-1">Sign In</button>
+
+                    <div class="relative flex items-center justify-center py-4">
+                        <div class="flex-grow border-t border-slate-200 dark:border-slate-800"></div>
+                        <span class="flex-shrink mx-4 text-xs text-slate-400 uppercase font-bold">Or continue with</span>
+                        <div class="flex-grow border-t border-slate-200 dark:border-slate-800"></div>
+                    </div>
+
+                    <div class="grid grid-cols-2 gap-4">
+                        <button type="button" class="flex items-center justify-center space-x-2 py-3 border border-slate-200 dark:border-slate-800 rounded-xl hover:bg-slate-50 dark:hover:bg-slate-900 transition-all">
+                            <svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor"><path d="M12.48 10.92v3.28h7.84c-.24 1.84-.908 3.152-1.928 4.176-1.288 1.288-3.152 2.576-5.912 2.576-4.6 0-8.28-3.712-8.28-8.28s3.68-8.28 8.28-8.28c2.496 0 4.416.976 5.776 2.264l2.32-2.32C18.496 2.304 15.8 1 12.48 1 6.48 1 1.48 6 1.48 12s5 11 11 11c3.24 0 5.696-1.072 7.6-3.072 1.912-1.912 2.624-4.576 2.624-6.768 0-.672-.048-1.32-.144-1.92h-10.08z"/></svg>
+                            <span class="text-sm font-bold">Google</span>
+                        </button>
+                        <button type="button" class="flex items-center justify-center space-x-2 py-3 border border-slate-200 dark:border-slate-800 rounded-xl hover:bg-slate-50 dark:hover:bg-slate-900 transition-all">
+                            <svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor"><path d="M17.05 20.28c-.98.95-2.05 1.61-3.11 1.61-1.05 0-1.63-.59-2.82-.59-1.22 0-1.84.59-2.83.59-1.04 0-2.12-.73-3.16-1.74-2.15-2.13-3.23-5.34-3.23-7.85 0-2.49 1.43-4.27 3.23-4.27 1.05 0 1.63.59 2.82.59 1.22 0 1.84-.59 2.83-.59 1.8 0 3.23 1.78 3.23 4.27 0 .26-.01.51-.04.75-.43 2.82-1.89 5.38-2.94 6.73zM14.28 2.22c.98-1.11.89-2.22.89-2.22-1.11.11-2.22.89-2.22 2.22 0 .8.62 2.22.62 2.22 1.11 0 2.22-.89 2.22-2.22z"/></svg>
+                            <span class="text-sm font-bold">Apple</span>
+                        </button>
+                    </div>
                 </form>
 
                 <div class="mt-8 pt-8 border-t border-slate-100 dark:border-slate-800 text-center">

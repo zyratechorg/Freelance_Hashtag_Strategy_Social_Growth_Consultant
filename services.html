@@ -25,6 +25,7 @@
             }
         }
     </script>
+    <link rel="icon" type="image/png" href="favicon.png">
     <link rel="stylesheet" href="style.css">
     <script src="https://unpkg.com/lucide@latest"></script>
 </head>
@@ -39,10 +40,11 @@
                     class="w-10 h-10 bg-gradient-to-br from-primary to-secondary rounded-xl flex items-center justify-center text-white">
                     <i data-lucide="trending-up"></i>
                 </div>
-                <span class="text-2xl font-bold font-display gradient-text">ViralGrow</span>
+                <span class="text-2xl font-bold font-display gradient-text hidden sm:block">ViralGrow</span>
             </a>
-            <div class="hidden lg:flex items-center space-x-8">
-                <div class="flex space-x-6">
+            <!-- Desktop Menu -->
+            <div class="hidden lg:flex items-center lg:space-x-4 xl:space-x-8">
+                <div class="flex lg:space-x-2 xl:space-x-6 lg:text-[13px] xl:text-base">
                     <a href="index.html" class="nav-link">Home 1</a>
                     <a href="home2.html" class="nav-link">Home 2</a>
                     <a href="about.html" class="nav-link">About</a>
@@ -51,37 +53,28 @@
                     <a href="blog.html" class="nav-link">Blog</a>
                     <a href="contact.html" class="nav-link">Contact</a>
                     <a href="dashboard.html" class="nav-link">Dashboard</a>
-                    
                 </div>
-                <div class="flex items-center space-x-4 border-l border-slate-200 dark:border-slate-800 pl-6">
-                    <button id="theme-toggle" class="theme-toggle p-2 rounded-lg hover:bg-slate-200 dark:hover:bg-slate-800 transition-colors">
-                        <i data-lucide="sun" class="dark:hidden"></i>
-                        <i data-lucide="moon" class="hidden dark:block"></i>
-                    </button>
-                    <button id="rtl-toggle" class="rtl-toggle p-2 rounded-lg hover:bg-slate-200 dark:hover:bg-slate-800 transition-colors">
-                        <i data-lucide="languages"></i>
-                    </button>
-                    <a href="signup.html"
-                        class="px-6 py-2 bg-primary text-white rounded-full font-medium hover:bg-violet-600 transition-all shadow-lg shadow-violet-500/20">Sign
-                        Up</a>
+                <div class="flex items-center lg:space-x-2 xl:space-x-4 border-l border-slate-200 dark:border-slate-800 lg:pl-4 xl:pl-6">
+                    <button id="theme-toggle" class="theme-toggle p-2 rounded-lg hover:bg-slate-200 dark:hover:bg-slate-800 transition-colors"><i data-lucide="sun" class="dark:hidden w-5 h-5"></i><i data-lucide="moon" class="hidden dark:block w-5 h-5"></i></button>
+                    <button id="rtl-toggle" class="rtl-toggle p-2 rounded-lg hover:bg-slate-200 dark:hover:bg-slate-800 transition-colors text-xs font-bold">RTL</button>
+                    <a href="signup.html" class="lg:px-4 xl:px-6 py-2 bg-primary text-white rounded-full font-medium hover:bg-violet-600 transition-all shadow-lg shadow-violet-500/20 whitespace-nowrap">Sign Up</a>
                 </div>
             </div>
-            
-            <div class="flex lg:hidden items-center space-x-2 mr-2">
-                <button class="theme-toggle p-2 rounded-lg hover:bg-slate-200 dark:hover:bg-slate-800 transition-colors">
-                    <i data-lucide="sun" class="dark:hidden w-5 h-5"></i>
-                    <i data-lucide="moon" class="hidden dark:block w-5 h-5"></i>
-                </button>
-                <button class="rtl-toggle p-2 rounded-lg hover:bg-slate-200 dark:hover:bg-slate-800 transition-colors">
-                    <i data-lucide="languages" class="w-5 h-5"></i>
+
+            <!-- Mobile Menu Btn & Utilities -->
+            <div class="flex lg:hidden items-center space-x-2">
+                <div class="flex items-center space-x-2 mr-2">
+                    <button class="theme-toggle p-2 rounded-lg hover:bg-slate-200 dark:hover:bg-slate-800 transition-colors"><i data-lucide="sun" class="dark:hidden w-5 h-5"></i><i data-lucide="moon" class="hidden dark:block w-5 h-5"></i></button>
+                    <button class="rtl-toggle p-2 rounded-lg hover:bg-slate-200 dark:hover:bg-slate-800 transition-colors text-xs font-bold">RTL</button>
+                </div>
+                <button id="mobile-menu-btn" class="p-2">
+                    <i data-lucide="menu"></i>
                 </button>
             </div>
-            <button id="mobile-menu-btn" class="lg:hidden p-2">
-                <i data-lucide="menu"></i>
-            </button>
         </nav>
-        <div id="mobile-menu"
-         class="hidden lg:hidden flex-col bg-slate-50 dark:bg-slate-900 border-t border-slate-200 dark:border-slate-800 p-6 space-y-4">
+
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden lg:hidden flex-col bg-slate-50 dark:bg-slate-900 border-t border-slate-200 dark:border-slate-800 p-6 space-y-4">
             <a href="index.html" class="text-lg font-medium">Home 1</a>
             <a href="home2.html" class="text-lg font-medium">Home 2</a>
             <a href="about.html" class="text-lg font-medium">About</a>
@@ -115,15 +108,15 @@
     <!-- Service Categories Section -->
     <section class="py-24">
         <div class="container mx-auto px-6">
-            <div class="grid lg:grid-cols-2 gap-12">
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
                 <!-- Service 1 -->
-                <div class="glass-card flex flex-col md:flex-row overflow-hidden group reveal">
-                    <div class="md:w-1/2 relative h-64 md:h-auto">
+                <div class="glass-card flex flex-col overflow-hidden group reveal">
+                    <div class="w-full relative h-64">
                         <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?q=80&w=1000&auto=format&fit=crop"
                             class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-500"
                             alt="Strategy">
                     </div>
-                    <div class="md:w-1/2 p-8">
+                    <div class="p-8 flex flex-col h-full">
                         <h3 class="text-2xl font-bold mb-4">Hashtag Audit & Strategy</h3>
                         <p class="text-slate-500 mb-6 text-sm leading-relaxed">
                             A complete teardown of your current performance. We identify "dead" tags and build custom
@@ -131,26 +124,26 @@
                         </p>
                         <ul class="space-y-2 mb-8">
                             <li class="flex items-center text-sm"><i data-lucide="check"
-                                    class="text-primary mr-2 w-4 h-4"></i> Niche specific sets</li>
+                                     class="text-primary mr-2 w-4 h-4"></i> Niche specific sets</li>
                             <li class="flex items-center text-sm"><i data-lucide="check"
-                                    class="text-primary mr-2 w-4 h-4"></i> Performance tracking</li>
+                                     class="text-primary mr-2 w-4 h-4"></i> Performance tracking</li>
                             <li class="flex items-center text-sm"><i data-lucide="check"
-                                    class="text-primary mr-2 w-4 h-4"></i> Competition analysis</li>
+                                     class="text-primary mr-2 w-4 h-4"></i> Competition analysis</li>
                         </ul>
                         <a href="contact.html"
-                            class="text-primary font-bold flex items-center hover:translate-x-2 transition-transform">Learn
+                            class="text-primary font-bold flex items-center hover:translate-x-2 transition-transform mt-auto">Learn
                             more <i data-lucide="chevron-right" class="ml-1"></i></a>
                     </div>
                 </div>
                 <!-- Service 2 -->
-                <div class="glass-card flex flex-col md:flex-row overflow-hidden group reveal"
+                <div class="glass-card flex flex-col overflow-hidden group reveal"
                     style="transition-delay: 100ms;">
-                    <div class="md:w-1/2 relative h-64 md:h-auto">
+                    <div class="w-full relative h-64">
                         <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?q=80&w=1000&auto=format&fit=crop"
                             class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-500"
                             alt="Analytics">
                     </div>
-                    <div class="md:w-1/2 p-8">
+                    <div class="p-8 flex flex-col h-full">
                         <h3 class="text-2xl font-bold mb-4">Algorithmic Content Plan</h3>
                         <p class="text-slate-500 mb-6 text-sm leading-relaxed">
                             Stop creating in the dark. We design your content pillars and posting schedule based on
@@ -158,26 +151,26 @@
                         </p>
                         <ul class="space-y-2 mb-8">
                             <li class="flex items-center text-sm"><i data-lucide="check"
-                                    class="text-secondary mr-2 w-4 h-4"></i> Content pillar design</li>
+                                     class="text-secondary mr-2 w-4 h-4"></i> Content pillar design</li>
                             <li class="flex items-center text-sm"><i data-lucide="check"
-                                    class="text-secondary mr-2 w-4 h-4"></i> Peak time scheduling</li>
+                                     class="text-secondary mr-2 w-4 h-4"></i> Peak time scheduling</li>
                             <li class="flex items-center text-sm"><i data-lucide="check"
-                                    class="text-secondary mr-2 w-4 h-4"></i> Viral hook templates</li>
+                                     class="text-secondary mr-2 w-4 h-4"></i> Viral hook templates</li>
                         </ul>
                         <a href="contact.html"
-                            class="text-secondary font-bold flex items-center hover:translate-x-2 transition-transform">Learn
+                            class="text-secondary font-bold flex items-center hover:translate-x-2 transition-transform mt-auto">Learn
                             more <i data-lucide="chevron-right" class="ml-1"></i></a>
                     </div>
                 </div>
                 <!-- Service 3 -->
-                <div class="glass-card flex flex-col md:flex-row overflow-hidden group reveal"
+                <div class="glass-card flex flex-col overflow-hidden group reveal"
                     style="transition-delay: 200ms;">
-                    <div class="md:w-1/2 relative h-64 md:h-auto">
+                    <div class="w-full relative h-64">
                         <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?q=80&w=1000&auto=format&fit=crop"
                             class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-500"
                             alt="Consulting">
                     </div>
-                    <div class="md:w-1/2 p-8">
+                    <div class="p-8 flex flex-col h-full">
                         <h3 class="text-2xl font-bold mb-4">1-on-1 Growth Coaching</h3>
                         <p class="text-slate-500 mb-6 text-sm leading-relaxed">
                             For serious creators. Bi-weekly calls to analyze your metrics, adjust your strategy, and
@@ -185,26 +178,26 @@
                         </p>
                         <ul class="space-y-2 mb-8">
                             <li class="flex items-center text-sm"><i data-lucide="check"
-                                    class="text-accent mr-2 w-4 h-4"></i> Direct access to Elara</li>
+                                     class="text-accent mr-2 w-4 h-4"></i> Direct access to Elara</li>
                             <li class="flex items-center text-sm"><i data-lucide="check"
-                                    class="text-accent mr-2 w-4 h-4"></i> Account health check</li>
+                                     class="text-accent mr-2 w-4 h-4"></i> Account health check</li>
                             <li class="flex items-center text-sm"><i data-lucide="check"
-                                    class="text-accent mr-2 w-4 h-4"></i> Custom roadmap</li>
+                                     class="text-accent mr-2 w-4 h-4"></i> Custom roadmap</li>
                         </ul>
                         <a href="contact.html"
-                            class="text-accent font-bold flex items-center hover:translate-x-2 transition-transform">Learn
+                            class="text-accent font-bold flex items-center hover:translate-x-2 transition-transform mt-auto">Learn
                             more <i data-lucide="chevron-right" class="ml-1"></i></a>
                     </div>
                 </div>
                 <!-- Service 4 -->
-                <div class="glass-card flex flex-col md:flex-row overflow-hidden group reveal"
+                <div class="glass-card flex flex-col overflow-hidden group reveal"
                     style="transition-delay: 300ms;">
-                    <div class="md:w-1/2 relative h-64 md:h-auto">
+                    <div class="w-full relative h-64">
                         <img src="https://images.unsplash.com/photo-1542744173-8e7e53415bb0?q=80&w=1000&auto=format&fit=crop"
                             class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-500"
                             alt="Brand">
                     </div>
-                    <div class="md:w-1/2 p-8">
+                    <div class="p-8 flex flex-col h-full">
                         <h3 class="text-2xl font-bold mb-4">Full Channel Management</h3>
                         <p class="text-slate-500 mb-6 text-sm leading-relaxed">
                             Total peace of mind. We handle the strategy, SEO, and optimization while you focus entirely
@@ -212,14 +205,66 @@
                         </p>
                         <ul class="space-y-2 mb-8">
                             <li class="flex items-center text-sm"><i data-lucide="check"
-                                    class="text-emerald-500 mr-2 w-4 h-4"></i> Daily optimization</li>
+                                     class="text-emerald-500 mr-2 w-4 h-4"></i> Daily optimization</li>
                             <li class="flex items-center text-sm"><i data-lucide="check"
-                                    class="text-emerald-500 mr-2 w-4 h-4"></i> Engagement automation</li>
+                                     class="text-emerald-500 mr-2 w-4 h-4"></i> Engagement automation</li>
                             <li class="flex items-center text-sm"><i data-lucide="check"
-                                    class="text-emerald-500 mr-2 w-4 h-4"></i> Monthly ROI report</li>
+                                     class="text-emerald-500 mr-2 w-4 h-4"></i> Monthly ROI report</li>
                         </ul>
                         <a href="contact.html"
-                            class="text-emerald-500 font-bold flex items-center hover:translate-x-2 transition-transform">Learn
+                            class="text-emerald-500 font-bold flex items-center hover:translate-x-2 transition-transform mt-auto">Learn
+                            more <i data-lucide="chevron-right" class="ml-1"></i></a>
+                    </div>
+                </div>
+                <!-- Service 5 -->
+                <div class="glass-card flex flex-col overflow-hidden group reveal"
+                    style="transition-delay: 400ms;">
+                    <div class="w-full relative h-64">
+                        <img src="https://images.unsplash.com/photo-1432888498266-38ffec3eaf0a?q=80&w=1000&auto=format&fit=crop"
+                            class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-500"
+                            alt="SEO">
+                    </div>
+                    <div class="p-8 flex flex-col h-full">
+                        <h3 class="text-2xl font-bold mb-4">SEO & Discoverability</h3>
+                        <p class="text-slate-500 mb-6 text-sm leading-relaxed">
+                            Rank your profile and posts in search. We optimize captions, bios, and alt-text for maximum keyword relevance.
+                        </p>
+                        <ul class="space-y-2 mb-8">
+                            <li class="flex items-center text-sm"><i data-lucide="check"
+                                     class="text-orange-500 mr-2 w-4 h-4"></i> Profile optimization</li>
+                            <li class="flex items-center text-sm"><i data-lucide="check"
+                                     class="text-orange-500 mr-2 w-4 h-4"></i> Keyword research</li>
+                            <li class="flex items-center text-sm"><i data-lucide="check"
+                                     class="text-orange-500 mr-2 w-4 h-4"></i> Search intent analysis</li>
+                        </ul>
+                        <a href="contact.html"
+                            class="text-orange-500 font-bold flex items-center hover:translate-x-2 transition-transform mt-auto">Learn
+                            more <i data-lucide="chevron-right" class="ml-1"></i></a>
+                    </div>
+                </div>
+                <!-- Service 6 -->
+                <div class="glass-card flex flex-col overflow-hidden group reveal"
+                    style="transition-delay: 500ms;">
+                    <div class="w-full relative h-64">
+                        <img src="https://images.unsplash.com/photo-1553484771-047a44eee27b?q=80&w=1000&auto=format&fit=crop"
+                            class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-500"
+                            alt="Competitor">
+                    </div>
+                    <div class="p-8 flex flex-col h-full">
+                        <h3 class="text-2xl font-bold mb-4">Competitor Intelligence</h3>
+                        <p class="text-slate-500 mb-6 text-sm leading-relaxed">
+                            Ethical industrial espionage. We track what's working for your rivals and adapt their winning patterns for you.
+                        </p>
+                        <ul class="space-y-2 mb-8">
+                            <li class="flex items-center text-sm"><i data-lucide="check"
+                                     class="text-blue-500 mr-2 w-4 h-4"></i> Rival tag tracking</li>
+                            <li class="flex items-center text-sm"><i data-lucide="check"
+                                     class="text-blue-500 mr-2 w-4 h-4"></i> Format gap analysis</li>
+                            <li class="flex items-center text-sm"><i data-lucide="check"
+                                     class="text-blue-500 mr-2 w-4 h-4"></i> Weekly trend alerts</li>
+                        </ul>
+                        <a href="contact.html"
+                            class="text-blue-500 font-bold flex items-center hover:translate-x-2 transition-transform mt-auto">Learn
                             more <i data-lucide="chevron-right" class="ml-1"></i></a>
                     </div>
                 </div>
@@ -278,7 +323,7 @@
     </section>
 
     <!-- Pricing / Consultation Packages Section -->
-    <section class="py-24 bg-slate-50 dark:bg-slate-950">
+    <section class="py-24 bg-slate-50 dark:bg-slate-950 border-y border-slate-200 dark:border-slate-800">
         <div class="container mx-auto px-6">
             <div class="text-center mb-16 reveal">
                 <h2 class="text-4xl font-bold font-display mb-4">Investment Plans</h2>
@@ -286,7 +331,7 @@
             </div>
             <div class="grid md:grid-cols-3 gap-8">
                 <!-- Plan 1 -->
-                <div class="glass-card p-10 flex flex-col reveal">
+                <div class="glass-card p-10 flex flex-col reveal border-2 border-slate-300/60 dark:border-slate-800">
                     <h3 class="text-xl font-bold mb-2">Starter Audit</h3>
                     <div class="flex items-baseline mb-6">
                         <span class="text-4xl font-black">$499</span>
@@ -309,7 +354,7 @@
                         Started</a>
                 </div>
                 <!-- Plan 2 -->
-                <div class="glass-card p-10 flex flex-col border-primary/50 relative reveal"
+                <div class="glass-card p-10 flex flex-col border-2 border-primary/50 relative reveal"
                     style="transition-delay: 100ms;">
                     <div
                         class="absolute -top-4 left-1/2 -translate-x-1/2 bg-primary text-white px-4 py-1 rounded-full text-xs font-bold uppercase tracking-widest">
@@ -336,7 +381,7 @@
                         Now</a>
                 </div>
                 <!-- Plan 3 -->
-                <div class="glass-card p-10 flex flex-col reveal" style="transition-delay: 200ms;">
+                <div class="glass-card p-10 flex flex-col reveal border-2 border-secondary/40 dark:border-secondary/40" style="transition-delay: 200ms;">
                     <h3 class="text-xl font-bold mb-2">Agency Elite</h3>
                     <div class="flex items-baseline mb-6">
                         <span class="text-4xl font-black">$3,999</span>
@@ -355,10 +400,12 @@
                                 class="text-primary mr-3 w-4 h-4"></i> ROI Guarantee</li>
                     </ul>
                     <a href="contact.html"
-                        class="w-full py-4 glass border-slate-200 dark:border-slate-800 rounded-2xl font-bold hover:bg-slate-900 dark:hover:bg-white dark:hover:text-slate-900 transition-all text-center">Contact
+                        class="w-full py-4 glass border-slate-200 dark:border-slate-800 rounded-2xl font-bold hover:bg-slate-900 hover:text-white dark:hover:bg-white dark:hover:text-slate-900 transition-all text-center">Contact
                         Sales</a>
                 </div>
             </div>
+        </div>
+    </section>
         </div>
     </section>
 
@@ -377,11 +424,16 @@
                         Empowering creators with data-driven social media growth strategies. Scale your influence
                         scientifically.
                     </p>
-                    <div class="flex space-x-4 mt-6">
-                        <a href="#" class="hover:text-primary transition-colors"><i data-lucide="instagram"></i></a>
-                        <a href="#" class="hover:text-primary transition-colors"><i data-lucide="twitter"></i></a>
-                        <a href="#" class="hover:text-primary transition-colors"><i data-lucide="linkedin"></i></a>
-                        <a href="#" class="hover:text-primary transition-colors"><i data-lucide="youtube"></i></a>
+                    <div class="flex space-x-3 mt-6">
+                        <a href="#" class="w-10 h-10 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 flex items-center justify-center text-slate-600 dark:text-slate-400 hover:text-primary hover:border-primary hover:shadow-lg hover:shadow-primary/10 transition-all duration-300">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-5 h-5"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+                        </a>
+                        <a href="#" class="w-10 h-10 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 flex items-center justify-center text-slate-600 dark:text-slate-400 hover:text-primary hover:border-primary hover:shadow-lg hover:shadow-primary/10 transition-all duration-300">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-5 h-5"><path d="M4 4l11.733 16h4.267l-11.733 -16z"></path><path d="M4 20l6.768 -6.768m2.46 -2.46l6.772 -6.772"></path></svg>
+                        </a>
+                        <a href="#" class="w-10 h-10 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 flex items-center justify-center text-slate-600 dark:text-slate-400 hover:text-primary hover:border-primary hover:shadow-lg hover:shadow-primary/10 transition-all duration-300">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-5 h-5"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"></path><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"></polygon></svg>
+                        </a>
                     </div>
                 </div>
                 <div>
@@ -416,7 +468,7 @@
             </div>
             <div
                 class="pt-8 border-t border-slate-800 flex flex-col md:flex-row justify-between items-center space-y-4 md:space-y-0">
-                <p class="text-xs">&copy; 2024 ViralGrow Growth Consulting. All rights reserved.</p>
+                <p class="text-xs">&copy; 2026 ViralGrow Growth Consulting. All rights reserved.</p>
                 <div class="flex space-x-6 text-xs">
                     <a href="#" class="hover:text-white">Privacy Policy</a>
                     <a href="#" class="hover:text-white">Terms of Service</a>
