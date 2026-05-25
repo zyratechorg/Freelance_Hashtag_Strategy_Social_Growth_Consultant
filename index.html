@@ -35,7 +35,7 @@
     <header class="fixed top-0 left-0 w-full z-50 glass">
         <nav class="container mx-auto px-6 py-4 flex items-center justify-between">
             <a href="index.html" class="flex items-center space-x-2">
-                <div class="w-10 h-10 bg-gradient-to-br from-primary to-secondary rounded-xl flex items-center justify-center text-white">
+                <div class="w-10 h-10 bg-gradient-to-br from-primary to-secondary rounded-xl flex items-center justify-center text-white shrink-0">
                     <i data-lucide="trending-up"></i>
                 </div>
                 <span class="text-2xl font-bold font-display gradient-text">ViralGrow</span>
@@ -105,37 +105,37 @@
         <div class="container mx-auto px-6 relative z-10">
             <div class="grid lg:grid-cols-2 gap-12 items-center">
                 <!-- Left Column: Copy & CTAs -->
-                <div class="reveal">
+                <div class="reveal flex flex-col items-center text-center">
                     <span class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-teal-500/10 text-teal-600 dark:text-teal-400 text-sm font-semibold mb-8 border border-teal-500/20">
                         <span class="w-2 h-2 rounded-full bg-teal-500 animate-pulse inline-block"></span>
                         Live Trend Tracking Active
                     </span>
-                    <h1 class="text-5xl lg:text-6xl xl:text-7xl font-extrabold font-display leading-[1.1] mb-6">
+                    <h1 class="text-5xl lg:text-6xl xl:text-7xl font-extrabold font-display leading-[1.1] mb-6 text-center">
                         Boost Your <span class="gradient-text">Online Presence</span> with Smart Hashtag Strategy
                     </h1>
-                    <p class="text-lg text-slate-600 dark:text-slate-300 mb-10 max-w-xl leading-relaxed">
+                    <p class="text-lg text-slate-600 dark:text-slate-300 mb-10 max-w-xl leading-relaxed text-center mx-auto">
                         Grow faster with the right social reach. Stop guessing — leverage real analytics to skyrocket your engagement and authority on Instagram, TikTok, and YouTube.
                     </p>
 
                     <!-- CTAs -->
-                    <div class="flex flex-col sm:flex-row gap-4 mb-12">
-                        <a href="contact.html" class="px-8 py-4 bg-primary text-white rounded-xl font-bold hover:bg-teal-600 transition-all shadow-lg shadow-teal-500/25 text-center text-base flex items-center justify-center gap-2 group">
+                    <div class="flex flex-col sm:flex-row justify-center gap-4 mb-12 w-full">
+                        <a href="contact.html" class="w-full sm:w-auto px-8 py-4 bg-primary text-white rounded-xl font-bold hover:bg-teal-600 transition-all shadow-lg shadow-teal-500/25 text-center text-base flex items-center justify-center gap-2 group">
                             Start Growing Now
                             <i data-lucide="arrow-right" class="w-4 h-4 group-hover:translate-x-1 transition-transform"></i>
                         </a>
-                        <a href="case-studies.html" class="px-8 py-4 glass text-slate-800 dark:text-white rounded-xl font-bold hover:bg-white/20 transition-all border border-teal-200/30 dark:border-teal-700/30 text-center flex items-center justify-center gap-2 text-base">
+                        <a href="case-studies.html" class="w-full sm:w-auto px-8 py-4 glass text-slate-800 dark:text-white rounded-xl font-bold hover:bg-white/20 transition-all border border-teal-200/30 dark:border-teal-700/30 text-center flex items-center justify-center gap-2 text-base">
                             <i data-lucide="play-circle" class="w-4 h-4"></i> View Case Studies
                         </a>
                     </div>
 
                     <!-- Social Proof -->
-                    <div class="flex items-center gap-4">
+                    <div class="flex items-center gap-4 justify-center">
                         <div class="flex -space-x-3">
                             <img src="https://i.pravatar.cc/150?u=1" class="w-10 h-10 rounded-full border-2 border-white dark:border-slate-900 shadow-lg" alt="user">
                             <img src="https://i.pravatar.cc/150?u=2" class="w-10 h-10 rounded-full border-2 border-white dark:border-slate-900 shadow-lg" alt="user">
                             <img src="https://i.pravatar.cc/150?u=3" class="w-10 h-10 rounded-full border-2 border-white dark:border-slate-900 shadow-lg" alt="user">
                         </div>
-                        <div>
+                        <div class="text-left">
                             <p class="text-sm font-semibold text-slate-700 dark:text-slate-200">Trusted by <span class="text-primary">500+</span> creators worldwide</p>
                             <div class="flex items-center gap-1 mt-0.5">
                                 <span class="text-amber-400 text-xs">★★★★★</span>
@@ -387,47 +387,52 @@
     <section class="py-20 bg-slate-100/50 dark:bg-slate-900/50">
         <div class="container mx-auto px-6 text-center reveal">
             <h2 class="text-4xl font-bold font-display mb-16">How the Strategy Works</h2>
-            <div class="grid grid-cols-1 md:grid-cols-3 lg:grid-cols-5 gap-8">
-                
-                <!-- Step 1 -->
-                <div class="relative z-10">
-                    <div class="w-16 h-16 bg-white dark:bg-slate-900 rounded-2xl border-4 border-primary flex items-center justify-center mx-auto mb-6 shadow-xl">
-                        <span class="text-2xl font-bold text-primary">01</span>
+            <div class="relative">
+                <!-- Process Connection Line (Desktop) -->
+                <div class="hidden lg:block absolute top-8 left-[10%] right-[10%] border-t-2 border-dashed border-primary/30 z-0"></div>
+
+                <div class="grid grid-cols-1 md:grid-cols-3 lg:grid-cols-5 gap-8 relative z-10">
+                    
+                    <!-- Step 1 -->
+                    <div class="relative z-10">
+                        <div class="w-16 h-16 bg-white dark:bg-slate-900 rounded-2xl border-4 border-primary flex items-center justify-center mx-auto mb-6 shadow-xl">
+                            <span class="text-2xl font-bold text-primary">01</span>
+                        </div>
+                        <h3 class="text-xl font-bold mb-2">Research</h3>
+                        <p class="text-sm text-slate-600 dark:text-slate-400">Scraping niche keywords and high-performing tags to locate target audience hubs.</p>
                     </div>
-                    <h3 class="text-xl font-bold mb-2">Research</h3>
-                    <p class="text-sm text-slate-600 dark:text-slate-400">Scraping niche keywords and high-performing tags to locate target audience hubs.</p>
-                </div>
-                <!-- Step 2 -->
-                <div class="relative z-10">
-                    <div class="w-16 h-16 bg-white dark:bg-slate-900 rounded-2xl border-4 border-primary flex items-center justify-center mx-auto mb-6 shadow-xl">
-                        <span class="text-2xl font-bold text-primary">02</span>
+                    <!-- Step 2 -->
+                    <div class="relative z-10">
+                        <div class="w-16 h-16 bg-white dark:bg-slate-900 rounded-2xl border-4 border-primary flex items-center justify-center mx-auto mb-6 shadow-xl">
+                            <span class="text-2xl font-bold text-primary">02</span>
+                        </div>
+                        <h3 class="text-xl font-bold mb-2">Analysis</h3>
+                        <p class="text-sm text-slate-600 dark:text-slate-400">Auditing competitor profiles and social platform algorithm trends for reach opportunities.</p>
                     </div>
-                    <h3 class="text-xl font-bold mb-2">Analysis</h3>
-                    <p class="text-sm text-slate-600 dark:text-slate-400">Auditing competitor profiles and social platform algorithm trends for reach opportunities.</p>
-                </div>
-                <!-- Step 3 -->
-                <div class="relative z-10">
-                    <div class="w-16 h-16 bg-white dark:bg-slate-900 rounded-2xl border-4 border-primary flex items-center justify-center mx-auto mb-6 shadow-xl">
-                        <span class="text-2xl font-bold text-primary">03</span>
+                    <!-- Step 3 -->
+                    <div class="relative z-10">
+                        <div class="w-16 h-16 bg-white dark:bg-slate-900 rounded-2xl border-4 border-primary flex items-center justify-center mx-auto mb-6 shadow-xl">
+                            <span class="text-2xl font-bold text-primary">03</span>
+                        </div>
+                        <h3 class="text-xl font-bold mb-2">Hashtag Mix</h3>
+                        <p class="text-sm text-slate-600 dark:text-slate-400">Formulating custom, balanced sets of low, medium, and high competition tag clusters.</p>
                     </div>
-                    <h3 class="text-xl font-bold mb-2">Hashtag Mix</h3>
-                    <p class="text-sm text-slate-600 dark:text-slate-400">Formulating custom, balanced sets of low, medium, and high competition tag clusters.</p>
-                </div>
-                <!-- Step 4 -->
-                <div class="relative z-10">
-                    <div class="w-16 h-16 bg-white dark:bg-slate-900 rounded-2xl border-4 border-primary flex items-center justify-center mx-auto mb-6 shadow-xl">
-                        <span class="text-2xl font-bold text-primary">04</span>
+                    <!-- Step 4 -->
+                    <div class="relative z-10">
+                        <div class="w-16 h-16 bg-white dark:bg-slate-900 rounded-2xl border-4 border-primary flex items-center justify-center mx-auto mb-6 shadow-xl">
+                            <span class="text-2xl font-bold text-primary">04</span>
+                        </div>
+                        <h3 class="text-xl font-bold mb-2">Testing</h3>
+                        <p class="text-sm text-slate-600 dark:text-slate-400">Running iterative A/B mix experiments on live content to validate engagement metrics.</p>
                     </div>
-                    <h3 class="text-xl font-bold mb-2">Testing</h3>
-                    <p class="text-sm text-slate-600 dark:text-slate-400">Running iterative A/B mix experiments on live content to validate engagement metrics.</p>
-                </div>
-                <!-- Step 5 -->
-                <div class="relative z-10">
-                    <div class="w-16 h-16 bg-white dark:bg-slate-900 rounded-2xl border-4 border-primary flex items-center justify-center mx-auto mb-6 shadow-xl">
-                        <span class="text-2xl font-bold text-primary">05</span>
+                    <!-- Step 5 -->
+                    <div class="relative z-10">
+                        <div class="w-16 h-16 bg-white dark:bg-slate-900 rounded-2xl border-4 border-primary flex items-center justify-center mx-auto mb-6 shadow-xl">
+                            <span class="text-2xl font-bold text-primary">05</span>
+                        </div>
+                        <h3 class="text-xl font-bold mb-2">Growth Tracking</h3>
+                        <p class="text-sm text-slate-600 dark:text-slate-400">Monitoring performance metrics weekly and refining strategies for consistent reach.</p>
                     </div>
-                    <h3 class="text-xl font-bold mb-2">Growth Tracking</h3>
-                    <p class="text-sm text-slate-600 dark:text-slate-400">Monitoring performance metrics weekly and refining strategies for consistent reach.</p>
                 </div>
             </div>
         </div>
@@ -863,10 +868,10 @@
 
     <footer class="bg-slate-50 dark:bg-slate-950 text-slate-600 dark:text-slate-400 py-20 border-t border-slate-200 dark:border-slate-800 transition-colors">
         <div class="container mx-auto px-6">
-            <div class="grid md:grid-cols-4 gap-12 mb-16">
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-12 mb-16">
                 <div class="col-span-1 md:col-span-1">
                     <a href="index.html" class="flex items-center space-x-2 mb-6">
-                        <div class="w-10 h-10 bg-gradient-to-br from-primary to-secondary rounded-xl flex items-center justify-center text-white">
+                        <div class="w-10 h-10 bg-gradient-to-br from-primary to-secondary rounded-xl flex items-center justify-center text-white shrink-0">
                             <i data-lucide="trending-up"></i>
                         </div>
                         <span class="text-2xl font-bold font-display gradient-text">ViralGrow</span>
