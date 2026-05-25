@@ -1,19 +1,19 @@
 @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap');
 
 :root {
-    --primary: #8B5CF6;
-    --primary-soft: rgba(139, 92, 246, 0.1);
-    --secondary: #D946EF;
-    --accent: #3B82F6;
-    --bg-light: #f8fafc;
-    --bg-dark: #0f172a;
-    --glass-bg: rgba(255, 255, 255, 0.7);
-    --glass-border: rgba(255, 255, 255, 0.3);
+    --primary: #0D9488;
+    --primary-soft: rgba(13, 148, 136, 0.1);
+    --secondary: #0EA5E9;
+    --accent: #6366F1;
+    --bg-light: #f4fbf7;
+    --bg-dark: #080c14;
+    --glass-bg: rgba(255, 255, 255, 0.65);
+    --glass-border: rgba(13, 148, 136, 0.15);
 }
 
 .dark {
-    --glass-bg: rgba(15, 23, 42, 0.7);
-    --glass-border: rgba(255, 255, 255, 0.1);
+    --glass-bg: rgba(8, 12, 20, 0.7);
+    --glass-border: rgba(255, 255, 255, 0.08);
 }
 
 html, body {
@@ -29,7 +29,21 @@ body {
 
 h1, h2, h3, h4, h5, h6 {
     font-family: 'Outfit', sans-serif;
+    font-weight: 500 !important;
 }
+
+p, li, .paragraph, [class*="paragraph"] {
+    font-weight: 400 !important;
+}
+
+h1 *, h2 *, h3 *, h4 *, h5 *, h6 *,
+p strong, p b, p .font-bold, p .font-semibold, p .font-medium, p.font-bold, p.font-semibold, p.font-medium,
+li strong, li b, li .font-bold, li .font-semibold, li .font-medium, li.font-bold, li.font-semibold, li.font-medium,
+.paragraph strong, .paragraph b, .paragraph .font-bold, .paragraph .font-semibold,
+.paragraph.font-bold, .paragraph.font-semibold {
+    font-weight: 500 !important;
+}
+
 
 /* Glassmorphism */
 .glass {
@@ -50,11 +64,11 @@ h1, h2, h3, h4, h5, h6 {
 
 /* Custom Gradients */
 .gradient-text {
-    @apply bg-clip-text text-transparent bg-gradient-to-r from-violet-500 via-fuchsia-500 to-blue-500;
+    @apply bg-clip-text text-transparent bg-gradient-to-r from-teal-500 via-sky-500 to-indigo-500;
 }
 
 .gradient-bg {
-    @apply bg-gradient-to-br from-violet-500/10 via-fuchsia-500/10 to-blue-500/10;
+    @apply bg-gradient-to-br from-teal-500/10 via-sky-500/10 to-indigo-500/10;
 }
 
 /* Animations */
@@ -81,12 +95,12 @@ h1, h2, h3, h4, h5, h6 {
 
 /* Navbar utilities */
 .nav-link {
-    @apply relative px-3 py-2 text-sm font-medium transition-colors text-slate-600 dark:text-slate-400 hover:text-violet-500 dark:hover:text-white;
+    @apply relative px-3 py-2 text-sm font-medium transition-colors text-slate-600 dark:text-slate-400 hover:text-teal-600 dark:hover:text-teal-400;
 }
 
 .nav-link::after {
     content: '';
-    @apply absolute bottom-0 left-0 w-0 h-0.5 bg-violet-500 transition-all duration-300;
+    @apply absolute bottom-0 left-0 w-0 h-0.5 bg-teal-500 transition-all duration-300;
 }
 
 .nav-link:hover::after {
@@ -108,7 +122,7 @@ h1, h2, h3, h4, h5, h6 {
 }
 
 ::-webkit-scrollbar-thumb {
-    @apply bg-violet-400/50 rounded-full hover:bg-violet-500/50 transition-colors;
+    @apply bg-teal-500/30 rounded-full hover:bg-teal-500/50 transition-colors;
 }
 
 /* Accordion */

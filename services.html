@@ -12,10 +12,10 @@
             theme: {
                 extend: {
                     colors: {
-                        primary: '#8B5CF6',
-                        secondary: '#D946EF',
-                        accent: '#3B82F6',
-                        dark: '#0f172a',
+                        primary: '#0D9488',
+                        secondary: '#0EA5E9',
+                        accent: '#6366F1',
+                        dark: '#080C14',
                     },
                     fontFamily: {
                         sans: ['Inter', 'sans-serif'],
@@ -89,181 +89,100 @@
     </header>
 
     <!-- Hero Section -->
-    <section class="relative pt-48 pb-32 flex items-center justify-center overflow-hidden">
-        <div class="absolute inset-0 z-0">
-            <img src="hero_services.png" alt="Services Hero" class="w-full h-full object-cover opacity-50">
-            <div class="absolute inset-0 bg-slate-950/80 backdrop-blur-sm"></div>
-        </div>
+    <section class="relative pt-44 pb-24 flex items-center justify-center overflow-hidden bg-slate-950">
+        <!-- Ambient glows -->
+        <div class="absolute left-1/4 top-0 w-96 h-96 bg-teal-500/10 rounded-full blur-[120px]"></div>
+        <div class="absolute right-1/4 bottom-0 w-80 h-80 bg-sky-500/10 rounded-full blur-[100px]"></div>
+
         <div class="container mx-auto px-6 text-center relative z-10 reveal">
-            <h1 class="text-5xl lg:text-7xl font-bold font-display mb-6 text-white">Expert <span
-                    class="gradient-text">Growth Services</span></h1>
-            <p class="text-xl text-slate-300 max-w-2xl mx-auto">Scalable solutions for creators, brands, and agencies
-                looking to master social algorithms.</p>
+            <span class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-teal-500/10 text-teal-400 text-sm font-semibold mb-8 border border-teal-500/20">
+                <span class="w-2 h-2 rounded-full bg-teal-500 animate-pulse inline-block"></span>
+                What I Do For You
+            </span>
+            <h1 class="text-5xl lg:text-7xl font-bold font-display mb-6 text-white">Grow Faster with the <span class="gradient-text">Right Social Reach</span></h1>
+            <p class="text-lg text-slate-300 max-w-2xl mx-auto leading-relaxed">I provide smart hashtag strategy and actionable blueprints to boost your online presence and scale your brand across every platform.</p>
         </div>
     </section>
 
     <!-- Service Categories Section -->
     <section class="py-24">
         <div class="container mx-auto px-6">
-            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
-                <!-- Service 1 -->
-                <div class="glass-card flex flex-col overflow-hidden group reveal">
-                    <div class="w-full relative h-64">
-                        <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?q=80&w=1000&auto=format&fit=crop"
-                            class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-500"
-                            alt="Strategy">
+            <div class="text-center mb-16 reveal">
+                <h2 class="text-4xl font-bold font-display mb-4">Core Growth Services</h2>
+                <p class="text-slate-500 max-w-xl mx-auto">Tailored strategies designed to beat the algorithms and drive real, measurable business outcomes.</p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- Service 1: Hashtag Research -->
+                <div class="group relative flex flex-col p-6 rounded-2xl bg-white dark:bg-slate-900 border border-teal-200/30 dark:border-teal-700/20 hover:border-teal-500/50 hover:shadow-xl hover:shadow-teal-500/10 transition-all duration-300 reveal cursor-pointer">
+                    <div class="w-12 h-12 bg-teal-500/10 rounded-xl flex items-center justify-center mb-5 group-hover:bg-teal-500/20 transition-colors">
+                        <i data-lucide="hash" class="w-6 h-6 text-teal-500"></i>
                     </div>
-                    <div class="p-8 flex flex-col h-full">
-                        <h3 class="text-2xl font-bold mb-4">Hashtag Audit & Strategy</h3>
-                        <p class="text-slate-500 mb-6 text-sm leading-relaxed">
-                            A complete teardown of your current performance. We identify "dead" tags and build custom
-                            clusters that actually drive reach.
-                        </p>
-                        <ul class="space-y-2 mb-8">
-                            <li class="flex items-center text-sm"><i data-lucide="check"
-                                     class="text-primary mr-2 w-4 h-4"></i> Niche specific sets</li>
-                            <li class="flex items-center text-sm"><i data-lucide="check"
-                                     class="text-primary mr-2 w-4 h-4"></i> Performance tracking</li>
-                            <li class="flex items-center text-sm"><i data-lucide="check"
-                                     class="text-primary mr-2 w-4 h-4"></i> Competition analysis</li>
-                        </ul>
-                        <a href="contact.html"
-                            class="text-primary font-bold flex items-center hover:translate-x-2 transition-transform mt-auto">Learn
-                            more <i data-lucide="chevron-right" class="ml-1"></i></a>
-                    </div>
+                    <h3 class="text-lg font-bold mb-3">Hashtag Research</h3>
+                    <p class="text-slate-500 mb-5 text-sm leading-relaxed flex-1">
+                        Deep-dive analysis of high-intent tags, custom niche clusters, and competitor tagging patterns to bypass reach limits.
+                    </p>
+                    <ul class="space-y-2 mb-5">
+                        <li class="flex items-center text-xs text-slate-600 dark:text-slate-400"><i data-lucide="check" class="text-teal-500 mr-2 w-3.5 h-3.5 shrink-0"></i> High-Intent Tag Pools</li>
+                        <li class="flex items-center text-xs text-slate-600 dark:text-slate-400"><i data-lucide="check" class="text-teal-500 mr-2 w-3.5 h-3.5 shrink-0"></i> Niche Competition Segments</li>
+                        <li class="flex items-center text-xs text-slate-600 dark:text-slate-400"><i data-lucide="check" class="text-teal-500 mr-2 w-3.5 h-3.5 shrink-0"></i> Competitor Keyword Mining</li>
+                    </ul>
+                    <a href="contact.html" class="text-teal-500 font-bold text-xs flex items-center group-hover:translate-x-1 transition-transform mt-auto">Learn more <i data-lucide="chevron-right" class="ml-1 w-3.5 h-3.5"></i></a>
+                    <!-- Glow on hover -->
+                    <div class="absolute inset-0 rounded-2xl bg-gradient-to-br from-teal-500/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity pointer-events-none"></div>
                 </div>
-                <!-- Service 2 -->
-                <div class="glass-card flex flex-col overflow-hidden group reveal"
-                    style="transition-delay: 100ms;">
-                    <div class="w-full relative h-64">
-                        <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?q=80&w=1000&auto=format&fit=crop"
-                            class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-500"
-                            alt="Analytics">
+
+                <!-- Service 2: Content Strategy -->
+                <div class="group relative flex flex-col p-6 rounded-2xl bg-white dark:bg-slate-900 border border-sky-200/30 dark:border-sky-700/20 hover:border-sky-500/50 hover:shadow-xl hover:shadow-sky-500/10 transition-all duration-300 reveal cursor-pointer" style="transition-delay: 100ms;">
+                    <div class="w-12 h-12 bg-sky-500/10 rounded-xl flex items-center justify-center mb-5 group-hover:bg-sky-500/20 transition-colors">
+                        <i data-lucide="layout" class="w-6 h-6 text-sky-500"></i>
                     </div>
-                    <div class="p-8 flex flex-col h-full">
-                        <h3 class="text-2xl font-bold mb-4">Algorithmic Content Plan</h3>
-                        <p class="text-slate-500 mb-6 text-sm leading-relaxed">
-                            Stop creating in the dark. We design your content pillars and posting schedule based on
-                            real-time platform data.
-                        </p>
-                        <ul class="space-y-2 mb-8">
-                            <li class="flex items-center text-sm"><i data-lucide="check"
-                                     class="text-secondary mr-2 w-4 h-4"></i> Content pillar design</li>
-                            <li class="flex items-center text-sm"><i data-lucide="check"
-                                     class="text-secondary mr-2 w-4 h-4"></i> Peak time scheduling</li>
-                            <li class="flex items-center text-sm"><i data-lucide="check"
-                                     class="text-secondary mr-2 w-4 h-4"></i> Viral hook templates</li>
-                        </ul>
-                        <a href="contact.html"
-                            class="text-secondary font-bold flex items-center hover:translate-x-2 transition-transform mt-auto">Learn
-                            more <i data-lucide="chevron-right" class="ml-1"></i></a>
-                    </div>
+                    <h3 class="text-lg font-bold mb-3">Content Strategy</h3>
+                    <p class="text-slate-500 mb-5 text-sm leading-relaxed flex-1">
+                        Custom content blueprints outlining clear pillars, algorithmic hooks, and peak scheduling to boost engagement.
+                    </p>
+                    <ul class="space-y-2 mb-5">
+                        <li class="flex items-center text-xs text-slate-600 dark:text-slate-400"><i data-lucide="check" class="text-sky-500 mr-2 w-3.5 h-3.5 shrink-0"></i> Content Pillar Mapping</li>
+                        <li class="flex items-center text-xs text-slate-600 dark:text-slate-400"><i data-lucide="check" class="text-sky-500 mr-2 w-3.5 h-3.5 shrink-0"></i> Viral Hook Blueprints</li>
+                        <li class="flex items-center text-xs text-slate-600 dark:text-slate-400"><i data-lucide="check" class="text-sky-500 mr-2 w-3.5 h-3.5 shrink-0"></i> Peak Posting Calendars</li>
+                    </ul>
+                    <a href="contact.html" class="text-sky-500 font-bold text-xs flex items-center group-hover:translate-x-1 transition-transform mt-auto">Learn more <i data-lucide="chevron-right" class="ml-1 w-3.5 h-3.5"></i></a>
+                    <div class="absolute inset-0 rounded-2xl bg-gradient-to-br from-sky-500/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity pointer-events-none"></div>
                 </div>
-                <!-- Service 3 -->
-                <div class="glass-card flex flex-col overflow-hidden group reveal"
-                    style="transition-delay: 200ms;">
-                    <div class="w-full relative h-64">
-                        <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?q=80&w=1000&auto=format&fit=crop"
-                            class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-500"
-                            alt="Consulting">
+
+                <!-- Service 3: Audience Growth -->
+                <div class="group relative flex flex-col p-6 rounded-2xl bg-white dark:bg-slate-900 border border-indigo-200/30 dark:border-indigo-700/20 hover:border-indigo-500/50 hover:shadow-xl hover:shadow-indigo-500/10 transition-all duration-300 reveal cursor-pointer" style="transition-delay: 200ms;">
+                    <div class="w-12 h-12 bg-indigo-500/10 rounded-xl flex items-center justify-center mb-5 group-hover:bg-indigo-500/20 transition-colors">
+                        <i data-lucide="users" class="w-6 h-6 text-indigo-500"></i>
                     </div>
-                    <div class="p-8 flex flex-col h-full">
-                        <h3 class="text-2xl font-bold mb-4">1-on-1 Growth Coaching</h3>
-                        <p class="text-slate-500 mb-6 text-sm leading-relaxed">
-                            For serious creators. Bi-weekly calls to analyze your metrics, adjust your strategy, and
-                            keep you ahead of algorithm updates.
-                        </p>
-                        <ul class="space-y-2 mb-8">
-                            <li class="flex items-center text-sm"><i data-lucide="check"
-                                     class="text-accent mr-2 w-4 h-4"></i> Direct access to Elara</li>
-                            <li class="flex items-center text-sm"><i data-lucide="check"
-                                     class="text-accent mr-2 w-4 h-4"></i> Account health check</li>
-                            <li class="flex items-center text-sm"><i data-lucide="check"
-                                     class="text-accent mr-2 w-4 h-4"></i> Custom roadmap</li>
-                        </ul>
-                        <a href="contact.html"
-                            class="text-accent font-bold flex items-center hover:translate-x-2 transition-transform mt-auto">Learn
-                            more <i data-lucide="chevron-right" class="ml-1"></i></a>
-                    </div>
+                    <h3 class="text-lg font-bold mb-3">Audience Growth</h3>
+                    <p class="text-slate-500 mb-5 text-sm leading-relaxed flex-1">
+                        Organic engagement tactics and profile optimization to convert passing viewers into loyal, long-term advocates.
+                    </p>
+                    <ul class="space-y-2 mb-5">
+                        <li class="flex items-center text-xs text-slate-600 dark:text-slate-400"><i data-lucide="check" class="text-indigo-500 mr-2 w-3.5 h-3.5 shrink-0"></i> Organic Growth Loops</li>
+                        <li class="flex items-center text-xs text-slate-600 dark:text-slate-400"><i data-lucide="check" class="text-indigo-500 mr-2 w-3.5 h-3.5 shrink-0"></i> Community Engagement</li>
+                        <li class="flex items-center text-xs text-slate-600 dark:text-slate-400"><i data-lucide="check" class="text-indigo-500 mr-2 w-3.5 h-3.5 shrink-0"></i> Conversion Engineering</li>
+                    </ul>
+                    <a href="contact.html" class="text-indigo-500 font-bold text-xs flex items-center group-hover:translate-x-1 transition-transform mt-auto">Learn more <i data-lucide="chevron-right" class="ml-1 w-3.5 h-3.5"></i></a>
+                    <div class="absolute inset-0 rounded-2xl bg-gradient-to-br from-indigo-500/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity pointer-events-none"></div>
                 </div>
-                <!-- Service 4 -->
-                <div class="glass-card flex flex-col overflow-hidden group reveal"
-                    style="transition-delay: 300ms;">
-                    <div class="w-full relative h-64">
-                        <img src="https://images.unsplash.com/photo-1542744173-8e7e53415bb0?q=80&w=1000&auto=format&fit=crop"
-                            class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-500"
-                            alt="Brand">
+
+                <!-- Service 4: Platform Optimization -->
+                <div class="group relative flex flex-col p-6 rounded-2xl bg-white dark:bg-slate-900 border border-emerald-200/30 dark:border-emerald-700/20 hover:border-emerald-500/50 hover:shadow-xl hover:shadow-emerald-500/10 transition-all duration-300 reveal cursor-pointer" style="transition-delay: 300ms;">
+                    <div class="w-12 h-12 bg-emerald-500/10 rounded-xl flex items-center justify-center mb-5 group-hover:bg-emerald-500/20 transition-colors">
+                        <i data-lucide="settings-2" class="w-6 h-6 text-emerald-500"></i>
                     </div>
-                    <div class="p-8 flex flex-col h-full">
-                        <h3 class="text-2xl font-bold mb-4">Full Channel Management</h3>
-                        <p class="text-slate-500 mb-6 text-sm leading-relaxed">
-                            Total peace of mind. We handle the strategy, SEO, and optimization while you focus entirely
-                            on creating great content.
-                        </p>
-                        <ul class="space-y-2 mb-8">
-                            <li class="flex items-center text-sm"><i data-lucide="check"
-                                     class="text-emerald-500 mr-2 w-4 h-4"></i> Daily optimization</li>
-                            <li class="flex items-center text-sm"><i data-lucide="check"
-                                     class="text-emerald-500 mr-2 w-4 h-4"></i> Engagement automation</li>
-                            <li class="flex items-center text-sm"><i data-lucide="check"
-                                     class="text-emerald-500 mr-2 w-4 h-4"></i> Monthly ROI report</li>
-                        </ul>
-                        <a href="contact.html"
-                            class="text-emerald-500 font-bold flex items-center hover:translate-x-2 transition-transform mt-auto">Learn
-                            more <i data-lucide="chevron-right" class="ml-1"></i></a>
-                    </div>
-                </div>
-                <!-- Service 5 -->
-                <div class="glass-card flex flex-col overflow-hidden group reveal"
-                    style="transition-delay: 400ms;">
-                    <div class="w-full relative h-64">
-                        <img src="seo_discoverability_1778606019263.png"
-                            class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-500"
-                            alt="SEO and Discoverability Analysis">
-                    </div>
-                    <div class="p-8 flex flex-col h-full">
-                        <h3 class="text-2xl font-bold mb-4">SEO & Discoverability</h3>
-                        <p class="text-slate-500 mb-6 text-sm leading-relaxed">
-                            Rank your profile and posts in search. We optimize captions, bios, and alt-text for maximum keyword relevance.
-                        </p>
-                        <ul class="space-y-2 mb-8">
-                            <li class="flex items-center text-sm"><i data-lucide="check"
-                                     class="text-orange-500 mr-2 w-4 h-4"></i> Profile optimization</li>
-                            <li class="flex items-center text-sm"><i data-lucide="check"
-                                     class="text-orange-500 mr-2 w-4 h-4"></i> Keyword research</li>
-                            <li class="flex items-center text-sm"><i data-lucide="check"
-                                     class="text-orange-500 mr-2 w-4 h-4"></i> Search intent analysis</li>
-                        </ul>
-                        <a href="contact.html"
-                            class="text-orange-500 font-bold flex items-center hover:translate-x-2 transition-transform mt-auto">Learn
-                            more <i data-lucide="chevron-right" class="ml-1"></i></a>
-                    </div>
-                </div>
-                <!-- Service 6 -->
-                <div class="glass-card flex flex-col overflow-hidden group reveal"
-                    style="transition-delay: 500ms;">
-                    <div class="w-full relative h-64">
-                        <img src="competitor_intelligence_1778605968338.png"
-                            class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-500"
-                            alt="Competitor Intelligence Analysis">
-                    </div>
-                    <div class="p-8 flex flex-col h-full">
-                        <h3 class="text-2xl font-bold mb-4">Competitor Intelligence</h3>
-                        <p class="text-slate-500 mb-6 text-sm leading-relaxed">
-                            Ethical industrial espionage. We track what's working for your rivals and adapt their winning patterns for you.
-                        </p>
-                        <ul class="space-y-2 mb-8">
-                            <li class="flex items-center text-sm"><i data-lucide="check"
-                                     class="text-blue-500 mr-2 w-4 h-4"></i> Rival tag tracking</li>
-                            <li class="flex items-center text-sm"><i data-lucide="check"
-                                     class="text-blue-500 mr-2 w-4 h-4"></i> Format gap analysis</li>
-                            <li class="flex items-center text-sm"><i data-lucide="check"
-                                     class="text-blue-500 mr-2 w-4 h-4"></i> Weekly trend alerts</li>
-                        </ul>
-                        <a href="contact.html"
-                            class="text-blue-500 font-bold flex items-center hover:translate-x-2 transition-transform mt-auto">Learn
-                            more <i data-lucide="chevron-right" class="ml-1"></i></a>
-                    </div>
+                    <h3 class="text-lg font-bold mb-3">Platform Optimization</h3>
+                    <p class="text-slate-500 mb-5 text-sm leading-relaxed flex-1">
+                        Bio copywriting, landing link analysis, and search engine tagging to improve discoverability across every platform.
+                    </p>
+                    <ul class="space-y-2 mb-5">
+                        <li class="flex items-center text-xs text-slate-600 dark:text-slate-400"><i data-lucide="check" class="text-emerald-500 mr-2 w-3.5 h-3.5 shrink-0"></i> Search-Friendly Bios</li>
+                        <li class="flex items-center text-xs text-slate-600 dark:text-slate-400"><i data-lucide="check" class="text-emerald-500 mr-2 w-3.5 h-3.5 shrink-0"></i> Caption Keyword Tuning</li>
+                        <li class="flex items-center text-xs text-slate-600 dark:text-slate-400"><i data-lucide="check" class="text-emerald-500 mr-2 w-3.5 h-3.5 shrink-0"></i> Link-in-Bio Funnels</li>
+                    </ul>
+                    <a href="contact.html" class="text-emerald-500 font-bold text-xs flex items-center group-hover:translate-x-1 transition-transform mt-auto">Learn more <i data-lucide="chevron-right" class="ml-1 w-3.5 h-3.5"></i></a>
+                    <div class="absolute inset-0 rounded-2xl bg-gradient-to-br from-emerald-500/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity pointer-events-none"></div>
                 </div>
             </div>
         </div>
@@ -273,51 +192,113 @@
     <section class="py-24 bg-slate-950 text-white overflow-hidden">
         <div class="container mx-auto px-6">
             <div class="text-center mb-20 reveal">
-                <h2 class="text-4xl font-bold font-display mb-4">The Implementation Flow</h2>
-                <p class="text-slate-400">How we turn data into your growth engine.</p>
+                <h2 class="text-4xl font-bold font-display mb-4">How the Strategy Works</h2>
+                <p class="text-slate-400">My data-driven, step-by-step framework to maximize your reach.</p>
             </div>
             <div class="relative">
-                <div class="hidden lg:block absolute top-1/2 left-0 w-full h-[1px] bg-white/10 -translate-y-1/2"></div>
-                <div class="grid md:grid-cols-4 gap-12 relative z-10">
+                <!-- Connecting Line -->
+                <div class="hidden lg:block absolute top-10 left-[10%] right-[10%] h-0.5 bg-gradient-to-r from-primary via-secondary to-green-500 opacity-60 z-0"></div>
+                <div class="grid grid-cols-1 md:grid-cols-3 lg:grid-cols-5 gap-8 relative z-10">
                     <div class="text-center reveal">
-                        <div
-                            class="w-20 h-20 bg-primary/20 rounded-full flex items-center justify-center mx-auto mb-6 border border-primary/30">
+                        <div class="w-20 h-20 bg-primary/20 rounded-full flex items-center justify-center mx-auto mb-6 border border-primary/30 relative z-10">
                             <i data-lucide="search" class="text-primary w-10 h-10"></i>
                         </div>
-                        <h4 class="font-bold mb-2">1. Data Dive</h4>
-                        <p class="text-xs text-slate-500">We scrape your niche's top performing tags and content
-                            patterns.</p>
+                        <h4 class="font-bold mb-2">1. Research</h4>
+                        <p class="text-xs text-slate-400">Scraping niche keywords and high-performing tags to locate target audience hubs.</p>
                     </div>
                     <div class="text-center reveal" style="transition-delay: 100ms;">
-                        <div
-                            class="w-20 h-20 bg-secondary/20 rounded-full flex items-center justify-center mx-auto mb-6 border border-secondary/30">
-                            <i data-lucide="git-branch" class="text-secondary w-10 h-10"></i>
+                        <div class="w-20 h-20 bg-secondary/20 rounded-full flex items-center justify-center mx-auto mb-6 border border-secondary/30 relative z-10">
+                            <i data-lucide="bar-chart-2" class="text-secondary w-10 h-10"></i>
                         </div>
-                        <h4 class="font-bold mb-2">2. Clustering</h4>
-                        <p class="text-xs text-slate-500">Categorizing tags into specific tiers (Low, Med, High
-                            competition).</p>
+                        <h4 class="font-bold mb-2">2. Analysis</h4>
+                        <p class="text-xs text-slate-400">Auditing competitor profiles and platform algorithm trends to identify search gaps.</p>
                     </div>
                     <div class="text-center reveal" style="transition-delay: 200ms;">
-                        <div
-                            class="w-20 h-20 bg-accent/20 rounded-full flex items-center justify-center mx-auto mb-6 border border-accent/30">
-                            <i data-lucide="play" class="text-accent w-10 h-10"></i>
+                        <div class="w-20 h-20 bg-accent/20 rounded-full flex items-center justify-center mx-auto mb-6 border border-accent/30 relative z-10">
+                            <i data-lucide="git-branch" class="text-accent w-10 h-10"></i>
                         </div>
-                        <h4 class="font-bold mb-2">3. Deployment</h4>
-                        <p class="text-xs text-slate-500">Rolling out the new strategy across your upcoming content.</p>
+                        <h4 class="font-bold mb-2">3. Hashtag Mix</h4>
+                        <p class="text-xs text-slate-400">Formulating custom, balanced sets of broad, medium, and niche competition tag clusters.</p>
                     </div>
                     <div class="text-center reveal" style="transition-delay: 300ms;">
-                        <div
-                            class="w-20 h-20 bg-green-500/20 rounded-full flex items-center justify-center mx-auto mb-6 border border-green-500/30">
-                            <i data-lucide="refresh-ccw" class="text-green-500 w-10 h-10"></i>
+                        <div class="w-20 h-20 bg-amber-500/20 rounded-full flex items-center justify-center mx-auto mb-6 border border-amber-500/30 relative z-10">
+                            <i data-lucide="play" class="text-amber-500 w-10 h-10"></i>
                         </div>
-                        <h4 class="font-bold mb-2">4. Iteration</h4>
-                        <p class="text-xs text-slate-500">Weekly refinements based on actual reach and engagement data.
-                        </p>
+                        <h4 class="font-bold mb-2">4. Testing</h4>
+                        <p class="text-xs text-slate-400">Running A/B tag mix experiments on live content to validate engagement metrics.</p>
+                    </div>
+                    <div class="text-center reveal" style="transition-delay: 400ms;">
+                        <div class="w-20 h-20 bg-green-500/20 rounded-full flex items-center justify-center mx-auto mb-6 border border-green-500/30 relative z-10">
+                            <i data-lucide="trending-up" class="text-green-500 w-10 h-10"></i>
+                        </div>
+                        <h4 class="font-bold mb-2">5. Growth Tracking</h4>
+                        <p class="text-xs text-slate-400">Monitoring reach metrics weekly and refining hashtag sets for consistent performance.</p>
                     </div>
                 </div>
             </div>
         </div>
     </section>
+
+    <!-- Service Delivery Section -->
+    <section class="py-24 bg-slate-100/50 dark:bg-slate-900/50 border-t border-slate-200 dark:border-slate-800">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-20 reveal">
+                <h2 class="text-4xl font-bold font-display mb-4">How the Service is Delivered</h2>
+                <p class="text-slate-500 dark:text-slate-400 max-w-2xl mx-auto">A structured onboarding and partnership framework that guarantees clarity and results.</p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- Phase 1 -->
+                <div class="glass-card p-8 flex flex-col items-start relative overflow-hidden group hover:border-primary transition-all duration-300">
+                    <div class="absolute top-0 right-0 w-24 h-24 bg-primary/5 rounded-bl-[4rem] flex items-center justify-center text-primary/10 group-hover:text-primary/20 transition-all font-display text-4xl font-bold">01</div>
+                    <div class="p-3 bg-primary/10 rounded-xl text-primary mb-6">
+                        <i data-lucide="clipboard-check" class="w-6 h-6"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Social Media Audit</h3>
+                    <p class="text-sm text-slate-500 dark:text-slate-400 leading-relaxed">
+                        I start with a thorough analysis of your profile, current metrics, and past hashtag performance to identify reach leaks.
+                    </p>
+                </div>
+                
+                <!-- Phase 2 -->
+                <div class="glass-card p-8 flex flex-col items-start relative overflow-hidden group hover:border-secondary transition-all duration-300" style="transition-delay: 100ms;">
+                    <div class="absolute top-0 right-0 w-24 h-24 bg-secondary/5 rounded-bl-[4rem] flex items-center justify-center text-secondary/10 group-hover:text-secondary/20 transition-all font-display text-4xl font-bold">02</div>
+                    <div class="p-3 bg-secondary/10 rounded-xl text-secondary mb-6">
+                        <i data-lucide="users" class="w-6 h-6"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">1-on-1 Consultation</h3>
+                    <p class="text-sm text-slate-500 dark:text-slate-400 leading-relaxed">
+                        A personalized strategy sync to review your audit findings, decode competitor gaps, and align on custom growth targets.
+                    </p>
+                </div>
+                
+                <!-- Phase 3 -->
+                <div class="glass-card p-8 flex flex-col items-start relative overflow-hidden group hover:border-accent transition-all duration-300" style="transition-delay: 200ms;">
+                    <div class="absolute top-0 right-0 w-24 h-24 bg-accent/5 rounded-bl-[4rem] flex items-center justify-center text-accent/10 group-hover:text-accent/20 transition-all font-display text-4xl font-bold">03</div>
+                    <div class="p-3 bg-accent/10 rounded-xl text-accent mb-6">
+                        <i data-lucide="calendar" class="w-6 h-6"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Monthly Strategy</h3>
+                    <p class="text-sm text-slate-500 dark:text-slate-400 leading-relaxed">
+                        Receive your customized monthly content blueprint, custom hashtag mix clusters, hook templates, and weekly trend alerts.
+                    </p>
+                </div>
+                
+                <!-- Phase 4 -->
+                <div class="glass-card p-8 flex flex-col items-start relative overflow-hidden group hover:border-green-500 transition-all duration-300" style="transition-delay: 300ms;">
+                    <div class="absolute top-0 right-0 w-24 h-24 bg-green-500/5 rounded-bl-[4rem] flex items-center justify-center text-green-500/10 group-hover:text-green-500/20 transition-all font-display text-4xl font-bold">04</div>
+                    <div class="p-3 bg-green-500/10 rounded-xl text-green-500 mb-6">
+                        <i data-lucide="bar-chart-3" class="w-6 h-6"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Growth Reports</h3>
+                    <p class="text-sm text-slate-500 dark:text-slate-400 leading-relaxed">
+                        End-of-month analytical teardowns showing exact audience source growth, keyword ranking wins, and next-step actions.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
 
     <!-- Pricing / Consultation Packages Section -->
     <section class="py-24 bg-slate-50 dark:bg-slate-950 border-y border-slate-200 dark:border-slate-800">
@@ -326,9 +307,9 @@
                 <h2 class="text-4xl font-bold font-display mb-4">Investment Plans</h2>
                 <p class="text-slate-500">Transparent pricing for every stage of your growth journey.</p>
             </div>
-            <div class="grid md:grid-cols-3 gap-8">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 lg:gap-8">
                 <!-- Plan 1 -->
-                <div class="glass-card p-10 flex flex-col reveal border-2 border-slate-300/60 dark:border-slate-800">
+                <div class="glass-card p-6 sm:p-8 lg:p-10 flex flex-col reveal border-2 border-slate-300/60 dark:border-slate-800">
                     <h3 class="text-xl font-bold mb-2">Starter Audit</h3>
                     <div class="flex items-baseline mb-6">
                         <span class="text-4xl font-black">$499</span>
@@ -351,7 +332,7 @@
                         Started</a>
                 </div>
                 <!-- Plan 2 -->
-                <div class="glass-card p-10 flex flex-col border-2 border-primary/50 relative reveal"
+                <div class="glass-card p-6 sm:p-8 lg:p-10 flex flex-col border-2 border-primary/50 relative reveal"
                     style="transition-delay: 100ms;">
                     <div
                         class="absolute -top-4 left-1/2 -translate-x-1/2 bg-primary text-white px-4 py-1 rounded-full text-xs font-bold uppercase tracking-widest">
@@ -378,7 +359,7 @@
                         Now</a>
                 </div>
                 <!-- Plan 3 -->
-                <div class="glass-card p-10 flex flex-col reveal border-2 border-secondary/40 dark:border-secondary/40" style="transition-delay: 200ms;">
+                <div class="glass-card p-6 sm:p-8 lg:p-10 flex flex-col reveal border-2 border-secondary/40 dark:border-secondary/40 md:col-span-2 lg:col-span-1" style="transition-delay: 200ms;">
                     <h3 class="text-xl font-bold mb-2">Agency Elite</h3>
                     <div class="flex items-baseline mb-6">
                         <span class="text-4xl font-black">$3,999</span>
